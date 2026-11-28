@@ -1,0 +1,41 @@
+# 野生 AI 比赛雷达 · Wild AI Radar
+
+自动聚合国内外小众 AI 黑客松、Vibe Coding、Agent / MCP / Skill 创意赛与海外线上美元赛的免费公网雷达站。
+
+## 核心能力
+
+- **9 大公开数据源实时抓取 + 手动收录库**：
+  - 国内野生聚合：**HackerTrip**、**联谱 Lianpu**、**WaytoAGI**、**AITOP100**
+  - 国内大厂与开源：**魔搭社区 ModelScope**、**阿里云天池**、**稀土掘金**
+  - 海外线上美元赛：**Devpost**、**Lablab.ai**
+  - **手动收录**：支持粘贴腾讯文档、飞书文档、公众号等链接，自动解析公开元数据并入库（`data/manual-submissions.json`）
+- **智能去重与小众指数**：跨平台合并同一比赛、保留多源出处标签；综合来源冷门度、报名人数、前沿赛道关键词计算 **小众指数（0–98）**。
+- **实时倒计时与新发现高亮**：跨抓取周期自动保留 `firstSeenAt`，高亮 72h 内新冒出的野生赛事与 7 天内即将截稿赛事。
+- **双视图 + 导出**：卡片 / 紧凑表格双视图，一键复制 Markdown 表格或导出 CSV。
+
+## 本地运行
+
+```bash
+npm install
+npm run scrape   # 先抓一次最新数据生成 public/data/events.json
+npm run dev      # 同时启动本地抓取 API (8787) + 前端看板 (5173)
+```
+
+## 免费公网自动更新部署
+
+### 方案 A：GitHub Actions + GitHub Pages（零成本最省心）
+1. 将本仓库推到 GitHub（分支名 `main`）。
+2. 打开仓库 **Settings → Pages → Build and deployment → Source**，选择 **GitHub Actions**。
+3. 内置 `.github/workflows/scrape-and-deploy.yml` 会每 **6 小时**自动抓取并更新公网页面，也支持在 Actions 页或前端面板里手动一键触发。
+
+### 方案 B：Cloudflare Workers + Cron Triggers（公网支持实时刷新 & 在线收录）
+1. 可选创建 KV 持久化命名空间：
+   ```bash
+   npx wrangler kv namespace create RADAR_KV
+   ```
+   将返回的 ID 填入 `wrangler.jsonc` 并取消 `kv_namespaces` 注释。
+2. 构建并部署：
+   ```bash
+   npm run cf:deploy
+   ```
+   Cloudflare Cron Trigger 会每 6 小时自动在边缘刷新数据，公网用户也可直接点击「一键刷新抓取」和「手动收录链接」。

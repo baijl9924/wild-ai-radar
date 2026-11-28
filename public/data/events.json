@@ -1,0 +1,3170 @@
+{
+  "generatedAt": "2026-11-28T10:49:53.286Z",
+  "durationMs": 1853,
+  "stats": {
+    "total": 75,
+    "rawTotal": 78,
+    "dedupedCount": 3,
+    "newlyDiscoveredCount": 0,
+    "sourcesOk": 10,
+    "sourcesTotal": 10
+  },
+  "sources": [
+    {
+      "id": "aitop100",
+      "name": "AITOP100",
+      "url": "https://www.aitop100.cn/activity/index.html",
+      "category": "国内野生 AI 创作赛",
+      "status": "ok",
+      "count": 15,
+      "latencyMs": 518,
+      "error": null,
+      "checkedAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "waytoagi",
+      "name": "WaytoAGI",
+      "url": "https://www.waytoagi.com/zh/events",
+      "category": "国内野生 AI 社区",
+      "status": "ok",
+      "count": 1,
+      "latencyMs": 616,
+      "error": null,
+      "checkedAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "modelscope",
+      "name": "魔搭社区",
+      "url": "https://modelscope.cn/brand/view/ModelScope",
+      "category": "国内大厂与开源平台",
+      "status": "ok",
+      "count": 9,
+      "latencyMs": 805,
+      "error": null,
+      "checkedAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "tianchi",
+      "name": "阿里云天池",
+      "url": "https://tianchi.aliyun.com/competition/gameList/activeList",
+      "category": "国内大厂与开源平台",
+      "status": "ok",
+      "count": 3,
+      "latencyMs": 815,
+      "error": null,
+      "checkedAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "lianpu",
+      "name": "联谱 Lianpu",
+      "url": "https://www.lianpu.com/",
+      "category": "国内野生黑客松聚合",
+      "status": "ok",
+      "count": 6,
+      "latencyMs": 874,
+      "error": null,
+      "checkedAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "lablab",
+      "name": "Lablab.ai",
+      "url": "https://lablab.build/",
+      "category": "海外线上美元赛",
+      "status": "ok",
+      "count": 1,
+      "latencyMs": 1066,
+      "error": null,
+      "checkedAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "hackertrip",
+      "name": "HackerTrip",
+      "url": "https://hackertrip.space/",
+      "category": "国内野生黑客松聚合",
+      "status": "ok",
+      "count": 9,
+      "latencyMs": 1202,
+      "error": null,
+      "checkedAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "juejin",
+      "name": "稀土掘金",
+      "url": "https://juejin.cn/",
+      "category": "国内开发者开源赏金",
+      "status": "ok",
+      "count": 6,
+      "latencyMs": 1458,
+      "error": null,
+      "checkedAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "devpost",
+      "name": "Devpost",
+      "url": "https://devpost.com/hackathons",
+      "category": "海外线上美元赛",
+      "status": "ok",
+      "count": 24,
+      "latencyMs": 1729,
+      "error": null,
+      "checkedAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "manual",
+      "name": "手动收录",
+      "url": "",
+      "category": "人工投递 / 腾讯文档 / 公众号",
+      "status": "ok",
+      "count": 4,
+      "latencyMs": 0,
+      "error": null,
+      "checkedAt": "2026-11-28T10:49:53.286Z"
+    }
+  ],
+  "events": [
+    {
+      "id": "dp-4raeu3",
+      "title": "Global AI Builder’s Challenge",
+      "url": "https://global-ai-builders-challenge.devpost.com/",
+      "organizer": "Refactor The World",
+      "region": "overseas",
+      "format": "online",
+      "location": "Online",
+      "startDate": "2026-11-21T00:00:00Z",
+      "deadline": "2026-11-28T23:59:59Z",
+      "dateText": "Nov 21 - 28, 2026",
+      "prizeText": "34 项非现金/工具奖品",
+      "prizeAmountCny": 0,
+      "hasCashPrize": false,
+      "hasResourceSupport": true,
+      "noCodeFriendly": false,
+      "participantsCount": 606,
+      "tags": [
+        "海外美元",
+        "Machine Learning/AI"
+      ],
+      "summary": "主办：Refactor The World · about 12 hours left · Machine Learning/AI",
+      "coverUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/631/283/datas/medium_square.png",
+      "sources": [
+        {
+          "id": "devpost",
+          "name": "Devpost",
+          "url": "https://global-ai-builders-challenge.devpost.com/"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 60,
+      "nicheReasons": [
+        "海外信息差"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "tc-b106qw",
+      "title": "2026 Qoder 高校创造力大赛",
+      "url": "https://tianchi.aliyun.com/competition/entrance/532536",
+      "organizer": "Qoder × NVIDIA × 阿里云天池",
+      "region": "domestic",
+      "format": "online",
+      "location": "线上（阿里云天池）",
+      "startDate": null,
+      "deadline": "2026-11-30T18:00:00+08:00",
+      "dateText": "2026-10-29 ~ 2026-11-30 18:00（报名）",
+      "prizeText": "总奖金池 ¥88,500 + 实习内推 + Qoder 年费会员",
+      "prizeAmountCny": 88500,
+      "hasCashPrize": true,
+      "hasResourceSupport": true,
+      "noCodeFriendly": true,
+      "participantsCount": null,
+      "tags": [
+        "Vibe Coding",
+        "AI向善",
+        "高校友好",
+        "阿里云天池"
+      ],
+      "summary": "面向全国在校大学生，不限专业，含 StudyHack / LifeHack / Hack4Good 技术向善三赛道，使用 Qoder 部署可公开访问应用。",
+      "coverUrl": "https://img.alicdn.com/imgextra/i2/O1CN01SjuIfYurIaC2vGkk_!!6000000007857-0-tps-1440-330.jpg",
+      "sources": [
+        {
+          "id": "tianchi",
+          "name": "阿里云天池",
+          "url": "https://tianchi.aliyun.com/competition/entrance/532536"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 77,
+      "nicheReasons": [
+        "前沿新赛道",
+        "首届/共创型",
+        "中小奖池不卷"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "ms-15o84j0",
+      "title": "48H和真实世界碰一碰｜首届地瓜机器人黑客松",
+      "url": "https://hackathon.d-robotics.cc/apply",
+      "organizer": "地瓜机器人",
+      "region": "domestic",
+      "format": "online",
+      "location": "线上",
+      "startDate": "2026-11-01T16:00:00.000Z",
+      "deadline": "2026-11-30T15:59:00.000Z",
+      "dateText": "2026-11-01 ~ 2026-11-30",
+      "prizeText": "30W现金奖池",
+      "prizeAmountCny": 300000,
+      "hasCashPrize": true,
+      "hasResourceSupport": true,
+      "noCodeFriendly": false,
+      "participantsCount": null,
+      "tags": [
+        "AI赛事",
+        "魔搭",
+        "黑客松",
+        "硬件/具身",
+        "联谱精选",
+        "黑客松/赛"
+      ],
+      "summary": "欢迎来到2026地瓜机器人黑客松，和真实世界碰一碰！",
+      "coverUrl": "",
+      "sources": [
+        {
+          "id": "modelscope",
+          "name": "魔搭社区",
+          "url": "https://modelscope.cn/competitions/416"
+        },
+        {
+          "id": "lianpu",
+          "name": "联谱 Lianpu",
+          "url": "https://lianpu.com/event/di-gua-robotics-hackathon"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 75,
+      "nicheReasons": [
+        "垂直野生源头",
+        "首届/共创型"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "manual-ai-youth-good-2026",
+      "title": "AI 青年行——2026 高校好事计划",
+      "url": "https://docs.qq.com/doc/DUnJ5eE5keXJGd3JX?is_no_hook_redirect=1",
+      "organizer": "中国光华科技基金会 × 腾讯 SSV / WorkBuddy / S-Makers",
+      "region": "domestic",
+      "format": "online",
+      "location": "全国线上（面向高校在校生，不限专业）",
+      "startDate": null,
+      "deadline": "2026-11-30T23:59:59+08:00",
+      "dateText": "2026-10-29 ~ 2026-11-30",
+      "prizeText": "算力资源 + 课程辅导 + 约 30 个加速培育 / 15 个孵化落地",
+      "prizeAmountCny": 0,
+      "hasCashPrize": false,
+      "hasResourceSupport": true,
+      "noCodeFriendly": true,
+      "participantsCount": null,
+      "tags": [
+        "AI向善",
+        "公益产品",
+        "高校",
+        "孵化培育",
+        "腾讯文档",
+        "高校友好"
+      ],
+      "summary": "以「培育 + 落地」为主线，免报名费不限专业，不卷商业计划书 PPT，要求交出一件真实可用、能被他人体验的公益数字化产品。",
+      "coverUrl": "",
+      "sources": [
+        {
+          "id": "manual",
+          "name": "手动收录",
+          "url": "https://docs.qq.com/doc/DUnJ5eE5keXJGd3JX?is_no_hook_redirect=1"
+        }
+      ],
+      "isManual": true,
+      "firstSeenAt": "2026-11-28T09:00:00+08:00",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z",
+      "nicheScore": 87,
+      "nicheReasons": [
+        "人工挖掘信息差",
+        "首届/共创型"
+      ]
+    },
+    {
+      "id": "ai100-m0ggpc",
+      "title": "防城港马拉松用AI短视频大赛",
+      "url": "https://www.aitop100.cn/infomation/details/35010.html",
+      "organizer": "AITOP100 赛事收录",
+      "region": "domestic",
+      "format": "online",
+      "location": "线上",
+      "startDate": "2026-11-16T00:00:00+08:00",
+      "deadline": "2026-11-30T23:59:59+08:00",
+      "dateText": "2026-11-16 ~ 2026-11-30",
+      "prizeText": "现金奖池 ¥4,500",
+      "prizeAmountCny": 4500,
+      "hasCashPrize": true,
+      "hasResourceSupport": false,
+      "noCodeFriendly": true,
+      "participantsCount": null,
+      "tags": [
+        "AI视频创作",
+        "AI创作大赛",
+        "现金奖",
+        "AIGC创作"
+      ],
+      "summary": "[免费参加] AI视频创作 · AI创作大赛 · 现金奖",
+      "coverUrl": "https://aitop100app-1251510006.cos.ap-shanghai.myqcloud.com/article/undefined/3e2ea853-8b57-4597-b5e5-0f9b49669857.png",
+      "sources": [
+        {
+          "id": "aitop100",
+          "name": "AITOP100",
+          "url": "https://www.aitop100.cn/infomation/details/35010.html"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 73,
+      "nicheReasons": [
+        "垂直野生源头",
+        "中小奖池不卷"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "dp-1mmeafm",
+      "title": "OBSCURA: Satellite AI Research Challenge",
+      "url": "https://obscura.devpost.com/",
+      "organizer": "BTAJI CREW",
+      "region": "overseas",
+      "format": "online",
+      "location": "Online",
+      "startDate": "2026-11-18T00:00:00Z",
+      "deadline": "2026-11-30T23:59:59Z",
+      "dateText": "Nov 18 - 30, 2026",
+      "prizeText": "$50（约 ¥360）",
+      "prizeAmountCny": 360,
+      "hasCashPrize": true,
+      "hasResourceSupport": true,
+      "noCodeFriendly": false,
+      "participantsCount": 192,
+      "tags": [
+        "海外美元",
+        "Education",
+        "Machine Learning/AI",
+        "Social Good",
+        "AI向善"
+      ],
+      "summary": "主办：BTAJI CREW · 2 days left · Education / Machine Learning/AI / Social Good",
+      "coverUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/622/204/datas/medium_square.png",
+      "sources": [
+        {
+          "id": "devpost",
+          "name": "Devpost",
+          "url": "https://obscura.devpost.com/"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 74,
+      "nicheReasons": [
+        "海外信息差",
+        "首届/共创型",
+        "中小奖池不卷"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "dp-1lesfr2",
+      "title": "National Hackathon 2026: AWS Student Builder Group COMSATS Sahiwal × ILC×Devsinc",
+      "url": "https://aws-sbg-cui-sahiwal-hack-2026.devpost.com/",
+      "organizer": "AWS SBG COMSATS Sahiwal",
+      "region": "overseas",
+      "format": "online",
+      "location": "Online",
+      "startDate": "2026-11-26T00:00:00Z",
+      "deadline": "2026-11-30T23:59:59Z",
+      "dateText": "Nov 26 - 30, 2026",
+      "prizeText": "2 项非现金/工具奖品",
+      "prizeAmountCny": 0,
+      "hasCashPrize": false,
+      "hasResourceSupport": true,
+      "noCodeFriendly": false,
+      "participantsCount": 57,
+      "tags": [
+        "海外美元",
+        "Machine Learning/AI",
+        "Open Ended",
+        "Productivity",
+        "黑客松",
+        "高校友好"
+      ],
+      "summary": "主办：AWS SBG COMSATS Sahiwal · 2 days left · Machine Learning/AI / Open Ended / Productivity",
+      "coverUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/995/262/datas/medium_square.png",
+      "sources": [
+        {
+          "id": "devpost",
+          "name": "Devpost",
+          "url": "https://aws-sbg-cui-sahiwal-hack-2026.devpost.com/"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 70,
+      "nicheReasons": [
+        "海外信息差",
+        "竞争适中(57人)"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "dp-12m48gn",
+      "title": "#BuildHybridAI 2026",
+      "url": "https://firebasehybridaihackathon.devpost.com/",
+      "organizer": "Google",
+      "region": "overseas",
+      "format": "online",
+      "location": "Online",
+      "startDate": "2026-11-11T00:00:00Z",
+      "deadline": "2026-11-30T23:59:59Z",
+      "dateText": "Nov 11 - 30, 2026",
+      "prizeText": "$30,000（约 ¥21.6万）",
+      "prizeAmountCny": 216000,
+      "hasCashPrize": true,
+      "hasResourceSupport": false,
+      "noCodeFriendly": false,
+      "participantsCount": 5966,
+      "tags": [
+        "海外美元",
+        "Machine Learning/AI",
+        "Mobile",
+        "Web"
+      ],
+      "summary": "主办：Google · 2 days left · Machine Learning/AI / Mobile / Web",
+      "coverUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/784/130/datas/medium_square.png",
+      "sources": [
+        {
+          "id": "devpost",
+          "name": "Devpost",
+          "url": "https://firebasehybridaihackathon.devpost.com/"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 46,
+      "nicheReasons": [
+        "海外信息差"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "ms-1ljydoj",
+      "title": "AI造游戏，人人都是游戏制作人｜AI+∞开发者创作大赛第三期",
+      "url": "https://modelscope.cn/active/AIstudio",
+      "organizer": "魔搭社区 × Qoder × 盛趣游戏",
+      "region": "domestic",
+      "format": "online",
+      "location": "线上",
+      "startDate": "2026-11-01T16:00:00.000Z",
+      "deadline": "2026-12-01T10:00:00.000Z",
+      "dateText": "2026-11-01 ~ 2026-12-01",
+      "prizeText": "万元奖金+硬件大奖",
+      "prizeAmountCny": 0,
+      "hasCashPrize": true,
+      "hasResourceSupport": true,
+      "noCodeFriendly": true,
+      "participantsCount": 1,
+      "tags": [
+        "应用开发赛",
+        "魔搭",
+        "Vibe Coding",
+        "AI游戏",
+        "硬件/具身"
+      ],
+      "summary": "本期以「AI 造游戏」为主题，邀请你用 AI 创作一款原创游戏，发布到魔搭创空间，让大家点开就能玩。",
+      "coverUrl": "",
+      "sources": [
+        {
+          "id": "modelscope",
+          "name": "魔搭社区",
+          "url": "https://modelscope.cn/competitions/394"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 81,
+      "nicheReasons": [
+        "低竞争(仅1人参与)",
+        "前沿新赛道"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "ms-1kzw0sm",
+      "title": "支付宝AI付年度黑客松",
+      "url": "https://aipay.alipay.com/community/events/payathon-2026",
+      "organizer": "支付宝AI付",
+      "region": "domestic",
+      "format": "online",
+      "location": "线上",
+      "startDate": "2026-09-20T16:00:00.000Z",
+      "deadline": "2026-12-01T15:59:00.000Z",
+      "dateText": "2026-09-20 ~ 2026-12-01",
+      "prizeText": "总奖池¥200,000",
+      "prizeAmountCny": 200000,
+      "hasCashPrize": true,
+      "hasResourceSupport": true,
+      "noCodeFriendly": false,
+      "participantsCount": null,
+      "tags": [
+        "AI赛事",
+        "魔搭",
+        "黑客松",
+        "独立开发/变现"
+      ],
+      "summary": "把AI做成一门真实的生意。不只做出 Demo，更要完成从发现、使用到付款、交付的商业闭环。",
+      "coverUrl": "",
+      "sources": [
+        {
+          "id": "modelscope",
+          "name": "魔搭社区",
+          "url": "https://modelscope.cn/competitions/380"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 52,
+      "nicheReasons": [],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "dp-mgf0ya",
+      "title": "Agents that act. Systems that answer.",
+      "url": "https://accountable-agents.devpost.com/",
+      "organizer": "studentchakra",
+      "region": "overseas",
+      "format": "online",
+      "location": "Online",
+      "startDate": "2026-11-28T00:00:00Z",
+      "deadline": "2026-12-01T23:59:59Z",
+      "dateText": "Nov 28 - Dec 01, 2026",
+      "prizeText": "3 项非现金/工具奖品",
+      "prizeAmountCny": 0,
+      "hasCashPrize": false,
+      "hasResourceSupport": true,
+      "noCodeFriendly": false,
+      "participantsCount": 28,
+      "tags": [
+        "海外美元",
+        "Education",
+        "Machine Learning/AI",
+        "Open Ended",
+        "Agent",
+        "高校友好"
+      ],
+      "summary": "主办：studentchakra · 3 days left · Education / Machine Learning/AI / Open Ended",
+      "coverUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/979/169/datas/medium_square.png",
+      "sources": [
+        {
+          "id": "devpost",
+          "name": "Devpost",
+          "url": "https://accountable-agents.devpost.com/"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 78,
+      "nicheReasons": [
+        "海外信息差",
+        "低竞争(仅28人参与)"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "dp-15zh0f6",
+      "title": "ML Empowerment Build Challenge 4.0 (250K IN PRIZES!)",
+      "url": "https://ml-build-challenge-4.devpost.com/",
+      "organizer": "ML Empowerment Foundation",
+      "region": "overseas",
+      "format": "online",
+      "location": "Online",
+      "startDate": "2026-11-01T00:00:00Z",
+      "deadline": "2026-12-02T23:59:59Z",
+      "dateText": "Nov 01 - Dec 02, 2026",
+      "prizeText": "3 项非现金/工具奖品",
+      "prizeAmountCny": 0,
+      "hasCashPrize": false,
+      "hasResourceSupport": true,
+      "noCodeFriendly": true,
+      "participantsCount": 292,
+      "tags": [
+        "海外美元",
+        "Beginner Friendly",
+        "Machine Learning/AI",
+        "Social Good",
+        "AI向善",
+        "开源赏金"
+      ],
+      "summary": "主办：ML Empowerment Foundation · 4 days left · Beginner Friendly / Machine Learning/AI / Social Good",
+      "coverUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/767/299/datas/medium_square.png",
+      "sources": [
+        {
+          "id": "devpost",
+          "name": "Devpost",
+          "url": "https://ml-build-challenge-4.devpost.com/"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 68,
+      "nicheReasons": [
+        "海外信息差",
+        "首届/共创型"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "ai100-1mqpj36",
+      "title": "Kling Image4.0 8K创意赛",
+      "url": "https://www.aitop100.cn/infomation/details/35045.html",
+      "organizer": "AITOP100 赛事收录",
+      "region": "domestic",
+      "format": "online",
+      "location": "线上",
+      "startDate": "2026-11-17T00:00:00+08:00",
+      "deadline": "2026-12-03T23:59:59+08:00",
+      "dateText": "2026-11-17 ~ 2026-12-03",
+      "prizeText": "见活动详情",
+      "prizeAmountCny": 0,
+      "hasCashPrize": false,
+      "hasResourceSupport": false,
+      "noCodeFriendly": true,
+      "participantsCount": null,
+      "tags": [
+        "AI视频创作",
+        "AI创作大赛",
+        "AIGC创作"
+      ],
+      "summary": "[免费参加] AI视频创作 · AI创作大赛",
+      "coverUrl": "https://aitop100app-1251510006.cos.ap-shanghai.myqcloud.com/article/undefined/f74aa6aa-e8a5-4397-9304-df78f227a1b2.png",
+      "sources": [
+        {
+          "id": "aitop100",
+          "name": "AITOP100",
+          "url": "https://www.aitop100.cn/infomation/details/35045.html"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 67,
+      "nicheReasons": [
+        "垂直野生源头"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "dp-1mjbz4k",
+      "title": "Fanshawe Hacks",
+      "url": "https://fanshawe-hacks.devpost.com/",
+      "organizer": "club",
+      "region": "overseas",
+      "format": "online",
+      "location": "Online",
+      "startDate": "2026-11-25T00:00:00Z",
+      "deadline": "2026-12-03T23:59:59Z",
+      "dateText": "Nov 25 - Dec 03, 2026",
+      "prizeText": "3 项非现金/工具奖品",
+      "prizeAmountCny": 0,
+      "hasCashPrize": false,
+      "hasResourceSupport": true,
+      "noCodeFriendly": false,
+      "participantsCount": 5,
+      "tags": [
+        "海外美元",
+        "Machine Learning/AI"
+      ],
+      "summary": "主办：club · 6 days left · Machine Learning/AI",
+      "coverUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/004/046/datas/medium_square.png",
+      "sources": [
+        {
+          "id": "devpost",
+          "name": "Devpost",
+          "url": "https://fanshawe-hacks.devpost.com/"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 78,
+      "nicheReasons": [
+        "海外信息差",
+        "低竞争(仅5人参与)"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "ms-cjap6y",
+      "title": "知乎黑客松 S3 · 湾区共创季",
+      "url": "https://www.zhihu.com/hackathon/register?activity_code=zhihu_hackathon_2026_p3",
+      "organizer": "知乎",
+      "region": "domestic",
+      "format": "hybrid",
+      "location": "线上",
+      "startDate": "2026-11-04T16:00:00.000Z",
+      "deadline": "2026-12-04T15:59:00.000Z",
+      "dateText": "2026-11-04 ~ 2026-12-04",
+      "prizeText": "120,000 元总奖金池",
+      "prizeAmountCny": 120000,
+      "hasCashPrize": true,
+      "hasResourceSupport": true,
+      "noCodeFriendly": false,
+      "participantsCount": 11,
+      "tags": [
+        "AI赛事",
+        "魔搭",
+        "黑客松",
+        "混合",
+        "AIGC创作"
+      ],
+      "summary": "官方标称总奖金池现金¥120,000；校内奖池¥36,000另计（不混计、不自行补差）",
+      "coverUrl": "",
+      "sources": [
+        {
+          "id": "modelscope",
+          "name": "魔搭社区",
+          "url": "https://modelscope.cn/competitions/421"
+        },
+        {
+          "id": "hackertrip",
+          "name": "HackerTrip",
+          "url": "https://hackertrip.space/hackathon/ht-zhihu-hackathon-s3-2026-70b182e3"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 98,
+      "nicheReasons": [
+        "垂直野生源头",
+        "低竞争(仅11人参与)",
+        "首届/共创型"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "dp-w1te3z",
+      "title": "AI for Medicine: A Global Student Hackathon on the Future of Care",
+      "url": "https://ai-for-medicine.devpost.com/",
+      "organizer": "Open Health AI Collective",
+      "region": "overseas",
+      "format": "online",
+      "location": "Online",
+      "startDate": "2026-11-04T00:00:00Z",
+      "deadline": "2026-12-04T23:59:59Z",
+      "dateText": "Nov 04 - Dec 04, 2026",
+      "prizeText": "6 项非现金/工具奖品",
+      "prizeAmountCny": 0,
+      "hasCashPrize": false,
+      "hasResourceSupport": true,
+      "noCodeFriendly": true,
+      "participantsCount": 367,
+      "tags": [
+        "海外美元",
+        "Beginner Friendly",
+        "Health",
+        "Machine Learning/AI",
+        "黑客松",
+        "高校友好"
+      ],
+      "summary": "主办：Open Health AI Collective · 7 days left · Beginner Friendly / Health / Machine Learning/AI",
+      "coverUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/788/362/datas/medium_square.png",
+      "sources": [
+        {
+          "id": "devpost",
+          "name": "Devpost",
+          "url": "https://ai-for-medicine.devpost.com/"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 60,
+      "nicheReasons": [
+        "海外信息差"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "dp-1lhsx4e",
+      "title": "Kiroween 2026",
+      "url": "https://kiroween.devpost.com/",
+      "organizer": "Kiro",
+      "region": "overseas",
+      "format": "online",
+      "location": "Online",
+      "startDate": "2026-10-30T00:00:00Z",
+      "deadline": "2026-12-04T23:59:59Z",
+      "dateText": "Oct 30 - Dec 04, 2026",
+      "prizeText": "$100,000（约 ¥72万）",
+      "prizeAmountCny": 720000,
+      "hasCashPrize": true,
+      "hasResourceSupport": false,
+      "noCodeFriendly": true,
+      "participantsCount": 19981,
+      "tags": [
+        "海外美元",
+        "Beginner Friendly",
+        "Machine Learning/AI",
+        "Open Ended"
+      ],
+      "summary": "主办：Kiro · 6 days left · Beginner Friendly / Machine Learning/AI / Open Ended",
+      "coverUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/585/149/datas/medium_square.png",
+      "sources": [
+        {
+          "id": "devpost",
+          "name": "Devpost",
+          "url": "https://kiroween.devpost.com/"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 46,
+      "nicheReasons": [
+        "海外信息差"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "manual-alipay-agent-emergence-2026",
+      "title": "支付宝「智能体涌现奖」2026 首轮征集",
+      "url": "https://open.alipay.com/",
+      "organizer": "支付宝开放平台 / AI 助手「阿宝」",
+      "region": "domestic",
+      "format": "online",
+      "location": "支付宝 App 隐藏入口（对「阿宝」说「智能体涌现奖」）",
+      "startDate": "2026-09-10T00:00:00+08:00",
+      "deadline": "2026-12-06T23:59:59+08:00",
+      "dateText": "2026-09-10 ~ 2026-12-06（12/15 评选，按季滚动）",
+      "prizeText": "总奖池 ¥10,000,000；年度最佳智能体单项最高 ¥1,000,000",
+      "prizeAmountCny": 10000000,
+      "hasCashPrize": true,
+      "hasResourceSupport": true,
+      "noCodeFriendly": true,
+      "participantsCount": 24,
+      "tags": [
+        "Agent",
+        "Skill",
+        "零代码可投创意",
+        "高额奖金",
+        "隐藏入口",
+        "MCP / Skill",
+        "黑客松"
+      ],
+      "summary": "入口藏在支付宝 App 内，征集有用有趣的生活消费类智能体/Skill，不会写代码也可以直接投递「创意愿望」，优秀应用可接入「阿宝」获亿级曝光。",
+      "coverUrl": "https://mdn.alipayobjects.com/huamei_yluohz/afts/img/rnltS6hudtIAAAAAYUAAAAgADuG0AQJr/fmt.webp",
+      "sources": [
+        {
+          "id": "manual",
+          "name": "手动收录",
+          "url": "https://open.alipay.com/"
+        },
+        {
+          "id": "hackertrip",
+          "name": "HackerTrip",
+          "url": "https://hackertrip.space/hackathon/ht-alipay-emerge-2026-ad4430da"
+        }
+      ],
+      "isManual": true,
+      "firstSeenAt": "2026-11-28T09:30:00+08:00",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z",
+      "nicheScore": 98,
+      "nicheReasons": [
+        "人工挖掘信息差",
+        "低竞争(仅24人参与)",
+        "前沿新赛道"
+      ]
+    },
+    {
+      "id": "ai100-qr153f",
+      "title": "亚太同行，AI拍深圳 | “这就是深圳”（第3季）短视频征集活动",
+      "url": "https://www.aitop100.cn/infomation/details/34717.html",
+      "organizer": "AITOP100 赛事收录",
+      "region": "domestic",
+      "format": "online",
+      "location": "线上",
+      "startDate": "2026-09-16T00:00:00+08:00",
+      "deadline": "2026-12-06T23:59:59+08:00",
+      "dateText": "2026-09-16 ~ 2026-12-06",
+      "prizeText": "现金奖池 ¥74,000",
+      "prizeAmountCny": 74000,
+      "hasCashPrize": true,
+      "hasResourceSupport": false,
+      "noCodeFriendly": true,
+      "participantsCount": null,
+      "tags": [
+        "AI视频创作",
+        "AI创作大赛",
+        "现金奖",
+        "AIGC创作"
+      ],
+      "summary": "[免费参加] AI视频创作 · AI创作大赛 · 现金奖",
+      "coverUrl": "https://aitop100app-1251510006.cos.ap-shanghai.myqcloud.com/article/undefined/a6fa5342-e8aa-498a-a0ed-d19877ffdc75.jpg",
+      "sources": [
+        {
+          "id": "aitop100",
+          "name": "AITOP100",
+          "url": "https://www.aitop100.cn/infomation/details/34717.html"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 73,
+      "nicheReasons": [
+        "垂直野生源头",
+        "中小奖池不卷"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "ai100-p2c3c1",
+      "title": "即梦动效工作室投稿大赛",
+      "url": "https://www.aitop100.cn/infomation/details/35031.html",
+      "organizer": "AITOP100 赛事收录",
+      "region": "domestic",
+      "format": "online",
+      "location": "线上",
+      "startDate": "2026-11-20T00:00:00+08:00",
+      "deadline": "2026-12-06T23:59:59+08:00",
+      "dateText": "2026-11-20 ~ 2026-12-06",
+      "prizeText": "现金奖池 ¥35,000",
+      "prizeAmountCny": 35000,
+      "hasCashPrize": true,
+      "hasResourceSupport": false,
+      "noCodeFriendly": true,
+      "participantsCount": null,
+      "tags": [
+        "AI视频创作",
+        "AI创作大赛",
+        "现金奖",
+        "AIGC创作"
+      ],
+      "summary": "[免费参加] AI视频创作 · AI创作大赛 · 现金奖",
+      "coverUrl": "https://aitop100app-1251510006.cos.ap-shanghai.myqcloud.com/article/undefined/c30d5f6b-eb0c-4aa2-8445-0afa1940a95d.png",
+      "sources": [
+        {
+          "id": "aitop100",
+          "name": "AITOP100",
+          "url": "https://www.aitop100.cn/infomation/details/35031.html"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 73,
+      "nicheReasons": [
+        "垂直野生源头",
+        "中小奖池不卷"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "ai100-noe2v6",
+      "title": "万达入沪20载AI短剧创作大赛",
+      "url": "https://www.aitop100.cn/infomation/details/35014.html",
+      "organizer": "AITOP100 赛事收录",
+      "region": "domestic",
+      "format": "online",
+      "location": "线上",
+      "startDate": "2026-11-17T00:00:00+08:00",
+      "deadline": "2026-12-06T23:59:59+08:00",
+      "dateText": "2026-11-17 ~ 2026-12-06",
+      "prizeText": "见活动详情",
+      "prizeAmountCny": 0,
+      "hasCashPrize": false,
+      "hasResourceSupport": false,
+      "noCodeFriendly": true,
+      "participantsCount": null,
+      "tags": [
+        "AI视频创作",
+        "AI创作大赛",
+        "现金奖",
+        "AIGC创作"
+      ],
+      "summary": "[免费参加] AI视频创作 · AI创作大赛 · 现金奖",
+      "coverUrl": "https://aitop100app-1251510006.cos.ap-shanghai.myqcloud.com/article/undefined/78b6a073-50e8-47ae-b120-6caffa495042.png",
+      "sources": [
+        {
+          "id": "aitop100",
+          "name": "AITOP100",
+          "url": "https://www.aitop100.cn/infomation/details/35014.html"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 67,
+      "nicheReasons": [
+        "垂直野生源头"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "dp-1tccc8w",
+      "title": "Learn AR with SPECS",
+      "url": "https://learn-specs.devpost.com/",
+      "organizer": "Devpost",
+      "region": "overseas",
+      "format": "online",
+      "location": "Online",
+      "startDate": "2026-11-10T00:00:00Z",
+      "deadline": "2026-12-07T23:59:59Z",
+      "dateText": "Nov 10 - Dec 07, 2026",
+      "prizeText": "$2,500（约 ¥1.8万）",
+      "prizeAmountCny": 18000,
+      "hasCashPrize": true,
+      "hasResourceSupport": false,
+      "noCodeFriendly": false,
+      "participantsCount": 685,
+      "tags": [
+        "海外美元",
+        "AR/VR",
+        "Design",
+        "Machine Learning/AI"
+      ],
+      "summary": "主办：Devpost · 9 days left · AR/VR / Design / Machine Learning/AI",
+      "coverUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/837/067/datas/medium_square.png",
+      "sources": [
+        {
+          "id": "devpost",
+          "name": "Devpost",
+          "url": "https://learn-specs.devpost.com/"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 66,
+      "nicheReasons": [
+        "海外信息差",
+        "中小奖池不卷"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "dp-187gzgx",
+      "title": "SLAY HACKS",
+      "url": "https://slayy-hacks.devpost.com/",
+      "organizer": "cite & slayy",
+      "region": "overseas",
+      "format": "online",
+      "location": "Online",
+      "startDate": "2026-11-07T00:00:00Z",
+      "deadline": "2026-12-07T23:59:59Z",
+      "dateText": "Nov 07 - Dec 07, 2026",
+      "prizeText": "$4,500（约 ¥3.2万）",
+      "prizeAmountCny": 32400,
+      "hasCashPrize": true,
+      "hasResourceSupport": true,
+      "noCodeFriendly": true,
+      "participantsCount": 827,
+      "tags": [
+        "海外美元",
+        "Beginner Friendly",
+        "Open Ended",
+        "Machine Learning/AI"
+      ],
+      "summary": "主办：cite & slayy · 9 days left · Beginner Friendly / Open Ended / Machine Learning/AI",
+      "coverUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/785/867/datas/medium_square.png",
+      "sources": [
+        {
+          "id": "devpost",
+          "name": "Devpost",
+          "url": "https://slayy-hacks.devpost.com/"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 66,
+      "nicheReasons": [
+        "海外信息差",
+        "中小奖池不卷"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "dp-17xhdry",
+      "title": "Deck the Pixels",
+      "url": "https://deckthepixels.devpost.com/",
+      "organizer": "Google",
+      "region": "overseas",
+      "format": "online",
+      "location": "Online",
+      "startDate": "2026-11-10T00:00:00Z",
+      "deadline": "2026-12-07T23:59:59Z",
+      "dateText": "Nov 10 - Dec 07, 2026",
+      "prizeText": "$25,000（约 ¥18万）",
+      "prizeAmountCny": 180000,
+      "hasCashPrize": true,
+      "hasResourceSupport": false,
+      "noCodeFriendly": true,
+      "participantsCount": 2503,
+      "tags": [
+        "海外美元",
+        "Design",
+        "Machine Learning/AI",
+        "Low/No Code"
+      ],
+      "summary": "主办：Google · 9 days left · Design / Machine Learning/AI / Low/No Code",
+      "coverUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/779/699/datas/medium_square.png",
+      "sources": [
+        {
+          "id": "devpost",
+          "name": "Devpost",
+          "url": "https://deckthepixels.devpost.com/"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 46,
+      "nicheReasons": [
+        "海外信息差"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "manual-youdianling-ai-game-2026",
+      "title": "腾讯《游点灵》全国 AI 游戏创作大赛",
+      "url": "https://mp.weixin.qq.com/",
+      "organizer": "腾讯游戏 · 游点灵",
+      "region": "domestic",
+      "format": "online",
+      "location": "线上（微信搜「游点灵」公众号报名）",
+      "startDate": null,
+      "deadline": "2026-12-08T17:00:00+08:00",
+      "dateText": "即日起 ~ 2026-12-08 17:00",
+      "prizeText": "100 万总奖池（190 个获奖名额，单项最高 5 万元）",
+      "prizeAmountCny": 1000000,
+      "hasCashPrize": true,
+      "hasResourceSupport": false,
+      "noCodeFriendly": true,
+      "participantsCount": null,
+      "tags": [
+        "AI游戏",
+        "零代码",
+        "AIGC",
+        "高额奖金",
+        "公众号"
+      ],
+      "summary": "主打「不会敲代码也能做游戏」，通过自然语言描述生成 2D/3D 游戏雏形，设十大创作主题，获奖名额多达 190 个。",
+      "coverUrl": "",
+      "sources": [
+        {
+          "id": "manual",
+          "name": "手动收录",
+          "url": "https://mp.weixin.qq.com/"
+        }
+      ],
+      "isManual": true,
+      "firstSeenAt": "2026-11-28T09:40:00+08:00",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z",
+      "nicheScore": 74,
+      "nicheReasons": [
+        "人工挖掘信息差"
+      ]
+    },
+    {
+      "id": "dp-9j00v5",
+      "title": "Build Your First AI App",
+      "url": "https://build-your-first-ai-app.devpost.com/",
+      "organizer": "Yasir Insights",
+      "region": "overseas",
+      "format": "online",
+      "location": "Online",
+      "startDate": "2026-10-27T00:00:00Z",
+      "deadline": "2026-12-09T23:59:59Z",
+      "dateText": "Oct 27 - Dec 09, 2026",
+      "prizeText": "1 项非现金/工具奖品",
+      "prizeAmountCny": 0,
+      "hasCashPrize": false,
+      "hasResourceSupport": true,
+      "noCodeFriendly": false,
+      "participantsCount": 866,
+      "tags": [
+        "海外美元",
+        "Education",
+        "Machine Learning/AI",
+        "Web"
+      ],
+      "summary": "主办：Yasir Insights · 11 days left · Education / Machine Learning/AI / Web",
+      "coverUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/723/285/datas/medium_square.png",
+      "sources": [
+        {
+          "id": "devpost",
+          "name": "Devpost",
+          "url": "https://build-your-first-ai-app.devpost.com/"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 60,
+      "nicheReasons": [
+        "海外信息差"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "ms-97cbdb",
+      "title": "2026 SPARK S全球AI硬件创新大赛正式启动",
+      "url": "https://fcn11lrjuapx.feishu.cn/share/base/form/shrcnPNObBIxOIsf9Qjcdc6yVAN",
+      "organizer": "涂鸦 × 杭创（人工智能）营 × 火花创研社",
+      "region": "domestic",
+      "format": "online",
+      "location": "线上",
+      "startDate": "2026-11-22T01:50:12.000Z",
+      "deadline": "2026-12-10T15:00:00.000Z",
+      "dateText": "2026-11-22 ~ 2026-12-10",
+      "prizeText": "奖品/算力/生态扶持（见详情）",
+      "prizeAmountCny": 0,
+      "hasCashPrize": false,
+      "hasResourceSupport": true,
+      "noCodeFriendly": false,
+      "participantsCount": null,
+      "tags": [
+        "应用开发赛",
+        "魔搭",
+        "硬件/具身"
+      ],
+      "summary": "大赛旨在面向全球招募具有技术创新能力、产品基础和成长潜力的AI硬件项目，助力硬科技从概念走向落地。",
+      "coverUrl": "",
+      "sources": [
+        {
+          "id": "modelscope",
+          "name": "魔搭社区",
+          "url": "https://modelscope.cn/competitions/439"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 52,
+      "nicheReasons": [],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "ai100-rblh2z",
+      "title": "数字武当杯AI应用创新大赛",
+      "url": "https://www.aitop100.cn/infomation/details/34945.html",
+      "organizer": "AITOP100 赛事收录",
+      "region": "domestic",
+      "format": "online",
+      "location": "线上",
+      "startDate": "2026-11-05T00:00:00+08:00",
+      "deadline": "2026-12-10T23:59:59+08:00",
+      "dateText": "2026-11-05 ~ 2026-12-10",
+      "prizeText": "现金奖池 ¥102,000",
+      "prizeAmountCny": 102000,
+      "hasCashPrize": true,
+      "hasResourceSupport": false,
+      "noCodeFriendly": true,
+      "participantsCount": null,
+      "tags": [
+        "AI绘画",
+        "AI创作大赛",
+        "现金奖",
+        "AIGC创作"
+      ],
+      "summary": "[免费参加] AI绘画 · AI创作大赛 · 现金奖 · AI音乐大赛",
+      "coverUrl": "https://aitop100app-1251510006.cos.ap-shanghai.myqcloud.com/article/undefined/893b5aa4-eb01-4101-ab51-71600c7558b7.png",
+      "sources": [
+        {
+          "id": "aitop100",
+          "name": "AITOP100",
+          "url": "https://www.aitop100.cn/infomation/details/34945.html"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 73,
+      "nicheReasons": [
+        "垂直野生源头",
+        "中小奖池不卷"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "dp-5xzry1",
+      "title": "AI OpenBuild",
+      "url": "https://ai-openbuild.devpost.com/",
+      "organizer": "AI OpenBuild",
+      "region": "overseas",
+      "format": "online",
+      "location": "Online",
+      "startDate": "2026-11-05T00:00:00Z",
+      "deadline": "2026-12-10T23:59:59Z",
+      "dateText": "Nov 05 - Dec 10, 2026",
+      "prizeText": "$150（约 ¥1,080）",
+      "prizeAmountCny": 1080,
+      "hasCashPrize": true,
+      "hasResourceSupport": true,
+      "noCodeFriendly": true,
+      "participantsCount": 302,
+      "tags": [
+        "海外美元",
+        "Beginner Friendly",
+        "Machine Learning/AI",
+        "Open Ended"
+      ],
+      "summary": "主办：AI OpenBuild · 13 days left · Beginner Friendly / Machine Learning/AI / Open Ended",
+      "coverUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/785/560/datas/medium_square.png",
+      "sources": [
+        {
+          "id": "devpost",
+          "name": "Devpost",
+          "url": "https://ai-openbuild.devpost.com/"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 66,
+      "nicheReasons": [
+        "海外信息差",
+        "中小奖池不卷"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "manual-zheshang-lingzhu-2026",
+      "title": "浙商灵珠杯 · 高校 AI 应用创新挑战赛",
+      "url": "https://lzhu.cn",
+      "organizer": "上海市浙江商会 × 语生科学",
+      "region": "domestic",
+      "format": "online",
+      "location": "线上提交（面向全国高校在读生，不限专业）",
+      "startDate": null,
+      "deadline": "2026-12-11T23:59:59+08:00",
+      "dateText": "2026-11-12 ~ 2026-12-11（初赛提交）",
+      "prizeText": "过审即送 2 万 AI 积分 + 万元奖金池 + OPC 通道 + 实习直推",
+      "prizeAmountCny": 10000,
+      "hasCashPrize": true,
+      "hasResourceSupport": true,
+      "noCodeFriendly": true,
+      "participantsCount": null,
+      "tags": [
+        "AI应用",
+        "高校",
+        "企业实战命题",
+        "OPC",
+        "实习直推",
+        "高校友好"
+      ],
+      "summary": "12 项来自真实企业的 AI 实战命题，重需求洞察和功能可靠性，适合高校学生低门槛练手拿积分与内推。",
+      "coverUrl": "",
+      "sources": [
+        {
+          "id": "manual",
+          "name": "手动收录",
+          "url": "https://lzhu.cn"
+        }
+      ],
+      "isManual": true,
+      "firstSeenAt": "2026-11-28T09:35:00+08:00",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z",
+      "nicheScore": 93,
+      "nicheReasons": [
+        "人工挖掘信息差",
+        "前沿新赛道",
+        "中小奖池不卷"
+      ]
+    },
+    {
+      "id": "dp-tk39v6",
+      "title": "Relate by Neo4j Hackathon",
+      "url": "https://relate.devpost.com/",
+      "organizer": "Neo4j",
+      "region": "overseas",
+      "format": "online",
+      "location": "Online",
+      "startDate": "2026-11-11T00:00:00Z",
+      "deadline": "2026-12-11T23:59:59Z",
+      "dateText": "Nov 11 - Dec 11, 2026",
+      "prizeText": "3 项非现金/工具奖品",
+      "prizeAmountCny": 0,
+      "hasCashPrize": false,
+      "hasResourceSupport": true,
+      "noCodeFriendly": false,
+      "participantsCount": 975,
+      "tags": [
+        "海外美元",
+        "Databases",
+        "Machine Learning/AI",
+        "Productivity",
+        "黑客松",
+        "开源赏金"
+      ],
+      "summary": "主办：Neo4j · 14 days left · Databases / Machine Learning/AI / Productivity",
+      "coverUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/838/437/datas/medium_square.png",
+      "sources": [
+        {
+          "id": "devpost",
+          "name": "Devpost",
+          "url": "https://relate.devpost.com/"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 60,
+      "nicheReasons": [
+        "海外信息差"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "dp-1ifqzhr",
+      "title": "AWS MSP AI Hackathon",
+      "url": "https://aws-agentic-msp.devpost.com/",
+      "organizer": "AWS",
+      "region": "overseas",
+      "format": "online",
+      "location": "Online",
+      "startDate": "2026-11-02T00:00:00Z",
+      "deadline": "2026-12-11T23:59:59Z",
+      "dateText": "Nov 02 - Dec 11, 2026",
+      "prizeText": "$64,000（约 ¥46.1万）",
+      "prizeAmountCny": 460800,
+      "hasCashPrize": true,
+      "hasResourceSupport": false,
+      "noCodeFriendly": false,
+      "participantsCount": 592,
+      "tags": [
+        "海外美元",
+        "Machine Learning/AI",
+        "Productivity",
+        "Web",
+        "黑客松",
+        "开源赏金"
+      ],
+      "summary": "主办：AWS · 13 days left · Machine Learning/AI / Productivity / Web",
+      "coverUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/715/013/datas/medium_square.png",
+      "sources": [
+        {
+          "id": "devpost",
+          "name": "Devpost",
+          "url": "https://aws-agentic-msp.devpost.com/"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 60,
+      "nicheReasons": [
+        "海外信息差"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "ht-rxi4v2",
+      "title": "SH Hacks 2026",
+      "url": "https://hackertrip.space/hackathon/ht-shhacks-2026-e8ebd02b",
+      "organizer": "HackerTrip 收录主办方",
+      "region": "domestic",
+      "format": "hybrid",
+      "location": "上海市虹口区广粤路418号北中环中心T5栋（N1）现场，及线上",
+      "startDate": "2026-12-11T00:00:00+08:00",
+      "deadline": "2026-12-13T23:59:59+08:00",
+      "dateText": "Dec 11–13, 2026",
+      "prizeText": "奖金待公布",
+      "prizeAmountCny": 0,
+      "hasCashPrize": true,
+      "hasResourceSupport": false,
+      "noCodeFriendly": false,
+      "participantsCount": 4,
+      "tags": [
+        "黑客松",
+        "混合"
+      ],
+      "summary": "[报名中] 上海市虹口区广粤路418号北中环中心T5栋（N1）现场，及线上",
+      "coverUrl": "https://shhacks.com/media/hero-poster.jpg",
+      "sources": [
+        {
+          "id": "hackertrip",
+          "name": "HackerTrip",
+          "url": "https://hackertrip.space/hackathon/ht-shhacks-2026-e8ebd02b"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 85,
+      "nicheReasons": [
+        "垂直野生源头",
+        "低竞争(仅4人参与)"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "wta-nm6e7s",
+      "title": "Kling Image 4.0「界面之外」图片创作大赛正式开启！",
+      "url": "https://www.waytoagi.com/events/598",
+      "organizer": "WaytoAGI 社区联动",
+      "region": "domestic",
+      "format": "online",
+      "location": "线上",
+      "startDate": "2026-11-18T00:00:00+08:00",
+      "deadline": "2026-12-13T23:59:59+08:00",
+      "dateText": "2026-11-18 ~ 2026-12-13",
+      "prizeText": "社区/品牌奖池（见详情）",
+      "prizeAmountCny": 0,
+      "hasCashPrize": false,
+      "hasResourceSupport": false,
+      "noCodeFriendly": true,
+      "participantsCount": null,
+      "tags": [
+        "WaytoAGI",
+        "共创",
+        "AIGC创作"
+      ],
+      "summary": "进行中2026-11-18 ~ 2026-12-13Kling Image 4.0「界面之外」图片创作大赛正式开启！图像线上",
+      "coverUrl": "https://assets.waytoagi.com/usercontent/1280_X1280_6e070d7c1a.PNG?image_process=resize,w_600",
+      "sources": [
+        {
+          "id": "waytoagi",
+          "name": "WaytoAGI",
+          "url": "https://www.waytoagi.com/events/598"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 75,
+      "nicheReasons": [
+        "垂直野生源头",
+        "首届/共创型"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "ll-8jyrzi",
+      "title": "AGENT STACK 48 - AI Agents & Tools Hackathon",
+      "url": "https://lablab.build/ai-hackathons/agent-stack-48-ai-agents-hackathon",
+      "organizer": "Lablab.ai Ecosystem",
+      "region": "overseas",
+      "format": "online",
+      "location": "Online",
+      "startDate": "2026-12-11T16:00:00.000Z",
+      "deadline": "2026-12-14T16:00:00.000Z",
+      "dateText": "2026-12-11 (DEC 11 - 13)",
+      "prizeText": "API Credits + 生态奖金（见详情）",
+      "prizeAmountCny": 0,
+      "hasCashPrize": false,
+      "hasResourceSupport": true,
+      "noCodeFriendly": false,
+      "participantsCount": 11,
+      "tags": [
+        "海外美元",
+        "48h黑客松",
+        "AI Agent",
+        "Agent",
+        "MCP / Skill",
+        "黑客松"
+      ],
+      "summary": "RegisterOnlineDEC 11 - 13464AGENT STACK 48 - AI Agents & Tools HackathonA 48-hour online hackathon to build specialized AI agents or the tools that power them — including APIs, MCP servers, SDKs, connectors, integrations",
+      "coverUrl": "https://lablab.build/_next/image?url=https%3A%2F%2Fstorage.googleapis.com%2Flablab-static-eu%2Fevents%2FAGENT-STACK-48_Hackathon_Thumbnail_-05_l4k8o0a7hdc5fwd7v8mj9uoo.jpg&w=1920&q=75",
+      "sources": [
+        {
+          "id": "lablab",
+          "name": "Lablab.ai",
+          "url": "https://lablab.build/ai-hackathons/agent-stack-48-ai-agents-hackathon"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 93,
+      "nicheReasons": [
+        "社区首发",
+        "低竞争(仅11人参与)",
+        "前沿新赛道"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "ai100-1m6qbp8",
+      "title": "Go to build千问AI创造大赛：小应用赛道",
+      "url": "https://www.aitop100.cn/infomation/details/35056.html",
+      "organizer": "AITOP100 赛事收录",
+      "region": "domestic",
+      "format": "online",
+      "location": "线上",
+      "startDate": "2026-11-24T00:00:00+08:00",
+      "deadline": "2026-12-15T23:59:59+08:00",
+      "dateText": "2026-11-24 ~ 2026-12-15",
+      "prizeText": "现金奖池 ¥100,000",
+      "prizeAmountCny": 100000,
+      "hasCashPrize": true,
+      "hasResourceSupport": false,
+      "noCodeFriendly": false,
+      "participantsCount": null,
+      "tags": [
+        "AI应用",
+        "现金奖"
+      ],
+      "summary": "[免费参加] AI应用 · 现金奖",
+      "coverUrl": "https://aitop100app-1251510006.cos.ap-shanghai.myqcloud.com/article/undefined/25de2ec0-81f7-4ecb-a8c3-fd5221677f47.png",
+      "sources": [
+        {
+          "id": "aitop100",
+          "name": "AITOP100",
+          "url": "https://www.aitop100.cn/infomation/details/35056.html"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 73,
+      "nicheReasons": [
+        "垂直野生源头",
+        "中小奖池不卷"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "ai100-1lwqq09",
+      "title": "Go to build千问AI创造大赛：千问创作AIGC赛道",
+      "url": "https://www.aitop100.cn/infomation/details/35057.html",
+      "organizer": "AITOP100 赛事收录",
+      "region": "domestic",
+      "format": "online",
+      "location": "线上",
+      "startDate": "2026-11-24T00:00:00+08:00",
+      "deadline": "2026-12-15T23:59:59+08:00",
+      "dateText": "2026-11-24 ~ 2026-12-15",
+      "prizeText": "现金奖池 ¥185,000",
+      "prizeAmountCny": 185000,
+      "hasCashPrize": true,
+      "hasResourceSupport": false,
+      "noCodeFriendly": true,
+      "participantsCount": null,
+      "tags": [
+        "AI视频创作",
+        "AI创作大赛",
+        "现金奖",
+        "AIGC创作"
+      ],
+      "summary": "[免费参加] AI视频创作 · AI创作大赛 · 现金奖",
+      "coverUrl": "https://aitop100app-1251510006.cos.ap-shanghai.myqcloud.com/article/undefined/cf3b21c3-5d2b-4bb6-9952-e8fd62e17349.png",
+      "sources": [
+        {
+          "id": "aitop100",
+          "name": "AITOP100",
+          "url": "https://www.aitop100.cn/infomation/details/35057.html"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 67,
+      "nicheReasons": [
+        "垂直野生源头"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "ai100-nydok5",
+      "title": "杭州市“AI+制造”创新应用大赛",
+      "url": "https://www.aitop100.cn/infomation/details/35011.html",
+      "organizer": "AITOP100 赛事收录",
+      "region": "domestic",
+      "format": "online",
+      "location": "线上",
+      "startDate": "2026-11-14T00:00:00+08:00",
+      "deadline": "2026-12-15T23:59:59+08:00",
+      "dateText": "2026-11-14 ~ 2026-12-15",
+      "prizeText": "现金奖池 ¥160,000",
+      "prizeAmountCny": 160000,
+      "hasCashPrize": true,
+      "hasResourceSupport": false,
+      "noCodeFriendly": false,
+      "participantsCount": null,
+      "tags": [
+        "AI应用",
+        "现金奖"
+      ],
+      "summary": "[免费参加] AI应用 · 现金奖",
+      "coverUrl": "https://aitop100app-1251510006.cos.ap-shanghai.myqcloud.com/article/undefined/b94a9bb6-7ed7-47fd-8deb-261efb28db80.png",
+      "sources": [
+        {
+          "id": "aitop100",
+          "name": "AITOP100",
+          "url": "https://www.aitop100.cn/infomation/details/35011.html"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 67,
+      "nicheReasons": [
+        "垂直野生源头"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "dp-17cudyq",
+      "title": "QNX Global Hackathon",
+      "url": "https://qnx.devpost.com/",
+      "organizer": "QNX",
+      "region": "overseas",
+      "format": "online",
+      "location": "Online",
+      "startDate": "2026-11-02T00:00:00Z",
+      "deadline": "2026-12-15T23:59:59Z",
+      "dateText": "Nov 02 - Dec 15, 2026",
+      "prizeText": "$50,000（约 ¥36万）",
+      "prizeAmountCny": 360000,
+      "hasCashPrize": true,
+      "hasResourceSupport": true,
+      "noCodeFriendly": false,
+      "participantsCount": 2791,
+      "tags": [
+        "海外美元",
+        "IoT",
+        "Machine Learning/AI",
+        "Open Ended",
+        "黑客松",
+        "硬件/具身"
+      ],
+      "summary": "主办：QNX · 17 days left · IoT / Machine Learning/AI / Open Ended",
+      "coverUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/522/477/datas/medium_square.jpg",
+      "sources": [
+        {
+          "id": "devpost",
+          "name": "Devpost",
+          "url": "https://qnx.devpost.com/"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 46,
+      "nicheReasons": [
+        "海外信息差"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "dp-ql1tlv",
+      "title": "AI Agents for Founders Challenge — HETIC 2026",
+      "url": "https://ai-agents-founders-hetic-26.devpost.com/",
+      "organizer": "HETIC",
+      "region": "overseas",
+      "format": "online",
+      "location": "Online",
+      "startDate": "2026-11-04T00:00:00Z",
+      "deadline": "2026-12-18T23:59:59Z",
+      "dateText": "Nov 04 - Dec 18, 2026",
+      "prizeText": "€1,000（约 ¥7,800）",
+      "prizeAmountCny": 7800,
+      "hasCashPrize": true,
+      "hasResourceSupport": false,
+      "noCodeFriendly": true,
+      "participantsCount": 605,
+      "tags": [
+        "海外美元",
+        "Low/No Code",
+        "Machine Learning/AI",
+        "Productivity",
+        "Agent",
+        "开源赏金"
+      ],
+      "summary": "主办：HETIC · 21 days left · Low/No Code / Machine Learning/AI / Productivity",
+      "coverUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/366/043/datas/medium_square.png",
+      "sources": [
+        {
+          "id": "devpost",
+          "name": "Devpost",
+          "url": "https://ai-agents-founders-hetic-26.devpost.com/"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 66,
+      "nicheReasons": [
+        "海外信息差",
+        "中小奖池不卷"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "ht-1gkehc7",
+      "title": "2026 AI For Good公益黑客松·秋季赛",
+      "url": "https://hackertrip.space/hackathon/ht-2026-ai-for-good-71daacf3",
+      "organizer": "HackerTrip 收录主办方",
+      "region": "domestic",
+      "format": "hybrid",
+      "location": "上海市闵行区申长路富力环球中心",
+      "startDate": "2026-12-18T00:00:00+08:00",
+      "deadline": "2026-12-20T23:59:59+08:00",
+      "dateText": "Dec 18–20, 2026",
+      "prizeText": "八个奖项（最高1万元奖金）+影响力投资机会",
+      "prizeAmountCny": 10000,
+      "hasCashPrize": true,
+      "hasResourceSupport": false,
+      "noCodeFriendly": false,
+      "participantsCount": 43,
+      "tags": [
+        "黑客松",
+        "混合",
+        "AI向善"
+      ],
+      "summary": "[报名中] 上海市闵行区申长路富力环球中心",
+      "coverUrl": "https://media.hacker-trip.com/migration/event-cards/v1/22c12fa2cb8037fa3c9fd2e6dd6a2f3c9954da37f4b1a89523dfb183e9abfaa0.webp",
+      "sources": [
+        {
+          "id": "hackertrip",
+          "name": "HackerTrip",
+          "url": "https://hackertrip.space/hackathon/ht-2026-ai-for-good-71daacf3"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 91,
+      "nicheReasons": [
+        "垂直野生源头",
+        "竞争适中(43人)",
+        "首届/共创型"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "ht-prlxji",
+      "title": "大湾区黑客松BayHack",
+      "url": "https://hackertrip.space/hackathon/ht-b1147701ad424a16b45397a0a03eb124",
+      "organizer": "HackerTrip 收录主办方",
+      "region": "domestic",
+      "format": "offline",
+      "location": "广东省佛山市桂城街道智科大厦",
+      "startDate": "2026-12-18T00:00:00+08:00",
+      "deadline": "2026-12-20T23:59:59+08:00",
+      "dateText": "Dec 18–20, 2026",
+      "prizeText": "30万元【奖金与成果激励总额】",
+      "prizeAmountCny": 300000,
+      "hasCashPrize": true,
+      "hasResourceSupport": false,
+      "noCodeFriendly": false,
+      "participantsCount": 52,
+      "tags": [
+        "黑客松",
+        "线下"
+      ],
+      "summary": "[报名已截止] 广东省佛山市桂城街道智科大厦",
+      "coverUrl": "https://media.hacker-trip.com/migration/event-cards/v1/d012231059de52b93a3eaec48d15048b97e87d1dae7a62bc7d3d84b2a72be777.webp",
+      "sources": [
+        {
+          "id": "hackertrip",
+          "name": "HackerTrip",
+          "url": "https://hackertrip.space/hackathon/ht-b1147701ad424a16b45397a0a03eb124"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 77,
+      "nicheReasons": [
+        "垂直野生源头",
+        "竞争适中(52人)"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "ai100-1n0p4s5",
+      "title": "咪咕·南通崇川AIGC创作大赛",
+      "url": "https://www.aitop100.cn/infomation/details/35038.html",
+      "organizer": "AITOP100 赛事收录",
+      "region": "domestic",
+      "format": "online",
+      "location": "线上",
+      "startDate": "2026-11-23T00:00:00+08:00",
+      "deadline": "2026-12-20T23:59:59+08:00",
+      "dateText": "2026-11-23 ~ 2026-12-20",
+      "prizeText": "现金奖池 ¥154,000",
+      "prizeAmountCny": 154000,
+      "hasCashPrize": true,
+      "hasResourceSupport": false,
+      "noCodeFriendly": true,
+      "participantsCount": null,
+      "tags": [
+        "AI视频创作",
+        "AI创作大赛",
+        "现金奖",
+        "AIGC创作"
+      ],
+      "summary": "[免费参加] AI视频创作 · AI创作大赛 · 现金奖",
+      "coverUrl": "https://aitop100app-1251510006.cos.ap-shanghai.myqcloud.com/article/undefined/2a677f00-683e-4f16-97ab-303da318ed1d.png",
+      "sources": [
+        {
+          "id": "aitop100",
+          "name": "AITOP100",
+          "url": "https://www.aitop100.cn/infomation/details/35038.html"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 67,
+      "nicheReasons": [
+        "垂直野生源头"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "ht-y8rvg7",
+      "title": "HackFlows S1",
+      "url": "https://hackertrip.space/hackathon/ht-c419254ce656492dbd2d1656bb689af0",
+      "organizer": "HackerTrip 收录主办方",
+      "region": "domestic",
+      "format": "offline",
+      "location": "山东省青岛市市北区四流南路80号",
+      "startDate": "2026-12-18T00:00:00+08:00",
+      "deadline": "2026-12-21T23:59:59+08:00",
+      "dateText": "Dec 18–21, 2026",
+      "prizeText": "算力及小额奖金（每个赛道不同，现场公布）",
+      "prizeAmountCny": 0,
+      "hasCashPrize": true,
+      "hasResourceSupport": true,
+      "noCodeFriendly": false,
+      "participantsCount": 29,
+      "tags": [
+        "黑客松",
+        "线下"
+      ],
+      "summary": "[报名中] 山东省青岛市市北区四流南路80号",
+      "coverUrl": "https://media.hacker-trip.com/migration/event-covers/v1/2da942a27ea7a84456ea224509c35d2411f9a8b11c6b0502d0bc5416c73c7917.webp",
+      "sources": [
+        {
+          "id": "hackertrip",
+          "name": "HackerTrip",
+          "url": "https://hackertrip.space/hackathon/ht-c419254ce656492dbd2d1656bb689af0"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 93,
+      "nicheReasons": [
+        "垂直野生源头",
+        "低竞争(仅29人参与)",
+        "首届/共创型"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "dp-okw7h0",
+      "title": "Arbiter Hacks V1",
+      "url": "https://arbiter-hacks-v1.devpost.com/",
+      "organizer": "Arbiter",
+      "region": "overseas",
+      "format": "online",
+      "location": "Online",
+      "startDate": "2026-10-20T00:00:00Z",
+      "deadline": "2026-12-21T23:59:59Z",
+      "dateText": "Oct 20 - Dec 21, 2026",
+      "prizeText": "$7,800（约 ¥5.6万）",
+      "prizeAmountCny": 56160,
+      "hasCashPrize": true,
+      "hasResourceSupport": false,
+      "noCodeFriendly": true,
+      "participantsCount": 1558,
+      "tags": [
+        "海外美元",
+        "Beginner Friendly",
+        "Machine Learning/AI",
+        "Open Ended"
+      ],
+      "summary": "主办：Arbiter  · 23 days left · Beginner Friendly / Machine Learning/AI / Open Ended",
+      "coverUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/004/995/823/datas/medium_square.jpg",
+      "sources": [
+        {
+          "id": "devpost",
+          "name": "Devpost",
+          "url": "https://arbiter-hacks-v1.devpost.com/"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 52,
+      "nicheReasons": [
+        "海外信息差",
+        "中小奖池不卷"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "dp-yqoyk5",
+      "title": "Codegeist 2026: Build with context. Ship with confidence.",
+      "url": "https://codegeist2026.devpost.com/",
+      "organizer": "Atlassian",
+      "region": "overseas",
+      "format": "online",
+      "location": "Online",
+      "startDate": "2026-10-27T00:00:00Z",
+      "deadline": "2026-12-22T23:59:59Z",
+      "dateText": "Oct 27 - Dec 22, 2026",
+      "prizeText": "$120,000（约 ¥86.4万）",
+      "prizeAmountCny": 864000,
+      "hasCashPrize": true,
+      "hasResourceSupport": true,
+      "noCodeFriendly": false,
+      "participantsCount": 5861,
+      "tags": [
+        "海外美元",
+        "Machine Learning/AI",
+        "Enterprise",
+        "Productivity",
+        "开源赏金"
+      ],
+      "summary": "主办：Atlassian · 24 days left · Machine Learning/AI / Enterprise / Productivity",
+      "coverUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/624/479/datas/medium_square.png",
+      "sources": [
+        {
+          "id": "devpost",
+          "name": "Devpost",
+          "url": "https://codegeist2026.devpost.com/"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 46,
+      "nicheReasons": [
+        "海外信息差"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "ht-4t8ds7",
+      "title": "Antler Sprint: Shanghai Edition（Antler 上海四周创业冲刺营）",
+      "url": "https://hackertrip.space/hackathon/ht-antler-china-sprint-9925936e",
+      "organizer": "HackerTrip 收录主办方",
+      "region": "domestic",
+      "format": "offline",
+      "location": "上海",
+      "startDate": "2026-11-26T00:00:00+08:00",
+      "deadline": "2026-12-23T23:59:59+08:00",
+      "dateText": "Nov 26 – Dec 23, 2026",
+      "prizeText": "现金：冲刺结束获 $150K，下一里程碑再承诺 $250K，合计 $400K（…",
+      "prizeAmountCny": 1080000,
+      "hasCashPrize": true,
+      "hasResourceSupport": true,
+      "noCodeFriendly": false,
+      "participantsCount": 2,
+      "tags": [
+        "黑客松",
+        "线下",
+        "开源赏金"
+      ],
+      "summary": "现金：冲刺结束获 $150K，下一里程碑再承诺 $250K，合计 $400K（$100K 换 10% 股权 + $50K uncapped SAFE + $250K ARC）；非现金：$2M+ AI 算力与工具权益、合伙人 1v1 与 600 人顾问网络、US Immersion、Antler Elevate 最高 $25M 跟投",
+      "coverUrl": "https://pub-d7a436bb140a401a98a2b96d1850d970.r2.dev/hackathons/covers/antler-china-sprint-2026-f19baabd8097.jpg",
+      "sources": [
+        {
+          "id": "hackertrip",
+          "name": "HackerTrip",
+          "url": "https://hackertrip.space/hackathon/ht-antler-china-sprint-9925936e"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 85,
+      "nicheReasons": [
+        "垂直野生源头",
+        "低竞争(仅2人参与)"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "ht-jcw69m",
+      "title": "AIY HACK LEAGUE 全球青年AI创客马拉松",
+      "url": "https://hackertrip.space/hackathon/ht-aiy-hack-league-23f2a1aa",
+      "organizer": "HackerTrip 收录主办方",
+      "region": "domestic",
+      "format": "online",
+      "location": "线上，中国",
+      "startDate": "2026-10-15T00:00:00+08:00",
+      "deadline": "2026-12-24T23:59:59+08:00",
+      "dateText": "Oct 15 – Dec 24, 2026",
+      "prizeText": "全球名校学社荣誉证书、企业孵化机会、大厂offer机会、作品集",
+      "prizeAmountCny": 0,
+      "hasCashPrize": false,
+      "hasResourceSupport": true,
+      "noCodeFriendly": false,
+      "participantsCount": 22,
+      "tags": [
+        "黑客松",
+        "线上"
+      ],
+      "summary": "[进行中] 线上，中国",
+      "coverUrl": "https://media.hacker-trip.com/migration/event-cards/v1/f9843e854b82321d160005c3d8410382e04256aee8d19bb01ea6c89ba94a907c.webp",
+      "sources": [
+        {
+          "id": "hackertrip",
+          "name": "HackerTrip",
+          "url": "https://hackertrip.space/hackathon/ht-aiy-hack-league-23f2a1aa"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 85,
+      "nicheReasons": [
+        "垂直野生源头",
+        "低竞争(仅22人参与)"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "dp-1qji4uf",
+      "title": "GenHacks",
+      "url": "https://genhacks-open.devpost.com/",
+      "organizer": "Shail & Sharaf",
+      "region": "overseas",
+      "format": "online",
+      "location": "Online",
+      "startDate": "2026-11-01T00:00:00Z",
+      "deadline": "2026-12-26T23:59:59Z",
+      "dateText": "Nov 01 - Dec 26, 2026",
+      "prizeText": "1 项非现金/工具奖品",
+      "prizeAmountCny": 0,
+      "hasCashPrize": true,
+      "hasResourceSupport": true,
+      "noCodeFriendly": true,
+      "participantsCount": 829,
+      "tags": [
+        "海外美元",
+        "Beginner Friendly",
+        "IoT",
+        "Machine Learning/AI",
+        "硬件/具身"
+      ],
+      "summary": "主办：Shail & Sharaf · 28 days left · Beginner Friendly / IoT / Machine Learning/AI",
+      "coverUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/989/370/datas/medium_square.png",
+      "sources": [
+        {
+          "id": "devpost",
+          "name": "Devpost",
+          "url": "https://genhacks-open.devpost.com/"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 60,
+      "nicheReasons": [
+        "海外信息差"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "ms-9r8d9a",
+      "title": "2026 高德空间智能开发者大赛正式开启！",
+      "url": "https://lbsai.amap.com/contests/tantuzhe",
+      "organizer": "高德开放平台",
+      "region": "domestic",
+      "format": "online",
+      "location": "线上",
+      "startDate": "2026-11-22T16:00:00.000Z",
+      "deadline": "2026-12-27T15:59:00.000Z",
+      "dateText": "2026-11-22 ~ 2026-12-27",
+      "prizeText": "奖品/算力/生态扶持（见详情）",
+      "prizeAmountCny": 0,
+      "hasCashPrize": false,
+      "hasResourceSupport": true,
+      "noCodeFriendly": false,
+      "participantsCount": null,
+      "tags": [
+        "应用开发赛",
+        "魔搭"
+      ],
+      "summary": "今年高德空间智能开发者大赛迎来全新挑战，以「探图者计划」为赛事主题，开启面向高德千舆空间智能开放平台的特别挑战赛季，邀请开发者用 AI探索真实世界，将空间智能融入更多创新应用。",
+      "coverUrl": "",
+      "sources": [
+        {
+          "id": "modelscope",
+          "name": "魔搭社区",
+          "url": "https://modelscope.cn/competitions/443"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 60,
+      "nicheReasons": [
+        "首届/共创型"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "ai100-1mgpxe7",
+      "title": "贵州“数生光影”数智AI短剧大赛",
+      "url": "https://www.aitop100.cn/infomation/details/35046.html",
+      "organizer": "AITOP100 赛事收录",
+      "region": "domestic",
+      "format": "online",
+      "location": "线上",
+      "startDate": "2026-11-06T00:00:00+08:00",
+      "deadline": "2026-12-27T23:59:59+08:00",
+      "dateText": "2026-11-06 ~ 2026-12-27",
+      "prizeText": "现金奖池 ¥340,000",
+      "prizeAmountCny": 340000,
+      "hasCashPrize": true,
+      "hasResourceSupport": false,
+      "noCodeFriendly": true,
+      "participantsCount": null,
+      "tags": [
+        "AI视频创作",
+        "AI创作大赛",
+        "现金奖",
+        "AIGC创作"
+      ],
+      "summary": "[免费参加] AI视频创作 · AI创作大赛 · 现金奖",
+      "coverUrl": "https://aitop100app-1251510006.cos.ap-shanghai.myqcloud.com/article/undefined/b2fcfe51-8b18-4f8b-ad62-6a1562ed8e55.png",
+      "sources": [
+        {
+          "id": "aitop100",
+          "name": "AITOP100",
+          "url": "https://www.aitop100.cn/infomation/details/35046.html"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 67,
+      "nicheReasons": [
+        "垂直野生源头"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "ai100-neeh67",
+      "title": "updream AI MV大赛",
+      "url": "https://www.aitop100.cn/infomation/details/35016.html",
+      "organizer": "AITOP100 赛事收录",
+      "region": "domestic",
+      "format": "online",
+      "location": "线上",
+      "startDate": "2026-10-26T00:00:00+08:00",
+      "deadline": "2026-12-28T23:59:59+08:00",
+      "dateText": "2026-10-26 ~ 2026-12-28",
+      "prizeText": "见活动详情",
+      "prizeAmountCny": 0,
+      "hasCashPrize": false,
+      "hasResourceSupport": false,
+      "noCodeFriendly": true,
+      "participantsCount": null,
+      "tags": [
+        "AI视频创作",
+        "AI创作大赛",
+        "AI音乐大赛",
+        "AIGC创作"
+      ],
+      "summary": "[免费参加] AI视频创作 · AI创作大赛 · AI音乐大赛",
+      "coverUrl": "https://aitop100app-1251510006.cos.ap-shanghai.myqcloud.com/article/undefined/cbdff502-75b6-4080-bfa5-de1c847d80a6.png",
+      "sources": [
+        {
+          "id": "aitop100",
+          "name": "AITOP100",
+          "url": "https://www.aitop100.cn/infomation/details/35016.html"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 67,
+      "nicheReasons": [
+        "垂直野生源头"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "ms-rlgyv8",
+      "title": "FlagOS开放计算全球挑战赛S2",
+      "url": "https://flagos.io/Register?utm_source=modelscope",
+      "organizer": "众智FlagOS社区",
+      "region": "domestic",
+      "format": "online",
+      "location": "线上",
+      "startDate": "2026-07-18T16:00:00.000Z",
+      "deadline": "2026-12-30T16:00:00.000Z",
+      "dateText": "2026-07-18 ~ 2026-12-30",
+      "prizeText": "200w",
+      "prizeAmountCny": 2000000,
+      "hasCashPrize": true,
+      "hasResourceSupport": true,
+      "noCodeFriendly": false,
+      "participantsCount": 1,
+      "tags": [
+        "AI赛事",
+        "魔搭"
+      ],
+      "summary": "由众智FlagOS社区主办的一项多赛季、综合性赛事。大赛鼓励开发者基于统一AI系统软件栈FlagOS的能力进行创作实战和创新探索，促进AI开发者能力提升，推动开放计算生态的蓬勃发展。",
+      "coverUrl": "",
+      "sources": [
+        {
+          "id": "modelscope",
+          "name": "魔搭社区",
+          "url": "https://modelscope.cn/competitions/342"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 78,
+      "nicheReasons": [
+        "低竞争(仅1人参与)",
+        "首届/共创型"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "ai100-mru61e",
+      "title": "AI内容共创计划—400字起步，投稿即赢！",
+      "url": "https://www.aitop100.cn/infomation/details/33195.html",
+      "organizer": "AITOP100 赛事收录",
+      "region": "domestic",
+      "format": "online",
+      "location": "线上",
+      "startDate": "2026-01-27T00:00:00+08:00",
+      "deadline": "2026-12-31T00:00:00+08:00",
+      "dateText": "2026-01-27 ~ 2026-12-31",
+      "prizeText": "见活动详情",
+      "prizeAmountCny": 0,
+      "hasCashPrize": false,
+      "hasResourceSupport": false,
+      "noCodeFriendly": true,
+      "participantsCount": null,
+      "tags": [
+        "AI写作",
+        "AI创作大赛"
+      ],
+      "summary": "[免费参加] AI写作 · AI创作大赛",
+      "coverUrl": "https://aitop100app-1251510006.cos.ap-shanghai.myqcloud.com/article/undefined/f62223ed-4f46-45eb-a9a5-6d6741df9182.jpg",
+      "sources": [
+        {
+          "id": "aitop100",
+          "name": "AITOP100",
+          "url": "https://www.aitop100.cn/infomation/details/33195.html"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 75,
+      "nicheReasons": [
+        "垂直野生源头",
+        "首届/共创型"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "ms-17c5qou",
+      "title": "组队【测试专用】",
+      "url": "https://modelscope.cn/competitions/418",
+      "organizer": "魔搭社区",
+      "region": "domestic",
+      "format": "online",
+      "location": "线上",
+      "startDate": "2026-11-05T16:00:00.000Z",
+      "deadline": "2026-12-30T16:00:00.000Z",
+      "dateText": "2026-11-05 ~ 2026-12-30",
+      "prizeText": "奖品/算力/生态扶持（见详情）",
+      "prizeAmountCny": 0,
+      "hasCashPrize": false,
+      "hasResourceSupport": true,
+      "noCodeFriendly": false,
+      "participantsCount": 18,
+      "tags": [
+        "应用开发赛",
+        "魔搭"
+      ],
+      "summary": "方便大家组队 比赛官网：https://modelscope.cn/active/AIstudio",
+      "coverUrl": "",
+      "sources": [
+        {
+          "id": "modelscope",
+          "name": "魔搭社区",
+          "url": "https://modelscope.cn/competitions/418"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 70,
+      "nicheReasons": [
+        "低竞争(仅18人参与)"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "ms-ll7u2c",
+      "title": "昇腾CANN社区任务【7月】",
+      "url": "https://www.hiascend.com/developer/activities/details/11014a50a8794171a4a08688fd398774#tab0 ",
+      "organizer": "昇腾社区 × CANN",
+      "region": "domestic",
+      "format": "online",
+      "location": "线上",
+      "startDate": "2026-05-20T16:00:00.000Z",
+      "deadline": "2026-12-31T15:59:00.000Z",
+      "dateText": "2026-05-20 ~ 2026-12-31",
+      "prizeText": "奖品/算力/生态扶持（见详情）",
+      "prizeAmountCny": 0,
+      "hasCashPrize": false,
+      "hasResourceSupport": true,
+      "noCodeFriendly": false,
+      "participantsCount": 1,
+      "tags": [
+        "AI赛事",
+        "魔搭"
+      ],
+      "summary": "昇腾CANN训练营社区基于真实产业案例设计，完成任务即有机会获得华为三折叠手机、万元笔记本电脑，荣登社区荣誉榜单，任务每月更新，月底截止，多重任务值任务适合各阶段实操开发者。",
+      "coverUrl": "",
+      "sources": [
+        {
+          "id": "modelscope",
+          "name": "魔搭社区",
+          "url": "https://modelscope.cn/competitions/250"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 70,
+      "nicheReasons": [
+        "低竞争(仅1人参与)"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "ai100-oschn2",
+      "title": "九子岩AIGC文旅短视频创意大赛",
+      "url": "https://www.aitop100.cn/infomation/details/35036.html",
+      "organizer": "AITOP100 赛事收录",
+      "region": "domestic",
+      "format": "online",
+      "location": "线上",
+      "startDate": "2026-11-01T00:00:00+08:00",
+      "deadline": "2026-12-31T23:59:59+08:00",
+      "dateText": "2026-11-01 ~ 2026-12-31",
+      "prizeText": "现金奖池 ¥50,000",
+      "prizeAmountCny": 50000,
+      "hasCashPrize": true,
+      "hasResourceSupport": false,
+      "noCodeFriendly": true,
+      "participantsCount": null,
+      "tags": [
+        "AI视频创作",
+        "AI创作大赛",
+        "现金奖",
+        "AIGC创作"
+      ],
+      "summary": "[免费参加] AI视频创作 · AI创作大赛 · 现金奖",
+      "coverUrl": "https://aitop100app-1251510006.cos.ap-shanghai.myqcloud.com/article/undefined/fd4bf9a6-56b6-47b5-a880-37b08a972969.png",
+      "sources": [
+        {
+          "id": "aitop100",
+          "name": "AITOP100",
+          "url": "https://www.aitop100.cn/infomation/details/35036.html"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 73,
+      "nicheReasons": [
+        "垂直野生源头",
+        "中小奖池不卷"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "ai100-mkfo3a",
+      "title": "2026云创福建AIGC创作大赛",
+      "url": "https://www.aitop100.cn/infomation/details/35006.html",
+      "organizer": "AITOP100 赛事收录",
+      "region": "domestic",
+      "format": "online",
+      "location": "线上",
+      "startDate": "2026-11-18T00:00:00+08:00",
+      "deadline": "2026-12-31T23:59:59+08:00",
+      "dateText": "2026-11-18 ~ 2026-12-31",
+      "prizeText": "见活动详情",
+      "prizeAmountCny": 0,
+      "hasCashPrize": false,
+      "hasResourceSupport": false,
+      "noCodeFriendly": true,
+      "participantsCount": null,
+      "tags": [
+        "AI视频创作",
+        "AI创作大赛",
+        "AIGC创作"
+      ],
+      "summary": "[免费参加] AI视频创作 · AI创作大赛",
+      "coverUrl": "https://aitop100app-1251510006.cos.ap-shanghai.myqcloud.com/article/undefined/52520ab9-c2d4-4cf1-9f59-234a29fd47d6.png",
+      "sources": [
+        {
+          "id": "aitop100",
+          "name": "AITOP100",
+          "url": "https://www.aitop100.cn/infomation/details/35006.html"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 67,
+      "nicheReasons": [
+        "垂直野生源头"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "tc-195esgr",
+      "title": "知乎知学堂大模型挑战赛：复杂表格识别与内容理解",
+      "url": "https://tianchi.aliyun.com/competition/entrance/532511",
+      "organizer": "知乎知学堂 × 阿里云天池",
+      "region": "domestic",
+      "format": "online",
+      "location": "线上（阿里云天池）",
+      "startDate": null,
+      "deadline": "2026-12-31T23:59:59+08:00",
+      "dateText": "进行中 ~ 2026-12-31",
+      "prizeText": "总奖金池 ¥20,000",
+      "prizeAmountCny": 20000,
+      "hasCashPrize": true,
+      "hasResourceSupport": true,
+      "noCodeFriendly": false,
+      "participantsCount": null,
+      "tags": [
+        "大模型应用",
+        "文档理解",
+        "阿里云天池"
+      ],
+      "summary": "面向图片和 PDF 文件中的复杂表格识别、结构恢复、内容提取与推理计算挑战。",
+      "coverUrl": "https://img.alicdn.com/imgextra/i4/O1CN01H22UNR4GfoG2vGkk_!!6000000003527-2-tps-1440-330.png",
+      "sources": [
+        {
+          "id": "tianchi",
+          "name": "阿里云天池",
+          "url": "https://tianchi.aliyun.com/competition/entrance/532511"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 58,
+      "nicheReasons": [
+        "中小奖池不卷"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "tc-19zdljo",
+      "title": "OpenLET 具身智能挑战赛",
+      "url": "https://tianchi.aliyun.com/competition/entrance/532514",
+      "organizer": "乐聚智能 × 北京通研院 × 阿里云天池",
+      "region": "domestic",
+      "format": "online",
+      "location": "线上（阿里云天池）",
+      "startDate": null,
+      "deadline": "2026-12-31T23:59:59+08:00",
+      "dateText": "进行中 ~ 2026-12-31",
+      "prizeText": "总奖金池 ¥500,000",
+      "prizeAmountCny": 500000,
+      "hasCashPrize": true,
+      "hasResourceSupport": true,
+      "noCodeFriendly": false,
+      "participantsCount": null,
+      "tags": [
+        "硬件/具身",
+        "算法打榜",
+        "阿里云天池",
+        "开源赏金"
+      ],
+      "summary": "基于「夸父」人形机器人开源数据集与仿真/真机环境进行工业操作任务算法打榜与方案优化。",
+      "coverUrl": "https://img.alicdn.com/imgextra/i1/O1CN01v241kYQRL0F5qXVU_!!6000000000647-2-tps-2880-660.png",
+      "sources": [
+        {
+          "id": "tianchi",
+          "name": "阿里云天池",
+          "url": "https://tianchi.aliyun.com/competition/entrance/532514"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 52,
+      "nicheReasons": [],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "ht-6qro57",
+      "title": "绿联首届黑客松挑战赛 · AI NAS「Skills 生态共创计划」",
+      "url": "https://hackertrip.space/hackathon/ht-ugreen-ai-nas-hackathon-2026-bff1d72b",
+      "organizer": "HackerTrip 收录主办方",
+      "region": "domestic",
+      "format": "hybrid",
+      "location": "报名、开发与作品提交全程在官网在线完成；入围后远程实机验证。2027年1月9日获奖队伍线下颁奖，精确地点官方未公布，不编",
+      "startDate": "2026-11-09T00:00:00+08:00",
+      "deadline": "2027-01-09T23:59:59+08:00",
+      "dateText": "Nov 9, 2026 – Jan 9, 2027",
+      "prizeText": "现金合计人民币 34,000 元，另有实物",
+      "prizeAmountCny": 34000,
+      "hasCashPrize": true,
+      "hasResourceSupport": true,
+      "noCodeFriendly": false,
+      "participantsCount": 1,
+      "tags": [
+        "黑客松",
+        "线上",
+        "MCP / Skill",
+        "硬件/具身",
+        "开源赏金"
+      ],
+      "summary": "现金合计人民币 34,000 元，另有实物：第一名 1 组 15,000 元并额外奖励绿联 AI NAS iDX6011 Pro 一台；第二名 1 组 10,000 元、第三名 1 组 5,000 元、创新奖 2 组各 2,000 元，后三档另各奖励代言人同款惊喜联接礼盒一份",
+      "coverUrl": "https://hackathon.ugnas.com/assets/landing/images/one.png",
+      "sources": [
+        {
+          "id": "hackertrip",
+          "name": "HackerTrip",
+          "url": "https://hackertrip.space/hackathon/ht-ugreen-ai-nas-hackathon-2026-bff1d72b"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 98,
+      "nicheReasons": [
+        "垂直野生源头",
+        "低竞争(仅1人参与)",
+        "前沿新赛道"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "dp-t042h8",
+      "title": "Open Agentic Web Challenge",
+      "url": "https://cognizant-agenticweb.devpost.com/",
+      "organizer": "Cognizant",
+      "region": "overseas",
+      "format": "online",
+      "location": "Online",
+      "startDate": "2026-11-11T00:00:00Z",
+      "deadline": "2027-01-11T23:59:59Z",
+      "dateText": "Nov 11, 2026 - Jan 11, 2027",
+      "prizeText": "$10,000（约 ¥7.2万）",
+      "prizeAmountCny": 72000,
+      "hasCashPrize": true,
+      "hasResourceSupport": false,
+      "noCodeFriendly": false,
+      "participantsCount": 2410,
+      "tags": [
+        "海外美元",
+        "Machine Learning/AI",
+        "Web",
+        "Social Good",
+        "Agent",
+        "AI向善"
+      ],
+      "summary": "主办：Cognizant · about 1 month left · Machine Learning/AI / Web / Social Good",
+      "coverUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/839/029/datas/medium_square.png",
+      "sources": [
+        {
+          "id": "devpost",
+          "name": "Devpost",
+          "url": "https://cognizant-agenticweb.devpost.com/"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 71,
+      "nicheReasons": [
+        "海外信息差",
+        "前沿新赛道",
+        "首届/共创型"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "dp-xwq5h8",
+      "title": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
+      "url": "https://cloud9.devpost.com/",
+      "organizer": "Cloud9",
+      "region": "overseas",
+      "format": "online",
+      "location": "Online",
+      "startDate": "2026-11-17T00:00:00Z",
+      "deadline": "2027-01-12T23:59:59Z",
+      "dateText": "Nov 17, 2026 - Jan 12, 2027",
+      "prizeText": "$25,000（约 ¥18万）",
+      "prizeAmountCny": 180000,
+      "hasCashPrize": true,
+      "hasResourceSupport": false,
+      "noCodeFriendly": false,
+      "participantsCount": 1448,
+      "tags": [
+        "海外美元",
+        "Databases",
+        "Gaming",
+        "Machine Learning/AI",
+        "黑客松"
+      ],
+      "summary": "主办：Cloud9 · about 2 months left · Databases / Gaming / Machine Learning/AI",
+      "coverUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/636/541/datas/medium_square.png",
+      "sources": [
+        {
+          "id": "devpost",
+          "name": "Devpost",
+          "url": "https://cloud9.devpost.com/"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 46,
+      "nicheReasons": [
+        "海外信息差"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "dp-14ata81",
+      "title": "Build with AI - PICO Space Program",
+      "url": "https://pico-space-program.devpost.com/",
+      "organizer": "XR Bootcamp",
+      "region": "overseas",
+      "format": "online",
+      "location": "Online",
+      "startDate": "2026-11-18T00:00:00Z",
+      "deadline": "2027-02-01T23:59:59Z",
+      "dateText": "Nov 18, 2026 - Feb 01, 2027",
+      "prizeText": "$50,000（约 ¥36万）",
+      "prizeAmountCny": 360000,
+      "hasCashPrize": true,
+      "hasResourceSupport": false,
+      "noCodeFriendly": false,
+      "participantsCount": 475,
+      "tags": [
+        "海外美元",
+        "AR/VR",
+        "Machine Learning/AI",
+        "Web",
+        "开源赏金"
+      ],
+      "summary": "主办：XR Bootcamp · 2 months left · AR/VR / Machine Learning/AI / Web",
+      "coverUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/941/845/datas/medium_square.png",
+      "sources": [
+        {
+          "id": "devpost",
+          "name": "Devpost",
+          "url": "https://pico-space-program.devpost.com/"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 60,
+      "nicheReasons": [
+        "海外信息差"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "lp-6qtzfo",
+      "title": "OPC 超级派 暨 iCAN 2026 全国总决赛",
+      "url": "https://lianpu.com/event/opc-chao-ji-pai-ji-ican-2026-quan-guo-zong-jue-sai",
+      "organizer": "联谱 Lianpu 收录",
+      "region": "domestic",
+      "format": "online",
+      "location": "线上",
+      "startDate": null,
+      "deadline": null,
+      "dateText": "近期举行（见联谱详情）",
+      "prizeText": "奖金 / 孵化权益见活动页",
+      "prizeAmountCny": 0,
+      "hasCashPrize": false,
+      "hasResourceSupport": false,
+      "noCodeFriendly": false,
+      "participantsCount": null,
+      "tags": [
+        "联谱精选",
+        "黑客松/赛",
+        "独立开发/变现"
+      ],
+      "summary": "OPC 超级派 暨 iCAN 2026 全国总决赛",
+      "coverUrl": "",
+      "sources": [
+        {
+          "id": "lianpu",
+          "name": "联谱 Lianpu",
+          "url": "https://lianpu.com/event/opc-chao-ji-pai-ji-ican-2026-quan-guo-zong-jue-sai"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 78,
+      "nicheReasons": [
+        "垂直野生源头",
+        "前沿新赛道"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "lp-4i9ej",
+      "title": "OPC 搞钱派 Vol.41 | OPC 创新创业大赛",
+      "url": "https://lianpu.com/event/opc-gaoqianpai-vol41-opc-chuangxin-chuangye-dasai",
+      "organizer": "联谱 Lianpu 收录",
+      "region": "domestic",
+      "format": "online",
+      "location": "线上",
+      "startDate": null,
+      "deadline": null,
+      "dateText": "近期举行（见联谱详情）",
+      "prizeText": "奖金 / 孵化权益见活动页",
+      "prizeAmountCny": 0,
+      "hasCashPrize": false,
+      "hasResourceSupport": false,
+      "noCodeFriendly": false,
+      "participantsCount": null,
+      "tags": [
+        "联谱精选",
+        "黑客松/赛",
+        "独立开发/变现"
+      ],
+      "summary": "OPC 搞钱派 Vol.41 | OPC 创新创业大赛",
+      "coverUrl": "",
+      "sources": [
+        {
+          "id": "lianpu",
+          "name": "联谱 Lianpu",
+          "url": "https://lianpu.com/event/opc-gaoqianpai-vol41-opc-chuangxin-chuangye-dasai"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 78,
+      "nicheReasons": [
+        "垂直野生源头",
+        "前沿新赛道"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "lp-qxqc42",
+      "title": "MoonBit 重磅发布 Meetup 暨黑客松季度决赛",
+      "url": "https://lianpu.com/event/moonbit-1-0-meetup-hackathon-quarter-final",
+      "organizer": "联谱 Lianpu 收录",
+      "region": "domestic",
+      "format": "online",
+      "location": "线上",
+      "startDate": null,
+      "deadline": null,
+      "dateText": "近期举行（见联谱详情）",
+      "prizeText": "奖金 / 孵化权益见活动页",
+      "prizeAmountCny": 0,
+      "hasCashPrize": false,
+      "hasResourceSupport": false,
+      "noCodeFriendly": false,
+      "participantsCount": null,
+      "tags": [
+        "联谱精选",
+        "黑客松/赛",
+        "黑客松"
+      ],
+      "summary": "MoonBit 重磅发布 Meetup 暨黑客松季度决赛",
+      "coverUrl": "",
+      "sources": [
+        {
+          "id": "lianpu",
+          "name": "联谱 Lianpu",
+          "url": "https://lianpu.com/event/moonbit-1-0-meetup-hackathon-quarter-final"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 67,
+      "nicheReasons": [
+        "垂直野生源头"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "lp-5dyjkd",
+      "title": "当世界走向熵增，硬件黑客松要逆行创新 | 2026 极客营",
+      "url": "https://lianpu.com/event/dang-shi-jie-zou-xiang-shang-zeng-ying-jian-hei-ke-song-yao",
+      "organizer": "联谱 Lianpu 收录",
+      "region": "domestic",
+      "format": "online",
+      "location": "线上",
+      "startDate": null,
+      "deadline": null,
+      "dateText": "近期举行（见联谱详情）",
+      "prizeText": "奖金 / 孵化权益见活动页",
+      "prizeAmountCny": 0,
+      "hasCashPrize": false,
+      "hasResourceSupport": true,
+      "noCodeFriendly": false,
+      "participantsCount": null,
+      "tags": [
+        "联谱精选",
+        "黑客松/赛",
+        "黑客松",
+        "硬件/具身"
+      ],
+      "summary": "当世界走向熵增，硬件黑客松要逆行创新 | 2026 极客营",
+      "coverUrl": "",
+      "sources": [
+        {
+          "id": "lianpu",
+          "name": "联谱 Lianpu",
+          "url": "https://lianpu.com/event/dang-shi-jie-zou-xiang-shang-zeng-ying-jian-hei-ke-song-yao"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 67,
+      "nicheReasons": [
+        "垂直野生源头"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "lp-3rht5f",
+      "title": "第五元素 - AI x 数据创新赛 | 杭州",
+      "url": "https://lianpu.com/event/di-wu-yuan-su-ai-x-shu-ju-chuang-xin-sai-hang-zhou",
+      "organizer": "联谱 Lianpu 收录",
+      "region": "domestic",
+      "format": "offline",
+      "location": "杭州",
+      "startDate": null,
+      "deadline": null,
+      "dateText": "近期举行（见联谱详情）",
+      "prizeText": "奖金 / 孵化权益见活动页",
+      "prizeAmountCny": 0,
+      "hasCashPrize": false,
+      "hasResourceSupport": false,
+      "noCodeFriendly": false,
+      "participantsCount": null,
+      "tags": [
+        "联谱精选",
+        "黑客松/赛"
+      ],
+      "summary": "第五元素 - AI x 数据创新赛 | 杭州",
+      "coverUrl": "",
+      "sources": [
+        {
+          "id": "lianpu",
+          "name": "联谱 Lianpu",
+          "url": "https://lianpu.com/event/di-wu-yuan-su-ai-x-shu-ju-chuang-xin-sai-hang-zhou"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 67,
+      "nicheReasons": [
+        "垂直野生源头"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "jj-ja5pc8",
+      "title": "10 万美金奖池！Meta Earth 全球黑客松正式开放报名",
+      "url": "https://juejin.cn/post/7708657724620570664",
+      "organizer": "稀土掘金首发公告",
+      "region": "domestic",
+      "format": "online",
+      "location": "线上",
+      "startDate": null,
+      "deadline": null,
+      "dateText": "发布于 2026-11-16",
+      "prizeText": "10 万美金奖池",
+      "prizeAmountCny": 720000,
+      "hasCashPrize": true,
+      "hasResourceSupport": false,
+      "noCodeFriendly": false,
+      "participantsCount": null,
+      "tags": [
+        "掘金线索",
+        "黑客松"
+      ],
+      "summary": "11 月 16 日，MetaEarth Hackathon 2026: HARBOR 正式开放全球报名！",
+      "coverUrl": "",
+      "sources": [
+        {
+          "id": "juejin",
+          "name": "稀土掘金",
+          "url": "https://juejin.cn/post/7708657724620570664"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 64,
+      "nicheReasons": [
+        "社区首发"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "jj-1x5llj1",
+      "title": "500 万总奖池，2026 Rokid 全球开发大赛报名开启！更有声网Agora对话式 AI 专项奖等你挑战！",
+      "url": "https://juejin.cn/post/7704464448325828608",
+      "organizer": "稀土掘金首发公告",
+      "region": "domestic",
+      "format": "online",
+      "location": "线上",
+      "startDate": null,
+      "deadline": null,
+      "dateText": "发布于 2026-11-05",
+      "prizeText": "500 万总奖池",
+      "prizeAmountCny": 5000000,
+      "hasCashPrize": true,
+      "hasResourceSupport": false,
+      "noCodeFriendly": false,
+      "participantsCount": null,
+      "tags": [
+        "掘金线索"
+      ],
+      "summary": "声网和 RTE 开发者社区此次与乐奇携手合作，源于我们对开发者生态建设的共同期待。 好的开发者生态不只是提供更多的技术能力，更重要的是让这些能力更容易被调用、组合和创造",
+      "coverUrl": "",
+      "sources": [
+        {
+          "id": "juejin",
+          "name": "稀土掘金",
+          "url": "https://juejin.cn/post/7704464448325828608"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 64,
+      "nicheReasons": [
+        "社区首发"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "jj-8k4hxp",
+      "title": "AI应用皆可报名，上海开源大赛 「开源AI工具赛道」解读",
+      "url": "https://juejin.cn/post/7680804938548756507",
+      "organizer": "稀土掘金首发公告",
+      "region": "domestic",
+      "format": "offline",
+      "location": "见原文公告",
+      "startDate": null,
+      "deadline": null,
+      "dateText": "发布于 2026-09-02",
+      "prizeText": "见掘金原文",
+      "prizeAmountCny": 0,
+      "hasCashPrize": false,
+      "hasResourceSupport": false,
+      "noCodeFriendly": false,
+      "participantsCount": null,
+      "tags": [
+        "掘金线索",
+        "开源赏金"
+      ],
+      "summary": "2026上海开源软件应用创新大赛正火热报名中。本次大赛由开源中国主办，设 AI+工业软件、智算云、开",
+      "coverUrl": "",
+      "sources": [
+        {
+          "id": "juejin",
+          "name": "稀土掘金",
+          "url": "https://juejin.cn/post/7680804938548756507"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 64,
+      "nicheReasons": [
+        "社区首发"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "jj-szkmrv",
+      "title": "上海开源大赛为选手提供专属token优惠",
+      "url": "https://juejin.cn/post/7684111931514634259",
+      "organizer": "稀土掘金首发公告",
+      "region": "domestic",
+      "format": "offline",
+      "location": "见原文公告",
+      "startDate": null,
+      "deadline": null,
+      "dateText": "发布于 2026-09-11",
+      "prizeText": "见掘金原文",
+      "prizeAmountCny": 0,
+      "hasCashPrize": false,
+      "hasResourceSupport": true,
+      "noCodeFriendly": false,
+      "participantsCount": null,
+      "tags": [
+        "掘金线索",
+        "开源赏金"
+      ],
+      "summary": "2026上海开源软件应用创新大赛报名进行中，一项面向参赛选手的福利同步上线：模力方舟为大赛选手提供t",
+      "coverUrl": "",
+      "sources": [
+        {
+          "id": "juejin",
+          "name": "稀土掘金",
+          "url": "https://juejin.cn/post/7684111931514634259"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 64,
+      "nicheReasons": [
+        "社区首发"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "jj-lpic0r",
+      "title": "从具身智能到桌面小装置，北京开源创新赛硬件赛道面向全国创客开放",
+      "url": "https://juejin.cn/post/7687542245027332096",
+      "organizer": "稀土掘金首发公告",
+      "region": "domestic",
+      "format": "offline",
+      "location": "见原文公告",
+      "startDate": null,
+      "deadline": null,
+      "dateText": "发布于 2026-09-21",
+      "prizeText": "见掘金原文",
+      "prizeAmountCny": 0,
+      "hasCashPrize": false,
+      "hasResourceSupport": true,
+      "noCodeFriendly": false,
+      "participantsCount": null,
+      "tags": [
+        "掘金线索",
+        "硬件/具身",
+        "开源赏金"
+      ],
+      "summary": "开源最早从代码开始，后来有人把电路图、结构件模型和固件一起分享到互联网上，硬件图纸也能被下载、被改进",
+      "coverUrl": "",
+      "sources": [
+        {
+          "id": "juejin",
+          "name": "稀土掘金",
+          "url": "https://juejin.cn/post/7687542245027332096"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 64,
+      "nicheReasons": [
+        "社区首发"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    },
+    {
+      "id": "jj-wizqwn",
+      "title": "2026上海开源大赛奖金公布，共57个获奖名额，特设学生奖",
+      "url": "https://juejin.cn/post/7688638938341818403",
+      "organizer": "稀土掘金首发公告",
+      "region": "domestic",
+      "format": "offline",
+      "location": "见原文公告",
+      "startDate": null,
+      "deadline": null,
+      "dateText": "发布于 2026-09-24",
+      "prizeText": "见掘金原文",
+      "prizeAmountCny": 0,
+      "hasCashPrize": true,
+      "hasResourceSupport": false,
+      "noCodeFriendly": false,
+      "participantsCount": null,
+      "tags": [
+        "掘金线索",
+        "开源赏金"
+      ],
+      "summary": "9月22日，2026上海开源软件应用创新大赛公布奖金方案。三个赛道独立评奖，基础奖项30个，另设三类",
+      "coverUrl": "",
+      "sources": [
+        {
+          "id": "juejin",
+          "name": "稀土掘金",
+          "url": "https://juejin.cn/post/7688638938341818403"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 64,
+      "nicheReasons": [
+        "社区首发"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-28T10:49:53.286Z"
+    }
+  ]
+}
