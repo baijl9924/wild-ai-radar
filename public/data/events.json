@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-29T06:14:39.704Z",
-  "durationMs": 3868,
+  "generatedAt": "2026-11-29T20:05:51.437Z",
+  "durationMs": 3676,
   "stats": {
-    "total": 68,
-    "rawTotal": 71,
+    "total": 69,
+    "rawTotal": 72,
     "dedupedCount": 3,
-    "newlyDiscoveredCount": 2,
+    "newlyDiscoveredCount": 1,
     "sourcesOk": 9,
     "sourcesTotal": 10
   },
@@ -17,9 +17,9 @@
       "category": "国内野生黑客松聚合",
       "status": "ok",
       "count": 9,
-      "latencyMs": 612,
+      "latencyMs": 633,
       "error": null,
-      "checkedAt": "2026-11-29T06:14:39.704Z"
+      "checkedAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "devpost",
@@ -28,9 +28,9 @@
       "category": "海外线上美元赛",
       "status": "ok",
       "count": 25,
-      "latencyMs": 660,
+      "latencyMs": 651,
       "error": null,
-      "checkedAt": "2026-11-29T06:14:39.704Z"
+      "checkedAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "lablab",
@@ -39,31 +39,9 @@
       "category": "海外线上美元赛",
       "status": "ok",
       "count": 1,
-      "latencyMs": 1625,
+      "latencyMs": 1171,
       "error": null,
-      "checkedAt": "2026-11-29T06:14:39.704Z"
-    },
-    {
-      "id": "aitop100",
-      "name": "AITOP100",
-      "url": "https://www.aitop100.cn/activity/index.html",
-      "category": "国内野生 AI 创作赛",
-      "status": "ok",
-      "count": 15,
-      "latencyMs": 2718,
-      "error": null,
-      "checkedAt": "2026-11-29T06:14:39.704Z"
-    },
-    {
-      "id": "modelscope",
-      "name": "魔搭社区",
-      "url": "https://modelscope.cn/brand/view/ModelScope",
-      "category": "国内大厂与开源平台",
-      "status": "ok",
-      "count": 9,
-      "latencyMs": 2925,
-      "error": null,
-      "checkedAt": "2026-11-29T06:14:39.704Z"
+      "checkedAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "waytoagi",
@@ -72,9 +50,9 @@
       "category": "国内野生 AI 社区",
       "status": "ok",
       "count": 1,
-      "latencyMs": 3146,
+      "latencyMs": 2009,
       "error": null,
-      "checkedAt": "2026-11-29T06:14:39.704Z"
+      "checkedAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "tianchi",
@@ -83,9 +61,31 @@
       "category": "国内大厂与开源平台",
       "status": "ok",
       "count": 3,
-      "latencyMs": 3349,
+      "latencyMs": 2328,
       "error": null,
-      "checkedAt": "2026-11-29T06:14:39.704Z"
+      "checkedAt": "2026-11-29T20:05:51.437Z"
+    },
+    {
+      "id": "modelscope",
+      "name": "魔搭社区",
+      "url": "https://modelscope.cn/brand/view/ModelScope",
+      "category": "国内大厂与开源平台",
+      "status": "ok",
+      "count": 9,
+      "latencyMs": 2381,
+      "error": null,
+      "checkedAt": "2026-11-29T20:05:51.437Z"
+    },
+    {
+      "id": "aitop100",
+      "name": "AITOP100",
+      "url": "https://www.aitop100.cn/activity/index.html",
+      "category": "国内野生 AI 创作赛",
+      "status": "ok",
+      "count": 15,
+      "latencyMs": 2390,
+      "error": null,
+      "checkedAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "lianpu",
@@ -93,10 +93,10 @@
       "url": "https://www.lianpu.com/",
       "category": "国内野生黑客松聚合",
       "status": "ok",
-      "count": 4,
-      "latencyMs": 3525,
+      "count": 5,
+      "latencyMs": 2890,
       "error": null,
-      "checkedAt": "2026-11-29T06:14:39.704Z"
+      "checkedAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "juejin",
@@ -105,9 +105,9 @@
       "category": "国内开发者开源赏金",
       "status": "empty",
       "count": 0,
-      "latencyMs": 3804,
+      "latencyMs": 3624,
       "error": null,
-      "checkedAt": "2026-11-29T06:14:39.704Z"
+      "checkedAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "manual",
@@ -118,7 +118,7 @@
       "count": 4,
       "latencyMs": 0,
       "error": null,
-      "checkedAt": "2026-11-29T06:14:39.704Z"
+      "checkedAt": "2026-11-29T20:05:51.437Z"
     }
   ],
   "events": [
@@ -162,7 +162,7 @@
         "中小奖池不卷"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z"
+      "lastSeenAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "ms-15o84j0",
@@ -210,7 +210,7 @@
         "首届/共创型"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z"
+      "lastSeenAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "manual-ai-youth-good-2026",
@@ -248,7 +248,7 @@
       ],
       "isManual": true,
       "firstSeenAt": "2026-11-28T09:00:00+08:00",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z",
+      "lastSeenAt": "2026-11-29T20:05:51.437Z",
       "nicheScore": 87,
       "nicheReasons": [
         "人工挖掘信息差",
@@ -294,7 +294,7 @@
         "中小奖池不卷"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z"
+      "lastSeenAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "dp-1mmeafm",
@@ -312,7 +312,7 @@
       "hasCashPrize": true,
       "hasResourceSupport": true,
       "noCodeFriendly": false,
-      "participantsCount": 197,
+      "participantsCount": 203,
       "tags": [
         "海外美元",
         "Education",
@@ -320,7 +320,7 @@
         "Social Good",
         "AI向善"
       ],
-      "summary": "主办：BTAJI CREW · 1 day left · Education / Machine Learning/AI / Social Good",
+      "summary": "主办：BTAJI CREW · about 21 hours left · Education / Machine Learning/AI / Social Good",
       "coverUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/622/204/datas/medium_square.png",
       "sources": [
         {
@@ -337,7 +337,7 @@
         "中小奖池不卷"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z"
+      "lastSeenAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "dp-1lesfr2",
@@ -355,7 +355,7 @@
       "hasCashPrize": false,
       "hasResourceSupport": true,
       "noCodeFriendly": false,
-      "participantsCount": 112,
+      "participantsCount": 140,
       "tags": [
         "海外美元",
         "Machine Learning/AI",
@@ -374,13 +374,12 @@
         }
       ],
       "isManual": false,
-      "nicheScore": 70,
+      "nicheScore": 60,
       "nicheReasons": [
-        "海外信息差",
-        "竞争适中(112人)"
+        "海外信息差"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z"
+      "lastSeenAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "dp-12m48gn",
@@ -398,7 +397,7 @@
       "hasCashPrize": true,
       "hasResourceSupport": false,
       "noCodeFriendly": false,
-      "participantsCount": 6109,
+      "participantsCount": 6266,
       "tags": [
         "海外美元",
         "Machine Learning/AI",
@@ -420,7 +419,7 @@
         "海外信息差"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z"
+      "lastSeenAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "ms-1ljydoj",
@@ -462,7 +461,7 @@
         "前沿新赛道"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z"
+      "lastSeenAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "ms-1kzw0sm",
@@ -500,7 +499,7 @@
       "nicheScore": 52,
       "nicheReasons": [],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z"
+      "lastSeenAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "dp-mgf0ya",
@@ -518,7 +517,7 @@
       "hasCashPrize": false,
       "hasResourceSupport": true,
       "noCodeFriendly": false,
-      "participantsCount": 39,
+      "participantsCount": 48,
       "tags": [
         "海外美元",
         "Education",
@@ -527,7 +526,7 @@
         "Agent",
         "高校友好"
       ],
-      "summary": "主办：studentchakra · 2 days left · Education / Machine Learning/AI / Open Ended",
+      "summary": "主办：studentchakra · 1 day left · Education / Machine Learning/AI / Open Ended",
       "coverUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/979/169/datas/medium_square.png",
       "sources": [
         {
@@ -540,10 +539,10 @@
       "nicheScore": 70,
       "nicheReasons": [
         "海外信息差",
-        "竞争适中(39人)"
+        "竞争适中(48人)"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z"
+      "lastSeenAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "dp-15zh0f6",
@@ -561,7 +560,7 @@
       "hasCashPrize": false,
       "hasResourceSupport": true,
       "noCodeFriendly": true,
-      "participantsCount": 297,
+      "participantsCount": 310,
       "tags": [
         "海外美元",
         "Beginner Friendly",
@@ -586,7 +585,7 @@
         "首届/共创型"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z"
+      "lastSeenAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "ai100-1mqpj36",
@@ -625,7 +624,7 @@
         "垂直野生源头"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z"
+      "lastSeenAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "dp-1mjbz4k",
@@ -643,7 +642,7 @@
       "hasCashPrize": false,
       "hasResourceSupport": true,
       "noCodeFriendly": false,
-      "participantsCount": 7,
+      "participantsCount": 8,
       "tags": [
         "海外美元",
         "Machine Learning/AI"
@@ -661,10 +660,10 @@
       "nicheScore": 78,
       "nicheReasons": [
         "海外信息差",
-        "低竞争(仅7人参与)"
+        "低竞争(仅8人参与)"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z"
+      "lastSeenAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "dp-w1te3z",
@@ -677,12 +676,12 @@
       "startDate": "2026-11-04T00:00:00Z",
       "deadline": "2026-12-04T23:59:59Z",
       "dateText": "Nov 04 - Dec 04, 2026",
-      "prizeText": "社区荣誉 / 奖品见详情",
+      "prizeText": "6 项非现金/工具奖品",
       "prizeAmountCny": 0,
-      "hasCashPrize": true,
-      "hasResourceSupport": false,
+      "hasCashPrize": false,
+      "hasResourceSupport": true,
       "noCodeFriendly": true,
-      "participantsCount": 392,
+      "participantsCount": 403,
       "tags": [
         "海外美元",
         "Beginner Friendly",
@@ -691,7 +690,7 @@
         "黑客松",
         "高校友好"
       ],
-      "summary": "主办：Open Health AI Collective · 6 days left · Beginner Friendly / Health / Machine Learning/AI",
+      "summary": "主办：Open Health AI Collective · 5 days left · Beginner Friendly / Health / Machine Learning/AI",
       "coverUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/788/362/datas/medium_square.png",
       "sources": [
         {
@@ -706,7 +705,7 @@
         "海外信息差"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z"
+      "lastSeenAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "dp-1lhsx4e",
@@ -724,14 +723,14 @@
       "hasCashPrize": true,
       "hasResourceSupport": true,
       "noCodeFriendly": true,
-      "participantsCount": 20167,
+      "participantsCount": 20728,
       "tags": [
         "海外美元",
         "Beginner Friendly",
         "Machine Learning/AI",
         "Open Ended"
       ],
-      "summary": "主办：Kiro · 6 days left · Beginner Friendly / Machine Learning/AI / Open Ended",
+      "summary": "主办：Kiro · 5 days left · Beginner Friendly / Machine Learning/AI / Open Ended",
       "coverUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/585/149/datas/medium_square.png",
       "sources": [
         {
@@ -746,7 +745,7 @@
         "海外信息差"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z"
+      "lastSeenAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "dp-1jrfy6u",
@@ -785,7 +784,7 @@
         "低竞争(仅1人参与)"
       ],
       "firstSeenAt": "2026-11-29T06:14:39.704Z",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z"
+      "lastSeenAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "manual-alipay-agent-emergence-2026",
@@ -829,7 +828,7 @@
       ],
       "isManual": true,
       "firstSeenAt": "2026-11-28T09:30:00+08:00",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z",
+      "lastSeenAt": "2026-11-29T20:05:51.437Z",
       "nicheScore": 98,
       "nicheReasons": [
         "人工挖掘信息差",
@@ -876,7 +875,7 @@
         "中小奖池不卷"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z"
+      "lastSeenAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "ai100-p2c3c1",
@@ -917,7 +916,7 @@
         "中小奖池不卷"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z"
+      "lastSeenAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "ai100-noe2v6",
@@ -957,7 +956,7 @@
         "垂直野生源头"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z"
+      "lastSeenAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "dp-1tccc8w",
@@ -975,14 +974,14 @@
       "hasCashPrize": true,
       "hasResourceSupport": false,
       "noCodeFriendly": false,
-      "participantsCount": 694,
+      "participantsCount": 705,
       "tags": [
         "海外美元",
         "AR/VR",
         "Design",
         "Machine Learning/AI"
       ],
-      "summary": "主办：Devpost · 9 days left · AR/VR / Design / Machine Learning/AI",
+      "summary": "主办：Devpost · 8 days left · AR/VR / Design / Machine Learning/AI",
       "coverUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/837/067/datas/medium_square.png",
       "sources": [
         {
@@ -998,7 +997,7 @@
         "中小奖池不卷"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z"
+      "lastSeenAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "dp-187gzgx",
@@ -1016,14 +1015,14 @@
       "hasCashPrize": true,
       "hasResourceSupport": true,
       "noCodeFriendly": true,
-      "participantsCount": 875,
+      "participantsCount": 916,
       "tags": [
         "海外美元",
         "Beginner Friendly",
         "Open Ended",
         "Machine Learning/AI"
       ],
-      "summary": "主办：cite & slayy · 9 days left · Beginner Friendly / Open Ended / Machine Learning/AI",
+      "summary": "主办：cite & slayy · 8 days left · Beginner Friendly / Open Ended / Machine Learning/AI",
       "coverUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/785/867/datas/medium_square.png",
       "sources": [
         {
@@ -1039,7 +1038,7 @@
         "中小奖池不卷"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z"
+      "lastSeenAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "dp-17xhdry",
@@ -1057,14 +1056,14 @@
       "hasCashPrize": true,
       "hasResourceSupport": false,
       "noCodeFriendly": true,
-      "participantsCount": 2590,
+      "participantsCount": 2660,
       "tags": [
         "海外美元",
         "Design",
         "Machine Learning/AI",
         "Low/No Code"
       ],
-      "summary": "主办：Google · 9 days left · Design / Machine Learning/AI / Low/No Code",
+      "summary": "主办：Google · 8 days left · Design / Machine Learning/AI / Low/No Code",
       "coverUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/779/699/datas/medium_square.png",
       "sources": [
         {
@@ -1079,7 +1078,7 @@
         "海外信息差"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z"
+      "lastSeenAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "manual-youdianling-ai-game-2026",
@@ -1116,7 +1115,7 @@
       ],
       "isManual": true,
       "firstSeenAt": "2026-11-28T09:40:00+08:00",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z",
+      "lastSeenAt": "2026-11-29T20:05:51.437Z",
       "nicheScore": 74,
       "nicheReasons": [
         "人工挖掘信息差"
@@ -1138,14 +1137,14 @@
       "hasCashPrize": false,
       "hasResourceSupport": true,
       "noCodeFriendly": false,
-      "participantsCount": 879,
+      "participantsCount": 899,
       "tags": [
         "海外美元",
         "Education",
         "Machine Learning/AI",
         "Web"
       ],
-      "summary": "主办：Yasir Insights · 11 days left · Education / Machine Learning/AI / Web",
+      "summary": "主办：Yasir Insights · 10 days left · Education / Machine Learning/AI / Web",
       "coverUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/723/285/datas/medium_square.png",
       "sources": [
         {
@@ -1160,7 +1159,7 @@
         "海外信息差"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z"
+      "lastSeenAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "ms-97cbdb",
@@ -1197,7 +1196,7 @@
       "nicheScore": 52,
       "nicheReasons": [],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z"
+      "lastSeenAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "ai100-rblh2z",
@@ -1238,7 +1237,7 @@
         "中小奖池不卷"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z"
+      "lastSeenAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "dp-5xzry1",
@@ -1256,14 +1255,14 @@
       "hasCashPrize": true,
       "hasResourceSupport": true,
       "noCodeFriendly": true,
-      "participantsCount": 312,
+      "participantsCount": 328,
       "tags": [
         "海外美元",
         "Beginner Friendly",
         "Machine Learning/AI",
         "Open Ended"
       ],
-      "summary": "主办：AI OpenBuild · 12 days left · Beginner Friendly / Machine Learning/AI / Open Ended",
+      "summary": "主办：AI OpenBuild · 11 days left · Beginner Friendly / Machine Learning/AI / Open Ended",
       "coverUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/785/560/datas/medium_square.png",
       "sources": [
         {
@@ -1279,7 +1278,7 @@
         "中小奖池不卷"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z"
+      "lastSeenAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "manual-zheshang-lingzhu-2026",
@@ -1317,55 +1316,13 @@
       ],
       "isManual": true,
       "firstSeenAt": "2026-11-28T09:35:00+08:00",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z",
+      "lastSeenAt": "2026-11-29T20:05:51.437Z",
       "nicheScore": 93,
       "nicheReasons": [
         "人工挖掘信息差",
         "前沿新赛道",
         "中小奖池不卷"
       ]
-    },
-    {
-      "id": "dp-tk39v6",
-      "title": "Relate by Neo4j Hackathon",
-      "url": "https://relate.devpost.com/",
-      "organizer": "Neo4j",
-      "region": "overseas",
-      "format": "online",
-      "location": "Online",
-      "startDate": "2026-11-11T00:00:00Z",
-      "deadline": "2026-12-11T23:59:59Z",
-      "dateText": "Nov 11 - Dec 11, 2026",
-      "prizeText": "3 项非现金/工具奖品",
-      "prizeAmountCny": 0,
-      "hasCashPrize": false,
-      "hasResourceSupport": true,
-      "noCodeFriendly": false,
-      "participantsCount": 999,
-      "tags": [
-        "海外美元",
-        "Databases",
-        "Machine Learning/AI",
-        "Productivity",
-        "黑客松",
-        "开源赏金"
-      ],
-      "summary": "主办：Neo4j · 13 days left · Databases / Machine Learning/AI / Productivity",
-      "coverUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/838/437/datas/medium_square.png",
-      "sources": [
-        {
-          "id": "devpost",
-          "name": "Devpost",
-          "url": "https://relate.devpost.com/"
-        }
-      ],
-      "isManual": false,
-      "nicheScore": 60,
-      "nicheReasons": [
-        "海外信息差"
-      ],
-      "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z"
     },
     {
       "id": "dp-1ifqzhr",
@@ -1383,7 +1340,7 @@
       "hasCashPrize": true,
       "hasResourceSupport": false,
       "noCodeFriendly": false,
-      "participantsCount": 601,
+      "participantsCount": 614,
       "tags": [
         "海外美元",
         "Machine Learning/AI",
@@ -1392,7 +1349,7 @@
         "黑客松",
         "开源赏金"
       ],
-      "summary": "主办：AWS · 13 days left · Machine Learning/AI / Productivity / Web",
+      "summary": "主办：AWS · 12 days left · Machine Learning/AI / Productivity / Web",
       "coverUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/715/013/datas/medium_square.png",
       "sources": [
         {
@@ -1407,7 +1364,49 @@
         "海外信息差"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z"
+      "lastSeenAt": "2026-11-29T20:05:51.437Z"
+    },
+    {
+      "id": "dp-tk39v6",
+      "title": "Relate by Neo4j Hackathon",
+      "url": "https://relate.devpost.com/",
+      "organizer": "Neo4j",
+      "region": "overseas",
+      "format": "online",
+      "location": "Online",
+      "startDate": "2026-11-11T00:00:00Z",
+      "deadline": "2026-12-11T23:59:59Z",
+      "dateText": "Nov 11 - Dec 11, 2026",
+      "prizeText": "社区荣誉 / 奖品见详情",
+      "prizeAmountCny": 0,
+      "hasCashPrize": true,
+      "hasResourceSupport": false,
+      "noCodeFriendly": false,
+      "participantsCount": 1025,
+      "tags": [
+        "海外美元",
+        "Databases",
+        "Machine Learning/AI",
+        "Productivity",
+        "黑客松",
+        "开源赏金"
+      ],
+      "summary": "主办：Neo4j · 12 days left · Databases / Machine Learning/AI / Productivity",
+      "coverUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/838/437/datas/medium_square.png",
+      "sources": [
+        {
+          "id": "devpost",
+          "name": "Devpost",
+          "url": "https://relate.devpost.com/"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 46,
+      "nicheReasons": [
+        "海外信息差"
+      ],
+      "firstSeenAt": "2026-11-28T10:45:08.403Z",
+      "lastSeenAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "ht-rxi4v2",
@@ -1446,7 +1445,7 @@
         "低竞争(仅4人参与)"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z"
+      "lastSeenAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "wta-nm6e7s",
@@ -1486,7 +1485,7 @@
         "首届/共创型"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z"
+      "lastSeenAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "ll-8jyrzi",
@@ -1513,7 +1512,7 @@
         "MCP / Skill",
         "黑客松"
       ],
-      "summary": "RegisterOnlineDEC 11 - 13479AGENT STACK 48 - AI Agents & Tools HackathonA 48-hour online hackathon to build specialized AI agents or the tools that power them — including APIs, MCP servers, SDKs, connectors, integrations",
+      "summary": "RegisterOnlineDEC 11 - 13499AGENT STACK 48 - AI Agents & Tools HackathonA 48-hour online hackathon to build specialized AI agents or the tools that power them — including APIs, MCP servers, SDKs, connectors, integrations",
       "coverUrl": "https://lablab.build/_next/image?url=https%3A%2F%2Fstorage.googleapis.com%2Flablab-static-eu%2Fevents%2FAGENT-STACK-48_Hackathon_Thumbnail_-05_l4k8o0a7hdc5fwd7v8mj9uoo.jpg&w=1920&q=75",
       "sources": [
         {
@@ -1530,7 +1529,7 @@
         "前沿新赛道"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z"
+      "lastSeenAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "ai100-1m6qbp8",
@@ -1569,7 +1568,7 @@
         "中小奖池不卷"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z"
+      "lastSeenAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "ai100-1lwqq09",
@@ -1609,7 +1608,7 @@
         "垂直野生源头"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z"
+      "lastSeenAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "ai100-nydok5",
@@ -1647,7 +1646,7 @@
         "垂直野生源头"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z"
+      "lastSeenAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "dp-17cudyq",
@@ -1665,7 +1664,7 @@
       "hasCashPrize": true,
       "hasResourceSupport": true,
       "noCodeFriendly": false,
-      "participantsCount": 2853,
+      "participantsCount": 2906,
       "tags": [
         "海外美元",
         "IoT",
@@ -1674,7 +1673,7 @@
         "黑客松",
         "硬件/具身"
       ],
-      "summary": "主办：QNX · 17 days left · IoT / Machine Learning/AI / Open Ended",
+      "summary": "主办：QNX · 16 days left · IoT / Machine Learning/AI / Open Ended",
       "coverUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/522/477/datas/medium_square.jpg",
       "sources": [
         {
@@ -1689,7 +1688,7 @@
         "海外信息差"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z"
+      "lastSeenAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "dp-ql1tlv",
@@ -1707,7 +1706,7 @@
       "hasCashPrize": true,
       "hasResourceSupport": false,
       "noCodeFriendly": true,
-      "participantsCount": 614,
+      "participantsCount": 626,
       "tags": [
         "海外美元",
         "Low/No Code",
@@ -1716,7 +1715,7 @@
         "Agent",
         "开源赏金"
       ],
-      "summary": "主办：HETIC · 20 days left · Low/No Code / Machine Learning/AI / Productivity",
+      "summary": "主办：HETIC · 19 days left · Low/No Code / Machine Learning/AI / Productivity",
       "coverUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/366/043/datas/medium_square.png",
       "sources": [
         {
@@ -1732,7 +1731,7 @@
         "中小奖池不卷"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z"
+      "lastSeenAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "ht-oga7ve",
@@ -1750,7 +1749,7 @@
       "hasCashPrize": true,
       "hasResourceSupport": true,
       "noCodeFriendly": false,
-      "participantsCount": 13,
+      "participantsCount": 14,
       "tags": [
         "黑客松",
         "混合",
@@ -1776,11 +1775,11 @@
       "nicheScore": 98,
       "nicheReasons": [
         "垂直野生源头",
-        "低竞争(仅13人参与)",
+        "低竞争(仅14人参与)",
         "首届/共创型"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z"
+      "lastSeenAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "ht-1gkehc7",
@@ -1821,7 +1820,7 @@
         "首届/共创型"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z"
+      "lastSeenAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "ht-prlxji",
@@ -1860,7 +1859,7 @@
         "竞争适中(52人)"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z"
+      "lastSeenAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "ai100-1n0p4s5",
@@ -1900,7 +1899,7 @@
         "垂直野生源头"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z"
+      "lastSeenAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "ht-y8rvg7",
@@ -1940,7 +1939,7 @@
         "首届/共创型"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z"
+      "lastSeenAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "dp-okw7h0",
@@ -1958,14 +1957,14 @@
       "hasCashPrize": true,
       "hasResourceSupport": false,
       "noCodeFriendly": true,
-      "participantsCount": 1575,
+      "participantsCount": 1615,
       "tags": [
         "海外美元",
         "Beginner Friendly",
         "Machine Learning/AI",
         "Open Ended"
       ],
-      "summary": "主办：Arbiter  · 22 days left · Beginner Friendly / Machine Learning/AI / Open Ended",
+      "summary": "主办：Arbiter  · 21 days left · Beginner Friendly / Machine Learning/AI / Open Ended",
       "coverUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/004/995/823/datas/medium_square.jpg",
       "sources": [
         {
@@ -1981,7 +1980,7 @@
         "中小奖池不卷"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z"
+      "lastSeenAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "dp-yqoyk5",
@@ -1999,7 +1998,7 @@
       "hasCashPrize": true,
       "hasResourceSupport": true,
       "noCodeFriendly": false,
-      "participantsCount": 6030,
+      "participantsCount": 6173,
       "tags": [
         "海外美元",
         "Machine Learning/AI",
@@ -2007,7 +2006,7 @@
         "Productivity",
         "开源赏金"
       ],
-      "summary": "主办：Atlassian · 24 days left · Machine Learning/AI / Enterprise / Productivity",
+      "summary": "主办：Atlassian · 23 days left · Machine Learning/AI / Enterprise / Productivity",
       "coverUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/624/479/datas/medium_square.png",
       "sources": [
         {
@@ -2022,7 +2021,7 @@
         "海外信息差"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z"
+      "lastSeenAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "ht-4t8ds7",
@@ -2062,7 +2061,7 @@
         "低竞争(仅2人参与)"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z"
+      "lastSeenAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "ht-jcw69m",
@@ -2080,7 +2079,7 @@
       "hasCashPrize": false,
       "hasResourceSupport": true,
       "noCodeFriendly": false,
-      "participantsCount": 23,
+      "participantsCount": 24,
       "tags": [
         "黑客松",
         "线上"
@@ -2098,10 +2097,10 @@
       "nicheScore": 85,
       "nicheReasons": [
         "垂直野生源头",
-        "低竞争(仅23人参与)"
+        "低竞争(仅24人参与)"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z"
+      "lastSeenAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "dp-1qji4uf",
@@ -2119,7 +2118,7 @@
       "hasCashPrize": true,
       "hasResourceSupport": true,
       "noCodeFriendly": true,
-      "participantsCount": 853,
+      "participantsCount": 885,
       "tags": [
         "海外美元",
         "Beginner Friendly",
@@ -2127,7 +2126,7 @@
         "Machine Learning/AI",
         "硬件/具身"
       ],
-      "summary": "主办：Shail & Sharaf · 28 days left · Beginner Friendly / IoT / Machine Learning/AI",
+      "summary": "主办：Shail & Sharaf · 27 days left · Beginner Friendly / IoT / Machine Learning/AI",
       "coverUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/989/370/datas/medium_square.png",
       "sources": [
         {
@@ -2142,7 +2141,7 @@
         "海外信息差"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z"
+      "lastSeenAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "ms-9r8d9a",
@@ -2180,7 +2179,7 @@
         "首届/共创型"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z"
+      "lastSeenAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "ai100-1mgpxe7",
@@ -2220,7 +2219,7 @@
         "垂直野生源头"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z"
+      "lastSeenAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "ai100-neeh67",
@@ -2260,7 +2259,7 @@
         "垂直野生源头"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z"
+      "lastSeenAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "ms-rlgyv8",
@@ -2299,7 +2298,7 @@
         "首届/共创型"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z"
+      "lastSeenAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "ai100-mru61e",
@@ -2338,7 +2337,7 @@
         "首届/共创型"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z"
+      "lastSeenAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "ms-17c5qou",
@@ -2376,7 +2375,7 @@
         "低竞争(仅19人参与)"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z"
+      "lastSeenAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "ms-ll7u2c",
@@ -2414,7 +2413,7 @@
         "低竞争(仅1人参与)"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z"
+      "lastSeenAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "ai100-oschn2",
@@ -2455,7 +2454,7 @@
         "中小奖池不卷"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z"
+      "lastSeenAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "ai100-mkfo3a",
@@ -2494,7 +2493,7 @@
         "垂直野生源头"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z"
+      "lastSeenAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "tc-195esgr",
@@ -2533,7 +2532,7 @@
         "中小奖池不卷"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z"
+      "lastSeenAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "tc-19zdljo",
@@ -2571,7 +2570,7 @@
       "nicheScore": 52,
       "nicheReasons": [],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z"
+      "lastSeenAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "ht-6qro57",
@@ -2614,7 +2613,7 @@
         "前沿新赛道"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z"
+      "lastSeenAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "dp-t042h8",
@@ -2632,7 +2631,7 @@
       "hasCashPrize": true,
       "hasResourceSupport": true,
       "noCodeFriendly": false,
-      "participantsCount": 2495,
+      "participantsCount": 2569,
       "tags": [
         "海外美元",
         "Machine Learning/AI",
@@ -2658,7 +2657,7 @@
         "首届/共创型"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z"
+      "lastSeenAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "dp-xwq5h8",
@@ -2676,7 +2675,7 @@
       "hasCashPrize": true,
       "hasResourceSupport": false,
       "noCodeFriendly": false,
-      "participantsCount": 1498,
+      "participantsCount": 1531,
       "tags": [
         "海外美元",
         "Databases",
@@ -2699,7 +2698,7 @@
         "海外信息差"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z"
+      "lastSeenAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "dp-5dcagi",
@@ -2717,7 +2716,7 @@
       "hasCashPrize": true,
       "hasResourceSupport": false,
       "noCodeFriendly": false,
-      "participantsCount": 15,
+      "participantsCount": 21,
       "tags": [
         "海外美元",
         "DevOps",
@@ -2737,10 +2736,10 @@
       "nicheScore": 78,
       "nicheReasons": [
         "海外信息差",
-        "低竞争(仅15人参与)"
+        "低竞争(仅21人参与)"
       ],
       "firstSeenAt": "2026-11-29T06:14:39.704Z",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z"
+      "lastSeenAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "dp-14ata81",
@@ -2758,7 +2757,7 @@
       "hasCashPrize": true,
       "hasResourceSupport": false,
       "noCodeFriendly": false,
-      "participantsCount": 492,
+      "participantsCount": 499,
       "tags": [
         "海外美元",
         "AR/VR",
@@ -2781,7 +2780,7 @@
         "海外信息差"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z"
+      "lastSeenAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "lp-5dyjkd",
@@ -2821,7 +2820,7 @@
         "垂直野生源头"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z"
+      "lastSeenAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "lp-3rht5f",
@@ -2859,7 +2858,7 @@
         "垂直野生源头"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z"
+      "lastSeenAt": "2026-11-29T20:05:51.437Z"
     },
     {
       "id": "lp-1uth4ag",
@@ -2898,7 +2897,46 @@
         "垂直野生源头"
       ],
       "firstSeenAt": "2026-11-28T23:27:12.912Z",
-      "lastSeenAt": "2026-11-29T06:14:39.704Z"
+      "lastSeenAt": "2026-11-29T20:05:51.437Z"
+    },
+    {
+      "id": "lp-xr0m31",
+      "title": "V2Fun 2026 3D AI 黑客松",
+      "url": "https://lianpu.com/event/v2fun-2026-3d-ai-hei-ke-song",
+      "organizer": "联谱 Lianpu 收录",
+      "region": "domestic",
+      "format": "online",
+      "location": "线上",
+      "startDate": null,
+      "deadline": null,
+      "dateText": "近期举行（见联谱详情）",
+      "prizeText": "奖金 / 孵化权益见活动页",
+      "prizeAmountCny": 0,
+      "hasCashPrize": false,
+      "hasResourceSupport": false,
+      "noCodeFriendly": false,
+      "participantsCount": null,
+      "tags": [
+        "联谱精选",
+        "黑客松/赛",
+        "黑客松"
+      ],
+      "summary": "V2Fun 2026 3D AI 黑客松",
+      "coverUrl": "",
+      "sources": [
+        {
+          "id": "lianpu",
+          "name": "联谱 Lianpu",
+          "url": "https://lianpu.com/event/v2fun-2026-3d-ai-hei-ke-song"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 67,
+      "nicheReasons": [
+        "垂直野生源头"
+      ],
+      "firstSeenAt": "2026-11-29T20:05:51.437Z",
+      "lastSeenAt": "2026-11-29T20:05:51.437Z"
     }
   ]
 }
