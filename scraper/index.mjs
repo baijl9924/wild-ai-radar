@@ -7,6 +7,13 @@ import { scrapeWaytoAGI, SOURCE_META as WAYTOAGI_META } from './adapters/waytoag
 import { scrapeJuejin, SOURCE_META as JUEJIN_META } from './adapters/juejin.mjs';
 import { scrapeLablab, SOURCE_META as LABLAB_META } from './adapters/lablab.mjs';
 import { scrapeTianchi, SOURCE_META as TIANCHI_META } from './adapters/tianchi.mjs';
+import { scrapeHuodongxing, SOURCE_META as HUODONGXING_META } from './adapters/huodongxing.mjs';
+import { scrapeBhuntr, SOURCE_META as BHUNTR_META } from './adapters/bhuntr.mjs';
+import { scrapeDataFountain, SOURCE_META as DATAFOUNTAIN_META } from './adapters/datafountain.mjs';
+import { scrapeTencentComp, SOURCE_META as TENCENT_META } from './adapters/tencent.mjs';
+import { scrapeMlh, SOURCE_META as MLH_META } from './adapters/mlh.mjs';
+import { scrapeHackQuest, SOURCE_META as HACKQUEST_META } from './adapters/hackquest.mjs';
+import { scrapeSuperteam, SOURCE_META as SUPERTEAM_META } from './adapters/superteam.mjs';
 import {
   cleanText,
   computeNicheScore,
@@ -23,14 +30,21 @@ import {
 
 export const ADAPTERS = [
   { meta: HACKERTRIP_META, run: scrapeHackerTrip },
-  { meta: MODELSCOPE_META, run: scrapeModelScope },
-  { meta: DEVPOST_META, run: scrapeDevpost },
-  { meta: AITOP100_META, run: scrapeAiTop100 },
+  { meta: HUODONGXING_META, run: scrapeHuodongxing },
   { meta: LIANPU_META, run: scrapeLianpu },
+  { meta: BHUNTR_META, run: scrapeBhuntr },
+  { meta: AITOP100_META, run: scrapeAiTop100 },
   { meta: WAYTOAGI_META, run: scrapeWaytoAGI },
-  { meta: LABLAB_META, run: scrapeLablab },
+  { meta: MODELSCOPE_META, run: scrapeModelScope },
   { meta: TIANCHI_META, run: scrapeTianchi },
+  { meta: DATAFOUNTAIN_META, run: scrapeDataFountain },
+  { meta: TENCENT_META, run: scrapeTencentComp },
   { meta: JUEJIN_META, run: scrapeJuejin },
+  { meta: DEVPOST_META, run: scrapeDevpost },
+  { meta: LABLAB_META, run: scrapeLablab },
+  { meta: HACKQUEST_META, run: scrapeHackQuest },
+  { meta: MLH_META, run: scrapeMlh },
+  { meta: SUPERTEAM_META, run: scrapeSuperteam },
 ];
 
 function mergeItem(existing, incoming) {

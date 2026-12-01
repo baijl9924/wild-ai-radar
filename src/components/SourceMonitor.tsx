@@ -41,7 +41,7 @@ export const SourceMonitor: React.FC<SourceMonitorProps> = ({
         )}
       </div>
 
-      <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-5">
+      <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6">
         {sources.map((s) => {
           const active = selectedSource === s.id;
           const ok = s.status === 'ok';

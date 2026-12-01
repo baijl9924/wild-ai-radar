@@ -176,11 +176,20 @@ export function estimatePrizeCny(text = '') {
     return Math.round(val);
   }
 
-  // Match USD / $
-  const usdMatch = s.match(/(?:\$|USD\s*)(\d+(?:\.\d+)?)(k|K)?/) || s.match(/(\d+(?:\.\d+)?)\s*(?:美元|美金|USD)/i);
+  // Match USD / USDC / USDT / $
+  const usdMatch =
+    s.match(/(?:\$|USD[CT]?\s*)(\d+(?:\.\d+)?)(k|K)?/) ||
+    s.match(/(\d+(?:\.\d+)?)(k|K)?\s*(?:美元|美金|USD|USDC|USDT)/i);
   if (usdMatch) {
     const mult = usdMatch[2] ? 1000 : 1;
     return Math.round(Number(usdMatch[1]) * mult * 7.2);
+  }
+
+  // Match TWD / NT$
+  const twdMatch = s.match(/(?:NT\$|TWD\s*)(\d+(?:\.\d+)?)(k|K)?/) || s.match(/(\d+(?:\.\d+)?)\s*(?:新台幣|新台币|TWD)/i);
+  if (twdMatch) {
+    const mult = twdMatch[2] ? 1000 : 1;
+    return Math.round(Number(twdMatch[1]) * mult * 0.225);
   }
 
   // Match EUR / €
@@ -258,15 +267,18 @@ export function computeNicheScore(item) {
   if (sourceIds.includes('manual')) {
     score += 18;
     reasons.push('人工挖掘信息差');
-  } else if (sourceIds.some((id) => ['hackertrip', 'lianpu', 'waytoagi', 'aitop100'].includes(id))) {
+  } else if (sourceIds.some((id) => ['hackertrip', 'huodongxing', 'lianpu', 'waytoagi', 'aitop100', 'bhuntr'].includes(id))) {
     score += 15;
     reasons.push('垂直野生源头');
-  } else if (sourceIds.some((id) => ['lablab', 'juejin'].includes(id))) {
+  } else if (sourceIds.some((id) => ['lablab', 'juejin', 'superteam', 'hackquest'].includes(id))) {
     score += 12;
-    reasons.push('社区首发');
-  } else if (sourceIds.includes('devpost')) {
+    reasons.push('社区/赏金首发');
+  } else if (sourceIds.some((id) => ['devpost', 'mlh'].includes(id))) {
     score += 8;
     reasons.push('海外信息差');
+  } else if (sourceIds.some((id) => ['datafountain', 'tencent'].includes(id))) {
+    score += 6;
+    reasons.push('垂直行业赛');
   }
 
   // 2. Participant count signal (low participants = huge opportunity!)
