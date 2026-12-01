@@ -146,5 +146,54 @@ export async function scrapeAiBetas() {
     });
   });
 
+  // 3. Also scan /aigc_events listing to capture next-month / newly launched headline contests (e.g. Jan 2027)
+  try {
+    const listRes = await fetchWithTimeout('https://www.aibetas.com/aigc_events');
+    if (listRes.ok) {
+      const listHtml = await listRes.text();
+      const $l = cheerio.load(listHtml);
+      $l('a[href*="/aigc_events/"]').each((_, el) => {
+        const $a = $l(el);
+        const url = cleanText($a.attr('href') || '');
+        if (!url || seen.has(url) || /\/aigc_events\/?$/.test(url)) return;
+        const rawTitle = cleanText($a.attr('title') || $a.text());
+        if (!rawTitle || rawTitle.length < 8 || /查看详情|了解更多|更多赛事/.test(rawTitle)) return;
+        seen.add(url);
+
+        const [mainTitle, inlineMeta] = rawTitle.split(/[｜|]/).map(cleanText);
+        const prizeAmountCny = estimatePrizeCny(rawTitle);
+        const prizeMatch = rawTitle.match(/((?:一等奖|总奖池|总奖金|奖金池|最高奖金|最高|奖金)[^，,。！!｜|]{2,18})/);
+
+        items.push({
+          id: stableId('ab', url),
+          title: mainTitle || rawTitle,
+          url,
+          organizer: 'AIBetas 赛事精选',
+          region: 'domestic',
+          format: 'online',
+          location: '线上（AIBetas 精选）',
+          startDate: null,
+          deadline: null,
+          dateText: '火热征集中（含跨月/2027赛程）',
+          prizeText: prizeMatch
+            ? cleanText(prizeMatch[1])
+            : prizeAmountCny > 0
+              ? `约 ¥${prizeAmountCny >= 10000 ? `${Math.round((prizeAmountCny / 10000) * 10) / 10}万` : prizeAmountCny.toLocaleString()}`
+              : '见 AIBetas 详情页',
+          prizeAmountCny,
+          hasCashPrize: prizeAmountCny > 0 || /奖金|奖池|万|元/.test(rawTitle),
+          hasResourceSupport: detectResourceSupport(rawTitle),
+          noCodeFriendly: detectNoCodeFriendly(rawTitle) || /短剧|视频|绘画|创作/.test(rawTitle),
+          participantsCount: null,
+          tags: inferTags(rawTitle, ['AIBetas', '跨月新赛']),
+          summary: inlineMeta || rawTitle,
+          coverUrl: '',
+          sources: [{ id: SOURCE_META.id, name: SOURCE_META.name, url }],
+          isManual: false,
+        });
+      });
+    }
+  } catch {}
+
   return items;
 }

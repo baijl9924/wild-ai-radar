@@ -21,6 +21,9 @@ import { scrapeHackerNews, SOURCE_META as HACKERNEWS_META } from './adapters/hac
 import { scrapeZcool, SOURCE_META as ZCOOL_META } from './adapters/zcool.mjs';
 import { scrapeGithubBounties, SOURCE_META as GITHUB_BOUNTIES_META } from './adapters/github_bounties.mjs';
 import { scrapeNewUnivs, SOURCE_META as NEWUNIVS_META } from './adapters/newunivs.mjs';
+import { scrapeDrivenData, SOURCE_META as DRIVENDATA_META } from './adapters/drivendata.mjs';
+import { scrape52Jingsai, SOURCE_META as JINGSAI52_META } from './adapters/jingsai52.mjs';
+import { scrape1zj, SOURCE_META as ZHENGJI1ZJ_META } from './adapters/zhengji1zj.mjs';
 import {
   cleanText,
   computeNicheScore,
@@ -43,6 +46,8 @@ export const ADAPTERS = [
   { meta: HUODONGXING_META, run: scrapeHuodongxing },
   { meta: LIANPU_META, run: scrapeLianpu },
   { meta: BHUNTR_META, run: scrapeBhuntr },
+  { meta: JINGSAI52_META, run: scrape52Jingsai },
+  { meta: ZHENGJI1ZJ_META, run: scrape1zj },
   { meta: NEWUNIVS_META, run: scrapeNewUnivs },
   { meta: WAYTOAGI_META, run: scrapeWaytoAGI },
   { meta: MODELSCOPE_META, run: scrapeModelScope },
@@ -52,6 +57,7 @@ export const ADAPTERS = [
   { meta: JUEJIN_META, run: scrapeJuejin },
   { meta: V2EX_META, run: scrapeV2ex },
   { meta: DEVPOST_META, run: scrapeDevpost },
+  { meta: DRIVENDATA_META, run: scrapeDrivenData },
   { meta: LABLAB_META, run: scrapeLablab },
   { meta: DEVTO_META, run: scrapeDevto },
   { meta: HACKERNEWS_META, run: scrapeHackerNews },

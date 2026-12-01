@@ -108,5 +108,27 @@
     "sourceName": "手动收录",
     "nicheBoost": 24,
     "addedAt": "2026-12-01T08:40:00+08:00"
+  },
+  {
+    "id": "manual-asia-ai-video-2026",
+    "title": "2026 亚洲 AI 视频大赛",
+    "url": "https://www.aibetas.com/aigc_events",
+    "organizer": "亚洲 AI 视频大赛组委会",
+    "region": "domestic",
+    "format": "online",
+    "location": "线上征集（时代风貌 / 青春创意 / 科幻未来 / 行业应用）",
+    "deadline": "2027-01-31T23:59:59+08:00",
+    "dateText": "持续征集中 ~ 2027-01-31",
+    "prizeText": "多赛道现金奖项与展映曝光（见官网）",
+    "prizeAmountCny": 0,
+    "hasCashPrize": true,
+    "hasResourceSupport": false,
+    "noCodeFriendly": true,
+    "tags": ["小比赛", "AIGC创作", "AI视频", "跨年赛程"],
+    "summary": "持续到 2027 年 1 月底的 AI 短片与视频创意赛，设青春创意、科幻未来、行业应用等赛道，个人创作者用可灵/即梦/海螺即可参与。",
+    "sourceId": "manual",
+    "sourceName": "手动收录",
+    "nicheBoost": 16,
+    "addedAt": "2026-12-01T09:30:00+08:00"
   }
 ]
