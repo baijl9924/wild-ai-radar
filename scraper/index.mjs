@@ -2,6 +2,7 @@ import { scrapeHackerTrip, SOURCE_META as HACKERTRIP_META } from './adapters/hac
 import { scrapeModelScope, SOURCE_META as MODELSCOPE_META } from './adapters/modelscope.mjs';
 import { scrapeDevpost, SOURCE_META as DEVPOST_META } from './adapters/devpost.mjs';
 import { scrapeAiTop100, SOURCE_META as AITOP100_META } from './adapters/aitop100.mjs';
+import { scrapeAiBetas, SOURCE_META as AIBETAS_META } from './adapters/aibetas.mjs';
 import { scrapeLianpu, SOURCE_META as LIANPU_META } from './adapters/lianpu.mjs';
 import { scrapeWaytoAGI, SOURCE_META as WAYTOAGI_META } from './adapters/waytoagi.mjs';
 import { scrapeJuejin, SOURCE_META as JUEJIN_META } from './adapters/juejin.mjs';
@@ -14,6 +15,9 @@ import { scrapeTencentComp, SOURCE_META as TENCENT_META } from './adapters/tence
 import { scrapeMlh, SOURCE_META as MLH_META } from './adapters/mlh.mjs';
 import { scrapeHackQuest, SOURCE_META as HACKQUEST_META } from './adapters/hackquest.mjs';
 import { scrapeSuperteam, SOURCE_META as SUPERTEAM_META } from './adapters/superteam.mjs';
+import { scrapeV2ex, SOURCE_META as V2EX_META } from './adapters/v2ex.mjs';
+import { scrapeDevto, SOURCE_META as DEVTO_META } from './adapters/devto.mjs';
+import { scrapeHackerNews, SOURCE_META as HACKERNEWS_META } from './adapters/hackernews.mjs';
 import {
   cleanText,
   computeNicheScore,
@@ -29,19 +33,23 @@ import {
 } from './utils.mjs';
 
 export const ADAPTERS = [
+  { meta: AIBETAS_META, run: scrapeAiBetas },
+  { meta: AITOP100_META, run: scrapeAiTop100 },
   { meta: HACKERTRIP_META, run: scrapeHackerTrip },
   { meta: HUODONGXING_META, run: scrapeHuodongxing },
   { meta: LIANPU_META, run: scrapeLianpu },
   { meta: BHUNTR_META, run: scrapeBhuntr },
-  { meta: AITOP100_META, run: scrapeAiTop100 },
   { meta: WAYTOAGI_META, run: scrapeWaytoAGI },
   { meta: MODELSCOPE_META, run: scrapeModelScope },
   { meta: TIANCHI_META, run: scrapeTianchi },
   { meta: DATAFOUNTAIN_META, run: scrapeDataFountain },
   { meta: TENCENT_META, run: scrapeTencentComp },
   { meta: JUEJIN_META, run: scrapeJuejin },
+  { meta: V2EX_META, run: scrapeV2ex },
   { meta: DEVPOST_META, run: scrapeDevpost },
   { meta: LABLAB_META, run: scrapeLablab },
+  { meta: DEVTO_META, run: scrapeDevto },
+  { meta: HACKERNEWS_META, run: scrapeHackerNews },
   { meta: HACKQUEST_META, run: scrapeHackQuest },
   { meta: MLH_META, run: scrapeMlh },
   { meta: SUPERTEAM_META, run: scrapeSuperteam },
