@@ -42,8 +42,8 @@ export async function scrapeDevto() {
 
     const estDeadlineIso = new Date(pubTs + 28 * 86400 * 1000).toISOString();
     const fullText = `${title} ${desc} ${(a.tag_list || []).join(' ')}`;
-    const prizeAmountCny = estimatePrizeCny(fullText);
     const usdMatch = fullText.match(/\$[\d,]+(?:\.\d+)?[kK]?/);
+    const prizeAmountCny = estimatePrizeCny(usdMatch ? usdMatch[0] : title);
     const prizeText = usdMatch
       ? `${usdMatch[0]}（${formatCnyApprox(prizeAmountCny)}）`
       : prizeAmountCny > 0

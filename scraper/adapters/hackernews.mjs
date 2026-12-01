@@ -18,7 +18,7 @@ export const SOURCE_META = {
 
 const CONTEST_TITLE_RE = /\b(hackathon|buildathon|challenge|competition|bounty|prize|contest)\b/i;
 const AI_TOPIC_RE = /\b(ai|llm|agent|agents|mcp|ml|gpt|claude|gemini|model|coding|app|open[- ]source|time[- ]series|robotics)\b/i;
-const SKIP_TITLE_RE = /(compare & rank|projects|recap|winners|won |how i built|lessons|postmortem|why |hiring|who is hiring|bench|leaderboard)/i;
+const SKIP_TITLE_RE = /(^ask hn:|netflix prize|compare & rank|projects|recap|winners|won |how i built|lessons|postmortem|why |hiring|who is hiring|bench|leaderboard)/i;
 
 export async function scrapeHackerNews() {
   const queries = ['hackathon AI', 'AI challenge prize', 'agent competition'];
