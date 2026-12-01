@@ -25,7 +25,9 @@ function stripHtml(s = '') {
 export async function scrapeDevpost() {
   const urls = [
     'https://devpost.com/api/hackathons?status[]=open&status[]=upcoming&themes[]=Machine%20Learning%2FAI&challenge_type[]=online&order_by=recently-added&per_page=24',
-    'https://devpost.com/api/hackathons?status[]=open&status[]=upcoming&themes[]=Machine%20Learning%2FAI&challenge_type[]=online&order_by=prize-amount&per_page=12',
+    'https://devpost.com/api/hackathons?status[]=open&status[]=upcoming&themes[]=Machine%20Learning%2FAI&challenge_type[]=online&order_by=prize-amount&per_page=10',
+    'https://devpost.com/api/hackathons?status[]=open&themes[]=Beginner%20Friendly&challenge_type[]=online&order_by=recently-added&per_page=16',
+    'https://devpost.com/api/hackathons?status[]=open&themes[]=Social%20Good&challenge_type[]=online&order_by=recently-added&per_page=12',
   ];
 
   const seen = new Set();

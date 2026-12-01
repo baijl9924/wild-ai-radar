@@ -64,6 +64,7 @@ export default function App() {
   const [onlyNew, setOnlyNew] = useState(false);
   const [onlySoon, setOnlySoon] = useState(false);
   const [onlyHighNiche, setOnlyHighNiche] = useState(false);
+  const [onlySmall, setOnlySmall] = useState(false);
   const [onlyCash, setOnlyCash] = useState(false);
   const [onlyOnline, setOnlyOnline] = useState(false);
   const [onlyNoCode, setOnlyNoCode] = useState(false);
@@ -220,6 +221,12 @@ export default function App() {
       if (onlyNew && !isNewlyDiscovered(e, nowMs, 72)) return false;
       if (onlySoon && !(cd.urgency === 'critical' || cd.urgency === 'soon')) return false;
       if (onlyHighNiche && e.nicheScore < 75) return false;
+      if (onlySmall) {
+        const isSmallTag = e.tags.some((t) => /小比赛|开源赏金|美元赏金|高校小赛|beginner friendly|新手/i.test(t));
+        const lowComp = typeof e.participantsCount === 'number' && e.participantsCount <= 150;
+        const smallPrize = e.prizeAmountCny > 0 && e.prizeAmountCny <= 60000;
+        if (!isSmallTag && !lowComp && !smallPrize) return false;
+      }
       if (onlyCash && !e.hasCashPrize) return false;
       if (onlyOnline && e.format !== 'online') return false;
       if (onlyNoCode && !e.noCodeFriendly) return false;
@@ -255,6 +262,7 @@ export default function App() {
     onlyNew,
     onlySoon,
     onlyHighNiche,
+    onlySmall,
     onlyCash,
     onlyOnline,
     onlyNoCode,
@@ -271,6 +279,7 @@ export default function App() {
     setOnlyNew(false);
     setOnlySoon(false);
     setOnlyHighNiche(false);
+    setOnlySmall(false);
     setOnlyCash(false);
     setOnlyOnline(false);
     setOnlyNoCode(false);
@@ -284,6 +293,7 @@ export default function App() {
     onlyNew ||
     onlySoon ||
     onlyHighNiche ||
+    onlySmall ||
     onlyCash ||
     onlyOnline ||
     onlyNoCode ||
@@ -647,6 +657,9 @@ export default function App() {
             </button>
             <button onClick={() => setOnlyHighNiche((v) => !v)} className={chipCls(onlyHighNiche)}>
               💎 高小众 (≥75)
+            </button>
+            <button onClick={() => setOnlySmall((v) => !v)} className={chipCls(onlySmall)}>
+              🌱 小比赛/小赏金
             </button>
             <button onClick={() => setOnlyCash((v) => !v)} className={chipCls(onlyCash)}>
               💰 有现金/美元奖

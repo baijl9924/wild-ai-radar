@@ -18,6 +18,9 @@ import { scrapeSuperteam, SOURCE_META as SUPERTEAM_META } from './adapters/super
 import { scrapeV2ex, SOURCE_META as V2EX_META } from './adapters/v2ex.mjs';
 import { scrapeDevto, SOURCE_META as DEVTO_META } from './adapters/devto.mjs';
 import { scrapeHackerNews, SOURCE_META as HACKERNEWS_META } from './adapters/hackernews.mjs';
+import { scrapeZcool, SOURCE_META as ZCOOL_META } from './adapters/zcool.mjs';
+import { scrapeGithubBounties, SOURCE_META as GITHUB_BOUNTIES_META } from './adapters/github_bounties.mjs';
+import { scrapeNewUnivs, SOURCE_META as NEWUNIVS_META } from './adapters/newunivs.mjs';
 import {
   cleanText,
   computeNicheScore,
@@ -35,10 +38,12 @@ import {
 export const ADAPTERS = [
   { meta: AIBETAS_META, run: scrapeAiBetas },
   { meta: AITOP100_META, run: scrapeAiTop100 },
+  { meta: ZCOOL_META, run: scrapeZcool },
   { meta: HACKERTRIP_META, run: scrapeHackerTrip },
   { meta: HUODONGXING_META, run: scrapeHuodongxing },
   { meta: LIANPU_META, run: scrapeLianpu },
   { meta: BHUNTR_META, run: scrapeBhuntr },
+  { meta: NEWUNIVS_META, run: scrapeNewUnivs },
   { meta: WAYTOAGI_META, run: scrapeWaytoAGI },
   { meta: MODELSCOPE_META, run: scrapeModelScope },
   { meta: TIANCHI_META, run: scrapeTianchi },
@@ -50,6 +55,7 @@ export const ADAPTERS = [
   { meta: LABLAB_META, run: scrapeLablab },
   { meta: DEVTO_META, run: scrapeDevto },
   { meta: HACKERNEWS_META, run: scrapeHackerNews },
+  { meta: GITHUB_BOUNTIES_META, run: scrapeGithubBounties },
   { meta: HACKQUEST_META, run: scrapeHackQuest },
   { meta: MLH_META, run: scrapeMlh },
   { meta: SUPERTEAM_META, run: scrapeSuperteam },

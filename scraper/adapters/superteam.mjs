@@ -47,9 +47,9 @@ export async function scrapeSuperteam() {
     const token = String(b.token || 'USDC').toUpperCase();
     const rawAmt = Number(b.rewardAmount || 0);
     const usdEst = rawAmt * (TOKEN_USD[token] || 1);
-    // Keep substantive bounties (>= $400) or explicit AI/Build/Dev challenges
-    if (usdEst < 400 && !BUILD_OR_HIGH_RE.test(title)) continue;
-    if (usdEst < 200) continue;
+    // Include accessible small bounties ($50+) while still filtering out zero-value or spam tasks
+    if (usdEst < 50) continue;
+    if (usdEst < 150 && !BUILD_OR_HIGH_RE.test(title) && !/challenge|bounty|create|earn/i.test(title)) continue;
 
     const prizeAmountCny = Math.round(usdEst * 7.2);
     const url = `https://earn.superteam.fun/listings/bounty/${b.slug}`;
@@ -78,7 +78,7 @@ export async function scrapeSuperteam() {
       hasResourceSupport: false,
       noCodeFriendly: detectNoCodeFriendly(fullText) || /writing|video|animation|design|content/i.test(title),
       participantsCount: submissions,
-      tags: inferTags(fullText, ['美元赏金', '开源/独立开发', agentAllowed ? 'Agent可参与' : 'Superteam'].filter(Boolean)),
+      tags: inferTags(fullText, ['美元赏金', usdEst <= 600 ? '小比赛' : '开源/独立开发', agentAllowed ? 'Agent可参与' : 'Superteam'].filter(Boolean)),
       summary: summary.slice(0, 220),
       coverUrl: b.sponsor?.logo || '',
       sources: [{ id: SOURCE_META.id, name: SOURCE_META.name, url }],
@@ -86,5 +86,5 @@ export async function scrapeSuperteam() {
     });
   }
 
-  return items.slice(0, 14);
+  return items.slice(0, 20);
 }

@@ -86,5 +86,27 @@
     "sourceName": "手动收录",
     "nicheBoost": 10,
     "addedAt": "2026-11-28T09:40:00+08:00"
+  },
+  {
+    "id": "manual-kunming-guanou-hackathon-2026",
+    "title": "昆明官渡区首届「官鸥黑客松」巅峰赛",
+    "url": "https://www.sohu.com/",
+    "organizer": "昆明市官渡区（文旅 AIGC + OPC 一人公司生态）",
+    "region": "domestic",
+    "format": "hybrid",
+    "location": "线上报名 + 12/28–29 昆明决赛",
+    "deadline": "2026-12-18T23:59:59+08:00",
+    "dateText": "2026-12-01 ~ 2026-12-18（报名）· 12/28–29 决赛",
+    "prizeText": "「零算力费」支持 + 地方孵化补贴与黑客松奖项",
+    "prizeAmountCny": 0,
+    "hasCashPrize": true,
+    "hasResourceSupport": true,
+    "noCodeFriendly": true,
+    "tags": ["小比赛", "黑客松", "OPC", "AIGC创作", "零算力费"],
+    "summary": "12 月 1 日全新开报的地方小众 AI 黑客松，设文旅 AIGC 创作、AI+商贸、AI+康养赛道，主推「一人公司（OPC）」轻量化创业并提供零算力费扶持。",
+    "sourceId": "manual",
+    "sourceName": "手动收录",
+    "nicheBoost": 24,
+    "addedAt": "2026-12-01T08:40:00+08:00"
   }
 ]

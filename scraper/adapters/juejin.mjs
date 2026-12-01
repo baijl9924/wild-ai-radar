@@ -18,10 +18,67 @@ export const SOURCE_META = {
 };
 
 export async function scrapeJuejin() {
-  const queries = ['黑客松 报名 奖金 2026', 'AI 开发者大赛 征集 2026'];
+  const queries = ['黑客松 报名 奖金 2026', 'AI 开发者大赛 征集 2026', 'AI 挑战赛 征文 打卡 2026'];
   const items = [];
   const seen = new Set();
   const now = Date.now();
+
+  // 1. Official Juejin Events API (catches mini challenges like "AI技能挑战赛")
+  try {
+    const evRes = await fetchWithTimeout('https://api.juejin.cn/event_api/v1/event/event_list', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ cursor: 0, count: 20, event_type: 0, order_type: 1 }),
+    });
+    if (evRes.ok) {
+      const evJson = await evRes.json();
+      for (const e of evJson?.data || []) {
+        const title = cleanText(e.title);
+        if (!title || !/挑战赛|大赛|黑客松|征文|征集|创作|技能赛|hackathon/i.test(title)) continue;
+        const endSec = Number(e.event_end_time || 0);
+        const startSec = Number(e.event_start_time || 0);
+        const endMs = endSec > 1e12 ? endSec : endSec * 1000;
+        if (endMs && endMs < now - 2 * 86400 * 1000) continue;
+
+        const url = cleanText(e.url || `https://juejin.cn/events/all`);
+        const key = `ev-${e.event_id || e.id || url}`;
+        if (seen.has(key)) continue;
+        seen.add(key);
+
+        const brief = cleanText(e.brief || '');
+        const combined = `${title} ${brief}`;
+        const prizeAmountCny = estimatePrizeCny(combined);
+        const endIso = endMs ? new Date(endMs).toISOString() : null;
+        const startIso = startSec ? new Date(startSec > 1e12 ? startSec : startSec * 1000).toISOString() : null;
+
+        items.push({
+          id: stableId('jjev', key),
+          title,
+          url,
+          organizer: '稀土掘金官方活动',
+          region: 'domestic',
+          format: detectFormat(`${e.city || ''} ${combined}`),
+          location: cleanText(e.city) || '线上（稀土掘金）',
+          startDate: startIso,
+          deadline: endIso,
+          dateText: endIso ? `截止 ${endIso.slice(0, 10)}` : '进行中（掘金活动）',
+          prizeText: prizeAmountCny > 0 ? `约 ¥${prizeAmountCny.toLocaleString()}` : '周边 / 奖金 / 算力（见掘金活动页）',
+          prizeAmountCny,
+          hasCashPrize: prizeAmountCny > 0 || /奖金|现金|京东卡/.test(combined),
+          hasResourceSupport: detectResourceSupport(combined) || true,
+          noCodeFriendly: detectNoCodeFriendly(combined) || true,
+          participantsCount: null,
+          tags: inferTags(combined, ['掘金官方', '小比赛']),
+          summary: brief.slice(0, 220) || `${title} — 稀土掘金官方开发者活动/小赛。`,
+          coverUrl: e.screenshot || e.image_banner_web || '',
+          sources: [{ id: SOURCE_META.id, name: SOURCE_META.name, url }],
+          isManual: false,
+        });
+      }
+    }
+  } catch {}
+
+  // 2. Juejin community contest announcements search
 
   for (const kw of queries) {
     const res = await fetchWithTimeout('https://api.juejin.cn/search_api/v1/search', {

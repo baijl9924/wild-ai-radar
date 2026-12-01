@@ -267,12 +267,12 @@ export function computeNicheScore(item) {
   if (sourceIds.includes('manual')) {
     score += 18;
     reasons.push('人工挖掘信息差');
-  } else if (sourceIds.some((id) => ['aibetas', 'hackertrip', 'huodongxing', 'lianpu', 'waytoagi', 'aitop100', 'bhuntr'].includes(id))) {
+  } else if (sourceIds.some((id) => ['aibetas', 'zcool', 'newunivs', 'hackertrip', 'huodongxing', 'lianpu', 'waytoagi', 'aitop100', 'bhuntr'].includes(id))) {
     score += 15;
     reasons.push('垂直野生源头');
-  } else if (sourceIds.some((id) => ['v2ex', 'hackernews', 'devto', 'lablab', 'juejin', 'superteam', 'hackquest'].includes(id))) {
+  } else if (sourceIds.some((id) => ['github_bounties', 'v2ex', 'hackernews', 'devto', 'lablab', 'juejin', 'superteam', 'hackquest'].includes(id))) {
     score += 14;
-    reasons.push('论坛/社区一手源');
+    reasons.push('论坛/小赏金一手源');
   } else if (sourceIds.some((id) => ['devpost', 'mlh'].includes(id))) {
     score += 8;
     reasons.push('海外信息差');

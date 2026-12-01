@@ -4,11 +4,11 @@
 
 ## 核心能力
 
-- **20 大公开数据源实时抓取 + 手动收录库（共 21 通道）**：
-  - 国内 AI 赛事聚合站：**AIBetas 赛事日历**、**AITOP100**、**HackerTrip**、**活动行**、**联谱 Lianpu**、**奖金猎人（港澳台/华语）**、**WaytoAGI**
+- **23 大公开数据源实时抓取 + 手动收录库（共 24 通道）**：
+  - 国内 AI 赛事聚合与创意小赛：**AIBetas 赛事日历**、**AITOP100**、**站酷 ZCOOL**、**HackerTrip**、**活动行**、**联谱 Lianpu**、**奖金猎人（港澳台/华语）**、**大学生竞赛网**、**WaytoAGI**
   - 国内大厂与开源平台：**魔搭社区 ModelScope**、**阿里云天池**、**DataFountain**、**腾讯云竞赛**
-  - 国内外开发者论坛一手源：**V2EX 论坛**、**稀土掘金**、**DEV.to 官方挑战赛**、**Hacker News 极客论坛**
-  - 海外线上美元赛与赏金：**Devpost**、**Lablab.ai**、**HackQuest**、**MLH 2027**、**Superteam Earn**
+  - 国内外论坛与开源小赏金：**稀土掘金（含官方活动 API）**、**V2EX 论坛**、**DEV.to 官方挑战赛**、**Hacker News 极客论坛**、**GitHub AI 开源小赏金**
+  - 海外线上美元赛与小赏金：**Devpost（含 Beginner Friendly / Social Good 小赛）**、**Lablab.ai**、**HackQuest**、**MLH 2027**、**Superteam Earn（$50+ 迷你赏金全覆盖）**
   - **手动收录**：支持粘贴腾讯文档、飞书文档、公众号等链接，自动解析公开元数据并入库（`data/manual-submissions.json`）
 - **智能去重与小众指数**：跨平台合并同一比赛、保留多源出处标签；综合来源冷门度、报名人数、前沿赛道关键词计算 **小众指数（0–98）**。
 - **实时倒计时与新发现高亮**：跨抓取周期自动保留 `firstSeenAt`，高亮 72h 内新冒出的野生赛事与 7 天内即将截稿赛事。
