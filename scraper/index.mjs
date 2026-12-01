@@ -24,6 +24,10 @@ import { scrapeNewUnivs, SOURCE_META as NEWUNIVS_META } from './adapters/newuniv
 import { scrapeDrivenData, SOURCE_META as DRIVENDATA_META } from './adapters/drivendata.mjs';
 import { scrape52Jingsai, SOURCE_META as JINGSAI52_META } from './adapters/jingsai52.mjs';
 import { scrape1zj, SOURCE_META as ZHENGJI1ZJ_META } from './adapters/zhengji1zj.mjs';
+import { scrapeHackerEarth, SOURCE_META as HACKEREARTH_META } from './adapters/hackerearth.mjs';
+import { scrapeTaikai, SOURCE_META as TAIKAI_META } from './adapters/taikai.mjs';
+import { scrapeShejijingsai, SOURCE_META as SHEJIJINGSAI_META } from './adapters/shejijingsai.mjs';
+import { scrapeQbitai, SOURCE_META as QBITAI_META } from './adapters/qbitai.mjs';
 import {
   cleanText,
   computeNicheScore,
@@ -42,6 +46,7 @@ export const ADAPTERS = [
   { meta: AIBETAS_META, run: scrapeAiBetas },
   { meta: AITOP100_META, run: scrapeAiTop100 },
   { meta: ZCOOL_META, run: scrapeZcool },
+  { meta: SHEJIJINGSAI_META, run: scrapeShejijingsai },
   { meta: HACKERTRIP_META, run: scrapeHackerTrip },
   { meta: HUODONGXING_META, run: scrapeHuodongxing },
   { meta: LIANPU_META, run: scrapeLianpu },
@@ -50,6 +55,7 @@ export const ADAPTERS = [
   { meta: ZHENGJI1ZJ_META, run: scrape1zj },
   { meta: NEWUNIVS_META, run: scrapeNewUnivs },
   { meta: WAYTOAGI_META, run: scrapeWaytoAGI },
+  { meta: QBITAI_META, run: scrapeQbitai },
   { meta: MODELSCOPE_META, run: scrapeModelScope },
   { meta: TIANCHI_META, run: scrapeTianchi },
   { meta: DATAFOUNTAIN_META, run: scrapeDataFountain },
@@ -58,6 +64,8 @@ export const ADAPTERS = [
   { meta: V2EX_META, run: scrapeV2ex },
   { meta: DEVPOST_META, run: scrapeDevpost },
   { meta: DRIVENDATA_META, run: scrapeDrivenData },
+  { meta: HACKEREARTH_META, run: scrapeHackerEarth },
+  { meta: TAIKAI_META, run: scrapeTaikai },
   { meta: LABLAB_META, run: scrapeLablab },
   { meta: DEVTO_META, run: scrapeDevto },
   { meta: HACKERNEWS_META, run: scrapeHackerNews },

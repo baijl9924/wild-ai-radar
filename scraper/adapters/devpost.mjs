@@ -31,6 +31,9 @@ export async function scrapeDevpost() {
     'https://devpost.com/api/hackathons?status[]=open&themes[]=Low%2FNo%20Code&challenge_type[]=online&order_by=recently-added&per_page=12',
     'https://devpost.com/api/hackathons?status[]=open&themes[]=Open%20Ended&challenge_type[]=online&order_by=recently-added&per_page=14',
     'https://devpost.com/api/hackathons?status[]=open&themes[]=Gaming&challenge_type[]=online&order_by=recently-added&per_page=10',
+    'https://devpost.com/api/hackathons?status[]=open&themes[]=Productivity&challenge_type[]=online&order_by=recently-added&per_page=12',
+    'https://devpost.com/api/hackathons?status[]=open&themes[]=Education&challenge_type[]=online&order_by=recently-added&per_page=12',
+    'https://devpost.com/api/hackathons?status[]=open&themes[]=Design&challenge_type[]=online&order_by=recently-added&per_page=10',
   ];
 
   const seen = new Set();
