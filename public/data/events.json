@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-05T14:08:20.709Z",
-  "durationMs": 7440,
+  "generatedAt": "2026-12-05T20:01:51.398Z",
+  "durationMs": 6999,
   "stats": {
-    "total": 183,
-    "rawTotal": 194,
+    "total": 194,
+    "rawTotal": 205,
     "dedupedCount": 11,
-    "newlyDiscoveredCount": 12,
+    "newlyDiscoveredCount": 14,
     "sourcesOk": 25,
     "sourcesTotal": 31
   },
@@ -17,20 +17,9 @@
       "category": "国内野生黑客松聚合",
       "status": "ok",
       "count": 9,
-      "latencyMs": 1048,
+      "latencyMs": 896,
       "error": null,
-      "checkedAt": "2026-12-05T14:08:20.709Z"
-    },
-    {
-      "id": "newunivs",
-      "name": "大学生竞赛网",
-      "url": "https://www.newunivs.com/",
-      "category": "国内高校 / 协会科技小赛",
-      "status": "error",
-      "count": 0,
-      "latencyMs": 1761,
-      "error": "fetch failed",
-      "checkedAt": "2026-12-05T14:08:20.709Z"
+      "checkedAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "aitop100",
@@ -39,42 +28,20 @@
       "category": "国内野生 AI 创作赛",
       "status": "ok",
       "count": 14,
-      "latencyMs": 1788,
+      "latencyMs": 2460,
       "error": null,
-      "checkedAt": "2026-12-05T14:08:20.709Z"
+      "checkedAt": "2026-12-05T20:01:51.398Z"
     },
     {
-      "id": "devto",
-      "name": "DEV.to 挑战赛",
-      "url": "https://dev.to/challenges",
-      "category": "海外开发者论坛官方挑战赛",
-      "status": "ok",
-      "count": 2,
-      "latencyMs": 2719,
-      "error": null,
-      "checkedAt": "2026-12-05T14:08:20.709Z"
-    },
-    {
-      "id": "52jingsai",
-      "name": "我爱竞赛网",
-      "url": "https://www.52jingsai.com/bisai/keji/",
-      "category": "国内高校 / 地方科技小赛",
-      "status": "ok",
-      "count": 12,
-      "latencyMs": 2772,
-      "error": null,
-      "checkedAt": "2026-12-05T14:08:20.709Z"
-    },
-    {
-      "id": "qbitai",
-      "name": "量子位快讯",
-      "url": "https://www.qbitai.com/",
-      "category": "国内 AI 媒体首发赛事雷达",
-      "status": "empty",
+      "id": "newunivs",
+      "name": "大学生竞赛网",
+      "url": "https://www.newunivs.com/",
+      "category": "国内高校 / 协会科技小赛",
+      "status": "error",
       "count": 0,
-      "latencyMs": 2989,
-      "error": null,
-      "checkedAt": "2026-12-05T14:08:20.709Z"
+      "latencyMs": 2455,
+      "error": "fetch failed",
+      "checkedAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "1zj",
@@ -83,86 +50,31 @@
       "category": "国内市/县/文创与游戏小征集",
       "status": "ok",
       "count": 10,
-      "latencyMs": 3004,
+      "latencyMs": 2460,
       "error": null,
-      "checkedAt": "2026-12-05T14:08:20.709Z"
+      "checkedAt": "2026-12-05T20:01:51.398Z"
     },
     {
-      "id": "mlh",
-      "name": "MLH 2027",
-      "url": "https://mlh.io/seasons/2027/events",
-      "category": "海外全球高校黑客松",
+      "id": "52jingsai",
+      "name": "我爱竞赛网",
+      "url": "https://www.52jingsai.com/bisai/keji/",
+      "category": "国内高校 / 地方科技小赛",
+      "status": "ok",
+      "count": 12,
+      "latencyMs": 2544,
+      "error": null,
+      "checkedAt": "2026-12-05T20:01:51.398Z"
+    },
+    {
+      "id": "devto",
+      "name": "DEV.to 挑战赛",
+      "url": "https://dev.to/challenges",
+      "category": "海外开发者论坛官方挑战赛",
       "status": "ok",
       "count": 2,
-      "latencyMs": 3038,
+      "latencyMs": 2592,
       "error": null,
-      "checkedAt": "2026-12-05T14:08:20.709Z"
-    },
-    {
-      "id": "hackquest",
-      "name": "HackQuest",
-      "url": "https://www.hackquest.io/hackathons",
-      "category": "海外 / 亚太线上 Buildathon",
-      "status": "ok",
-      "count": 2,
-      "latencyMs": 3138,
-      "error": null,
-      "checkedAt": "2026-12-05T14:08:20.709Z"
-    },
-    {
-      "id": "huodongxing",
-      "name": "活动行",
-      "url": "https://www.huodongxing.com/search?qs=%E9%BB%91%E5%AE%A2%E6%9D%BE",
-      "category": "国内野生线下/线上黑客松",
-      "status": "ok",
-      "count": 3,
-      "latencyMs": 3288,
-      "error": null,
-      "checkedAt": "2026-12-05T14:08:20.709Z"
-    },
-    {
-      "id": "drivendata",
-      "name": "DrivenData",
-      "url": "https://www.drivendata.org/competitions/",
-      "category": "海外 AI 向善 / 公益数据赛",
-      "status": "ok",
-      "count": 2,
-      "latencyMs": 3298,
-      "error": null,
-      "checkedAt": "2026-12-05T14:08:20.709Z"
-    },
-    {
-      "id": "hackerearth",
-      "name": "HackerEarth",
-      "url": "https://www.hackerearth.com/challenges/hackathon/",
-      "category": "海外大厂 / 极客 AI 黑客松",
-      "status": "ok",
-      "count": 1,
-      "latencyMs": 3307,
-      "error": null,
-      "checkedAt": "2026-12-05T14:08:20.709Z"
-    },
-    {
-      "id": "taikai",
-      "name": "TAIKAI",
-      "url": "https://taikai.network/hackathons",
-      "category": "海外 / 欧洲 AI 黑客松",
-      "status": "empty",
-      "count": 0,
-      "latencyMs": 3383,
-      "error": null,
-      "checkedAt": "2026-12-05T14:08:20.709Z"
-    },
-    {
-      "id": "tencent",
-      "name": "腾讯云竞赛",
-      "url": "https://cloud.tencent.com/developer/competition",
-      "category": "国内大厂与开源平台",
-      "status": "empty",
-      "count": 0,
-      "latencyMs": 3516,
-      "error": null,
-      "checkedAt": "2026-12-05T14:08:20.709Z"
+      "checkedAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "lablab",
@@ -171,97 +83,20 @@
       "category": "海外线上美元赛",
       "status": "ok",
       "count": 1,
-      "latencyMs": 3601,
+      "latencyMs": 2736,
       "error": null,
-      "checkedAt": "2026-12-05T14:08:20.709Z"
+      "checkedAt": "2026-12-05T20:01:51.398Z"
     },
     {
-      "id": "hackernews",
-      "name": "Hacker News",
-      "url": "https://news.ycombinator.com/",
-      "category": "海外极客论坛一手线索",
+      "id": "huodongxing",
+      "name": "活动行",
+      "url": "https://www.huodongxing.com/search?qs=%E9%BB%91%E5%AE%A2%E6%9D%BE",
+      "category": "国内野生线下/线上黑客松",
       "status": "ok",
       "count": 3,
-      "latencyMs": 3722,
+      "latencyMs": 2829,
       "error": null,
-      "checkedAt": "2026-12-05T14:08:20.709Z"
-    },
-    {
-      "id": "waytoagi",
-      "name": "WaytoAGI",
-      "url": "https://www.waytoagi.com/zh/events",
-      "category": "国内野生 AI 社区",
-      "status": "ok",
-      "count": 2,
-      "latencyMs": 3811,
-      "error": null,
-      "checkedAt": "2026-12-05T14:08:20.709Z"
-    },
-    {
-      "id": "github_bounties",
-      "name": "GitHub 小赏金",
-      "url": "https://github.com/search?q=label%3Abounty+state%3Aopen+AI&type=issues",
-      "category": "海外开源 AI 小赏金任务",
-      "status": "ok",
-      "count": 2,
-      "latencyMs": 3881,
-      "error": null,
-      "checkedAt": "2026-12-05T14:08:20.709Z"
-    },
-    {
-      "id": "zcool",
-      "name": "站酷 ZCOOL",
-      "url": "https://www.zcool.com.cn/event/eventlist.do",
-      "category": "国内设计 / AIGC 创意小赛",
-      "status": "ok",
-      "count": 3,
-      "latencyMs": 3952,
-      "error": null,
-      "checkedAt": "2026-12-05T14:08:20.709Z"
-    },
-    {
-      "id": "superteam",
-      "name": "Superteam Earn",
-      "url": "https://earn.superteam.fun/bounties/",
-      "category": "海外美元赏金 / AI Agent 任务",
-      "status": "ok",
-      "count": 5,
-      "latencyMs": 4186,
-      "error": null,
-      "checkedAt": "2026-12-05T14:08:20.709Z"
-    },
-    {
-      "id": "lianpu",
-      "name": "联谱 Lianpu",
-      "url": "https://www.lianpu.com/",
-      "category": "国内野生黑客松聚合",
-      "status": "ok",
-      "count": 4,
-      "latencyMs": 4321,
-      "error": null,
-      "checkedAt": "2026-12-05T14:08:20.709Z"
-    },
-    {
-      "id": "devpost",
-      "name": "Devpost",
-      "url": "https://devpost.com/hackathons",
-      "category": "海外线上美元赛",
-      "status": "ok",
-      "count": 51,
-      "latencyMs": 4313,
-      "error": null,
-      "checkedAt": "2026-12-05T14:08:20.709Z"
-    },
-    {
-      "id": "bhuntr",
-      "name": "奖金猎人",
-      "url": "https://bhuntr.com/tw/competitions",
-      "category": "港澳台 / 华语创意与黑客松",
-      "status": "ok",
-      "count": 8,
-      "latencyMs": 4670,
-      "error": null,
-      "checkedAt": "2026-12-05T14:08:20.709Z"
+      "checkedAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "shejijingsai",
@@ -270,9 +105,108 @@
       "category": "国内 AI 影像 / 文创 / IP 小赛",
       "status": "ok",
       "count": 12,
-      "latencyMs": 4815,
+      "latencyMs": 2920,
       "error": null,
-      "checkedAt": "2026-12-05T14:08:20.709Z"
+      "checkedAt": "2026-12-05T20:01:51.398Z"
+    },
+    {
+      "id": "mlh",
+      "name": "MLH 2027",
+      "url": "https://mlh.io/seasons/2027/events",
+      "category": "海外全球高校黑客松",
+      "status": "ok",
+      "count": 2,
+      "latencyMs": 2932,
+      "error": null,
+      "checkedAt": "2026-12-05T20:01:51.398Z"
+    },
+    {
+      "id": "drivendata",
+      "name": "DrivenData",
+      "url": "https://www.drivendata.org/competitions/",
+      "category": "海外 AI 向善 / 公益数据赛",
+      "status": "ok",
+      "count": 2,
+      "latencyMs": 3070,
+      "error": null,
+      "checkedAt": "2026-12-05T20:01:51.398Z"
+    },
+    {
+      "id": "taikai",
+      "name": "TAIKAI",
+      "url": "https://taikai.network/hackathons",
+      "category": "海外 / 欧洲 AI 黑客松",
+      "status": "empty",
+      "count": 0,
+      "latencyMs": 3135,
+      "error": null,
+      "checkedAt": "2026-12-05T20:01:51.398Z"
+    },
+    {
+      "id": "hackerearth",
+      "name": "HackerEarth",
+      "url": "https://www.hackerearth.com/challenges/hackathon/",
+      "category": "海外大厂 / 极客 AI 黑客松",
+      "status": "ok",
+      "count": 1,
+      "latencyMs": 3200,
+      "error": null,
+      "checkedAt": "2026-12-05T20:01:51.398Z"
+    },
+    {
+      "id": "tencent",
+      "name": "腾讯云竞赛",
+      "url": "https://cloud.tencent.com/developer/competition",
+      "category": "国内大厂与开源平台",
+      "status": "empty",
+      "count": 0,
+      "latencyMs": 3344,
+      "error": null,
+      "checkedAt": "2026-12-05T20:01:51.398Z"
+    },
+    {
+      "id": "hackquest",
+      "name": "HackQuest",
+      "url": "https://www.hackquest.io/hackathons",
+      "category": "海外 / 亚太线上 Buildathon",
+      "status": "ok",
+      "count": 2,
+      "latencyMs": 3357,
+      "error": null,
+      "checkedAt": "2026-12-05T20:01:51.398Z"
+    },
+    {
+      "id": "waytoagi",
+      "name": "WaytoAGI",
+      "url": "https://www.waytoagi.com/zh/events",
+      "category": "国内野生 AI 社区",
+      "status": "ok",
+      "count": 2,
+      "latencyMs": 3500,
+      "error": null,
+      "checkedAt": "2026-12-05T20:01:51.398Z"
+    },
+    {
+      "id": "github_bounties",
+      "name": "GitHub 小赏金",
+      "url": "https://github.com/search?q=label%3Abounty+state%3Aopen+AI&type=issues",
+      "category": "海外开源 AI 小赏金任务",
+      "status": "ok",
+      "count": 3,
+      "latencyMs": 3532,
+      "error": null,
+      "checkedAt": "2026-12-05T20:01:51.398Z"
+    },
+    {
+      "id": "devpost",
+      "name": "Devpost",
+      "url": "https://devpost.com/hackathons",
+      "category": "海外线上美元赛",
+      "status": "ok",
+      "count": 56,
+      "latencyMs": 3653,
+      "error": null,
+      "checkedAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "modelscope",
@@ -281,9 +215,31 @@
       "category": "国内大厂与开源平台",
       "status": "ok",
       "count": 13,
-      "latencyMs": 5082,
+      "latencyMs": 3843,
       "error": null,
-      "checkedAt": "2026-12-05T14:08:20.709Z"
+      "checkedAt": "2026-12-05T20:01:51.398Z"
+    },
+    {
+      "id": "superteam",
+      "name": "Superteam Earn",
+      "url": "https://earn.superteam.fun/bounties/",
+      "category": "海外美元赏金 / AI Agent 任务",
+      "status": "ok",
+      "count": 5,
+      "latencyMs": 4005,
+      "error": null,
+      "checkedAt": "2026-12-05T20:01:51.398Z"
+    },
+    {
+      "id": "lianpu",
+      "name": "联谱 Lianpu",
+      "url": "https://www.lianpu.com/",
+      "category": "国内野生黑客松聚合",
+      "status": "ok",
+      "count": 6,
+      "latencyMs": 4346,
+      "error": null,
+      "checkedAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "tianchi",
@@ -292,42 +248,20 @@
       "category": "国内大厂与开源平台",
       "status": "ok",
       "count": 3,
-      "latencyMs": 5140,
+      "latencyMs": 4350,
       "error": null,
-      "checkedAt": "2026-12-05T14:08:20.709Z"
+      "checkedAt": "2026-12-05T20:01:51.398Z"
     },
     {
-      "id": "v2ex",
-      "name": "V2EX 论坛",
-      "url": "https://www.v2ex.com/",
-      "category": "国内程序员论坛野生线索",
+      "id": "qbitai",
+      "name": "量子位快讯",
+      "url": "https://www.qbitai.com/",
+      "category": "国内 AI 媒体首发赛事雷达",
       "status": "empty",
       "count": 0,
-      "latencyMs": 5867,
+      "latencyMs": 4358,
       "error": null,
-      "checkedAt": "2026-12-05T14:08:20.709Z"
-    },
-    {
-      "id": "datafountain",
-      "name": "DataFountain",
-      "url": "https://www.datafountain.cn/competitions",
-      "category": "国内政企与科研 AI 赛",
-      "status": "empty",
-      "count": 0,
-      "latencyMs": 6245,
-      "error": null,
-      "checkedAt": "2026-12-05T14:08:20.709Z"
-    },
-    {
-      "id": "juejin",
-      "name": "稀土掘金",
-      "url": "https://juejin.cn/",
-      "category": "国内开发者开源赏金",
-      "status": "ok",
-      "count": 2,
-      "latencyMs": 6818,
-      "error": null,
-      "checkedAt": "2026-12-05T14:08:20.709Z"
+      "checkedAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "aibetas",
@@ -336,9 +270,75 @@
       "category": "国内 AIGC/AI 赛事垂直聚合站",
       "status": "ok",
       "count": 11,
-      "latencyMs": 7282,
+      "latencyMs": 4510,
       "error": null,
-      "checkedAt": "2026-12-05T14:08:20.709Z"
+      "checkedAt": "2026-12-05T20:01:51.398Z"
+    },
+    {
+      "id": "zcool",
+      "name": "站酷 ZCOOL",
+      "url": "https://www.zcool.com.cn/event/eventlist.do",
+      "category": "国内设计 / AIGC 创意小赛",
+      "status": "ok",
+      "count": 3,
+      "latencyMs": 4565,
+      "error": null,
+      "checkedAt": "2026-12-05T20:01:51.398Z"
+    },
+    {
+      "id": "bhuntr",
+      "name": "奖金猎人",
+      "url": "https://bhuntr.com/tw/competitions",
+      "category": "港澳台 / 华语创意与黑客松",
+      "status": "ok",
+      "count": 8,
+      "latencyMs": 5547,
+      "error": null,
+      "checkedAt": "2026-12-05T20:01:51.398Z"
+    },
+    {
+      "id": "juejin",
+      "name": "稀土掘金",
+      "url": "https://juejin.cn/",
+      "category": "国内开发者开源赏金",
+      "status": "ok",
+      "count": 5,
+      "latencyMs": 5584,
+      "error": null,
+      "checkedAt": "2026-12-05T20:01:51.398Z"
+    },
+    {
+      "id": "v2ex",
+      "name": "V2EX 论坛",
+      "url": "https://www.v2ex.com/",
+      "category": "国内程序员论坛野生线索",
+      "status": "empty",
+      "count": 0,
+      "latencyMs": 5745,
+      "error": null,
+      "checkedAt": "2026-12-05T20:01:51.398Z"
+    },
+    {
+      "id": "hackernews",
+      "name": "Hacker News",
+      "url": "https://news.ycombinator.com/",
+      "category": "海外极客论坛一手线索",
+      "status": "ok",
+      "count": 3,
+      "latencyMs": 6337,
+      "error": null,
+      "checkedAt": "2026-12-05T20:01:51.398Z"
+    },
+    {
+      "id": "datafountain",
+      "name": "DataFountain",
+      "url": "https://www.datafountain.cn/competitions",
+      "category": "国内政企与科研 AI 赛",
+      "status": "empty",
+      "count": 0,
+      "latencyMs": 6798,
+      "error": null,
+      "checkedAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "manual",
@@ -349,10 +349,53 @@
       "count": 17,
       "latencyMs": 0,
       "error": null,
-      "checkedAt": "2026-12-05T14:08:20.709Z"
+      "checkedAt": "2026-12-05T20:01:51.398Z"
     }
   ],
   "events": [
+    {
+      "id": "dp-1en6grm",
+      "title": "VassarHacks 2026",
+      "url": "https://vassarhacks-2026.devpost.com/",
+      "organizer": "VC++",
+      "region": "overseas",
+      "format": "online",
+      "location": "Online",
+      "startDate": "2026-12-05T00:00:00Z",
+      "deadline": "2026-12-05T23:59:59Z",
+      "dateText": "Dec 05, 2026",
+      "prizeText": "$350（约 ¥2,520）",
+      "prizeAmountCny": 2520,
+      "hasCashPrize": true,
+      "hasResourceSupport": false,
+      "noCodeFriendly": true,
+      "participantsCount": 14,
+      "tags": [
+        "海外美元",
+        "Beginner Friendly",
+        "Social Good",
+        "Web",
+        "AI向善"
+      ],
+      "summary": "主办：VC++ · about 3 hours left · Beginner Friendly / Social Good / Web",
+      "coverUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/097/717/datas/medium_square.png",
+      "sources": [
+        {
+          "id": "devpost",
+          "name": "Devpost",
+          "url": "https://vassarhacks-2026.devpost.com/"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 92,
+      "nicheReasons": [
+        "海外信息差",
+        "低竞争(仅14人参与)",
+        "首届/共创型"
+      ],
+      "firstSeenAt": "2026-12-05T20:01:51.398Z",
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
+    },
     {
       "id": "dp-rtztyw",
       "title": "Dev Winter of Creativity",
@@ -369,7 +412,7 @@
       "hasCashPrize": false,
       "hasResourceSupport": true,
       "noCodeFriendly": true,
-      "participantsCount": 48,
+      "participantsCount": 50,
       "tags": [
         "海外美元",
         "Enterprise",
@@ -377,7 +420,7 @@
         "Productivity",
         "开源赏金"
       ],
-      "summary": "主办：Hackspire AI · about 8 hours left · Enterprise / Low/No Code / Productivity",
+      "summary": "主办：Hackspire AI · about 2 hours left · Enterprise / Low/No Code / Productivity",
       "coverUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/064/459/datas/medium_square.png",
       "sources": [
         {
@@ -390,51 +433,10 @@
       "nicheScore": 70,
       "nicheReasons": [
         "海外信息差",
-        "竞争适中(48人)"
+        "竞争适中(50人)"
       ],
       "firstSeenAt": "2026-12-03T06:34:00.275Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
-    },
-    {
-      "id": "dp-trx1tp",
-      "title": "Creators AI Winter Challenge",
-      "url": "https://creators-ai-winter-challenge.devpost.com/",
-      "organizer": "Creators AI",
-      "region": "overseas",
-      "format": "online",
-      "location": "Online",
-      "startDate": "2026-11-19T00:00:00Z",
-      "deadline": "2026-12-05T23:59:59Z",
-      "dateText": "Nov 19 - Dec 05, 2026",
-      "prizeText": "7 项非现金/工具奖品",
-      "prizeAmountCny": 0,
-      "hasCashPrize": false,
-      "hasResourceSupport": true,
-      "noCodeFriendly": false,
-      "participantsCount": 220,
-      "tags": [
-        "海外美元",
-        "Enterprise",
-        "Fintech",
-        "Productivity",
-        "开源赏金"
-      ],
-      "summary": "主办：Creators AI  · about 8 hours left · Enterprise / Fintech / Productivity",
-      "coverUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/966/592/datas/medium_square.png",
-      "sources": [
-        {
-          "id": "devpost",
-          "name": "Devpost",
-          "url": "https://creators-ai-winter-challenge.devpost.com/"
-        }
-      ],
-      "isManual": false,
-      "nicheScore": 60,
-      "nicheReasons": [
-        "海外信息差"
-      ],
-      "firstSeenAt": "2026-12-01T11:00:16.951Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "ms-av6s16",
@@ -472,7 +474,7 @@
       "nicheScore": 52,
       "nicheReasons": [],
       "firstSeenAt": "2026-12-01T09:31:17.841Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "manual-alipay-agent-emergence-2026",
@@ -510,7 +512,7 @@
       ],
       "isManual": true,
       "firstSeenAt": "2026-11-28T09:30:00+08:00",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z",
+      "lastSeenAt": "2026-12-05T20:01:51.398Z",
       "nicheScore": 96,
       "nicheReasons": [
         "人工挖掘信息差",
@@ -564,7 +566,127 @@
         "中小奖池不卷"
       ],
       "firstSeenAt": "2026-12-01T01:23:52.557Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
+    },
+    {
+      "id": "dp-1jrfy6u",
+      "title": "Artificiathon 2026",
+      "url": "https://artificiathon-2026.devpost.com/",
+      "organizer": "Monta Vista",
+      "region": "overseas",
+      "format": "online",
+      "location": "Online",
+      "startDate": "2026-11-29T00:00:00Z",
+      "deadline": "2026-12-06T23:59:59Z",
+      "dateText": "Nov 29 - Dec 06, 2026",
+      "prizeText": "1 项非现金/工具奖品",
+      "prizeAmountCny": 0,
+      "hasCashPrize": false,
+      "hasResourceSupport": true,
+      "noCodeFriendly": false,
+      "participantsCount": 21,
+      "tags": [
+        "海外美元",
+        "Machine Learning/AI"
+      ],
+      "summary": "主办：Monta Vista  · about 12 hours left · Machine Learning/AI",
+      "coverUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/022/420/datas/medium_square.png",
+      "sources": [
+        {
+          "id": "devpost",
+          "name": "Devpost",
+          "url": "https://artificiathon-2026.devpost.com/"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 78,
+      "nicheReasons": [
+        "海外信息差",
+        "低竞争(仅21人参与)"
+      ],
+      "firstSeenAt": "2026-12-05T20:01:51.398Z",
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
+    },
+    {
+      "id": "dp-1152ro3",
+      "title": "Hack Cats 2026",
+      "url": "https://hack-cats-2026.devpost.com/",
+      "organizer": "ACM",
+      "region": "overseas",
+      "format": "online",
+      "location": "Online",
+      "startDate": "2026-12-05T00:00:00Z",
+      "deadline": "2026-12-06T23:59:59Z",
+      "dateText": "Dec 05 - 06, 2026",
+      "prizeText": "17 项非现金/工具奖品",
+      "prizeAmountCny": 0,
+      "hasCashPrize": false,
+      "hasResourceSupport": true,
+      "noCodeFriendly": true,
+      "participantsCount": 1,
+      "tags": [
+        "海外美元",
+        "Beginner Friendly",
+        "Cybersecurity"
+      ],
+      "summary": "主办：ACM · about 19 hours left · Beginner Friendly / Cybersecurity",
+      "coverUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/103/422/datas/medium_square.png",
+      "sources": [
+        {
+          "id": "devpost",
+          "name": "Devpost",
+          "url": "https://hack-cats-2026.devpost.com/"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 78,
+      "nicheReasons": [
+        "海外信息差",
+        "低竞争(仅1人参与)"
+      ],
+      "firstSeenAt": "2026-12-05T20:01:51.398Z",
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
+    },
+    {
+      "id": "dp-c4vlma",
+      "title": "NeuroHack Fall 2026 - Rewiring Pathways: Innovative Neuroscience",
+      "url": "https://neurohack-fall-2026.devpost.com/",
+      "organizer": "NeuroTech@UIUC",
+      "region": "overseas",
+      "format": "online",
+      "location": "Online",
+      "startDate": "2026-12-05T00:00:00Z",
+      "deadline": "2026-12-06T23:59:59Z",
+      "dateText": "Dec 05 - 06, 2026",
+      "prizeText": "5 项非现金/工具奖品",
+      "prizeAmountCny": 0,
+      "hasCashPrize": false,
+      "hasResourceSupport": true,
+      "noCodeFriendly": true,
+      "participantsCount": 11,
+      "tags": [
+        "海外美元",
+        "Beginner Friendly",
+        "Design",
+        "Low/No Code"
+      ],
+      "summary": "主办：NeuroTech@UIUC · about 22 hours left · Beginner Friendly / Design / Low/No Code",
+      "coverUrl": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif",
+      "sources": [
+        {
+          "id": "devpost",
+          "name": "Devpost",
+          "url": "https://neurohack-fall-2026.devpost.com/"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 78,
+      "nicheReasons": [
+        "海外信息差",
+        "低竞争(仅11人参与)"
+      ],
+      "firstSeenAt": "2026-12-05T20:01:51.398Z",
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "dp-w1te3z",
@@ -582,7 +704,7 @@
       "hasCashPrize": false,
       "hasResourceSupport": true,
       "noCodeFriendly": true,
-      "participantsCount": 562,
+      "participantsCount": 566,
       "tags": [
         "海外美元",
         "Beginner Friendly",
@@ -606,7 +728,48 @@
         "海外信息差"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
+    },
+    {
+      "id": "dp-trx1tp",
+      "title": "Creators AI Winter Challenge",
+      "url": "https://creators-ai-winter-challenge.devpost.com/",
+      "organizer": "Creators AI",
+      "region": "overseas",
+      "format": "online",
+      "location": "Online",
+      "startDate": "2026-11-19T00:00:00Z",
+      "deadline": "2026-12-06T23:59:59Z",
+      "dateText": "Nov 19 - Dec 06, 2026",
+      "prizeText": "7 项非现金/工具奖品",
+      "prizeAmountCny": 0,
+      "hasCashPrize": false,
+      "hasResourceSupport": true,
+      "noCodeFriendly": false,
+      "participantsCount": 223,
+      "tags": [
+        "海外美元",
+        "Enterprise",
+        "Fintech",
+        "Productivity",
+        "开源赏金"
+      ],
+      "summary": "主办：Creators AI  · 1 day left · Enterprise / Fintech / Productivity",
+      "coverUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/966/592/datas/medium_square.png",
+      "sources": [
+        {
+          "id": "devpost",
+          "name": "Devpost",
+          "url": "https://creators-ai-winter-challenge.devpost.com/"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 60,
+      "nicheReasons": [
+        "海外信息差"
+      ],
+      "firstSeenAt": "2026-12-01T11:00:16.951Z",
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "st-ckp3um",
@@ -624,13 +787,13 @@
       "hasCashPrize": true,
       "hasResourceSupport": false,
       "noCodeFriendly": false,
-      "participantsCount": 575,
+      "participantsCount": 590,
       "tags": [
         "美元赏金",
         "小比赛",
         "Superteam"
       ],
-      "summary": "主办：TokenPocket_TP · 线上直结美元赏金 · 当前仅 575 份提交",
+      "summary": "主办：TokenPocket_TP · 线上直结美元赏金 · 当前仅 590 份提交",
       "coverUrl": "https://res.cloudinary.com/dgvnuwspr/image/upload/v1794991631/earn-sponsor/a2fszjofkp4aobdpxng8.webp",
       "sources": [
         {
@@ -646,7 +809,48 @@
         "中小奖池不卷"
       ],
       "firstSeenAt": "2026-12-01T08:11:08.836Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
+    },
+    {
+      "id": "dp-i6ph7l",
+      "title": "Minimalist Hack",
+      "url": "https://minimum-hack.devpost.com/",
+      "organizer": "GlushkovCompany",
+      "region": "overseas",
+      "format": "online",
+      "location": "Online",
+      "startDate": "2026-12-05T00:00:00Z",
+      "deadline": "2026-12-07T23:59:59Z",
+      "dateText": "Dec 05 - 07, 2026",
+      "prizeText": "3 项非现金/工具奖品",
+      "prizeAmountCny": 0,
+      "hasCashPrize": false,
+      "hasResourceSupport": true,
+      "noCodeFriendly": true,
+      "participantsCount": 4,
+      "tags": [
+        "海外美元",
+        "Beginner Friendly",
+        "Gaming",
+        "Mobile"
+      ],
+      "summary": "主办：GlushkovCompany · 2 days left · Beginner Friendly / Gaming / Mobile",
+      "coverUrl": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif",
+      "sources": [
+        {
+          "id": "devpost",
+          "name": "Devpost",
+          "url": "https://minimum-hack.devpost.com/"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 78,
+      "nicheReasons": [
+        "海外信息差",
+        "低竞争(仅4人参与)"
+      ],
+      "firstSeenAt": "2026-12-05T20:01:51.398Z",
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "dp-1kut8d4",
@@ -664,14 +868,14 @@
       "hasCashPrize": true,
       "hasResourceSupport": true,
       "noCodeFriendly": true,
-      "participantsCount": 67,
+      "participantsCount": 69,
       "tags": [
         "海外美元",
         "Beginner Friendly",
         "Design",
         "Open Ended"
       ],
-      "summary": "主办：Zero-G CAD · 2 days left · Beginner Friendly / Design / Open Ended",
+      "summary": "主办：Zero-G CAD · 1 day left · Beginner Friendly / Design / Open Ended",
       "coverUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/988/980/datas/medium_square.jpg",
       "sources": [
         {
@@ -684,11 +888,11 @@
       "nicheScore": 76,
       "nicheReasons": [
         "海外信息差",
-        "竞争适中(67人)",
+        "竞争适中(69人)",
         "中小奖池不卷"
       ],
       "firstSeenAt": "2026-12-04T20:28:45.748Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "dp-mqbh5a",
@@ -706,7 +910,7 @@
       "hasCashPrize": true,
       "hasResourceSupport": false,
       "noCodeFriendly": false,
-      "participantsCount": 500,
+      "participantsCount": 514,
       "tags": [
         "海外美元",
         "Machine Learning/AI",
@@ -730,7 +934,7 @@
         "中小奖池不卷"
       ],
       "firstSeenAt": "2026-12-01T08:11:08.836Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "dp-1tccc8w",
@@ -748,7 +952,7 @@
       "hasCashPrize": true,
       "hasResourceSupport": false,
       "noCodeFriendly": false,
-      "participantsCount": 859,
+      "participantsCount": 862,
       "tags": [
         "海外美元",
         "AR/VR",
@@ -771,7 +975,7 @@
         "中小奖池不卷"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "dp-17xhdry",
@@ -789,7 +993,7 @@
       "hasCashPrize": true,
       "hasResourceSupport": false,
       "noCodeFriendly": true,
-      "participantsCount": 3453,
+      "participantsCount": 3490,
       "tags": [
         "海外美元",
         "Design",
@@ -811,7 +1015,7 @@
         "海外信息差"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "manual-youdianling-ai-game-2026",
@@ -850,7 +1054,7 @@
       ],
       "isManual": true,
       "firstSeenAt": "2026-11-28T09:40:00+08:00",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z",
+      "lastSeenAt": "2026-12-05T20:01:51.398Z",
       "nicheScore": 77,
       "nicheReasons": [
         "人工挖掘信息差"
@@ -890,11 +1094,50 @@
       ],
       "isManual": true,
       "firstSeenAt": "2026-12-05T22:03:00+08:00",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z",
+      "lastSeenAt": "2026-12-05T20:01:51.398Z",
       "nicheScore": 78,
       "nicheReasons": [
         "人工挖掘信息差"
       ]
+    },
+    {
+      "id": "ab-xitwi0",
+      "title": "SHEIN AI创新挑战赛",
+      "url": "https://www.aibetas.com/aigc_events/shein-ai-innovation-challenge-2026",
+      "organizer": "AIBetas 赛事日历收录",
+      "region": "domestic",
+      "format": "online",
+      "location": "线上（AIBetas 收录）",
+      "startDate": null,
+      "deadline": "2026-12-08T23:59:59+08:00",
+      "dateText": "截止 2026-12-08 · 3天后截止",
+      "prizeText": "约 ¥10万",
+      "prizeAmountCny": 100000,
+      "hasCashPrize": true,
+      "hasResourceSupport": false,
+      "noCodeFriendly": false,
+      "participantsCount": null,
+      "tags": [
+        "AIBetas",
+        "AI应用"
+      ],
+      "summary": "[AI应用] 10万元税前奖金池，12月9日23:59截止",
+      "coverUrl": "",
+      "sources": [
+        {
+          "id": "aibetas",
+          "name": "AIBetas 赛事日历",
+          "url": "https://www.aibetas.com/aigc_events/shein-ai-innovation-challenge-2026"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 73,
+      "nicheReasons": [
+        "垂直野生源头",
+        "中小奖池不卷"
+      ],
+      "firstSeenAt": "2026-12-01T08:28:09.772Z",
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "ai100-1lmnytb",
@@ -934,7 +1177,7 @@
         "垂直野生源头"
       ],
       "firstSeenAt": "2026-12-03T06:34:00.275Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "dp-1hvrs3t",
@@ -952,7 +1195,7 @@
       "hasCashPrize": true,
       "hasResourceSupport": false,
       "noCodeFriendly": true,
-      "participantsCount": 4367,
+      "participantsCount": 4416,
       "tags": [
         "海外美元",
         "Beginner Friendly",
@@ -975,7 +1218,7 @@
         "海外信息差"
       ],
       "firstSeenAt": "2026-12-01T08:42:55.323Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "zc-ldvh3x",
@@ -1000,8 +1243,8 @@
         "AIGC创作",
         "设计大赛"
       ],
-      "summary": "设计大赛 · 距离截稿还有4天，支持用 AI 辅助视觉/IP/玩法创作。",
-      "coverUrl": "https://img.zcool.cn/community/event_cover/cc296adf2b66430c4410001398ac.jpg?k=32e276c4d38e2688adfee0a272ad5cd4&t=6b1436f8",
+      "summary": "设计大赛 · 距离截稿还有3天，支持用 AI 辅助视觉/IP/玩法创作。",
+      "coverUrl": "https://img.zcool.cn/community/event_cover/cc296adf2b66430c4410001398ac.jpg?k=fb81abd19d888143d69a0ac787bbd552&t=6b1489d3",
       "sources": [
         {
           "id": "zcool",
@@ -1016,7 +1259,7 @@
         "低竞争(仅0人参与)"
       ],
       "firstSeenAt": "2026-12-01T08:42:55.323Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "hdx-1bmo364",
@@ -1057,46 +1300,7 @@
         "首届/共创型"
       ],
       "firstSeenAt": "2026-12-01T08:11:08.836Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
-    },
-    {
-      "id": "ab-xitwi0",
-      "title": "SHEIN AI创新挑战赛",
-      "url": "https://www.aibetas.com/aigc_events/shein-ai-innovation-challenge-2026",
-      "organizer": "AIBetas 赛事日历收录",
-      "region": "domestic",
-      "format": "online",
-      "location": "线上（AIBetas 收录）",
-      "startDate": null,
-      "deadline": "2026-12-09T23:59:59+08:00",
-      "dateText": "截止 2026-12-09 · 4天后截止",
-      "prizeText": "约 ¥10万",
-      "prizeAmountCny": 100000,
-      "hasCashPrize": true,
-      "hasResourceSupport": false,
-      "noCodeFriendly": false,
-      "participantsCount": null,
-      "tags": [
-        "AIBetas",
-        "AI应用"
-      ],
-      "summary": "[AI应用] 10万元税前奖金池，12月9日23:59截止",
-      "coverUrl": "",
-      "sources": [
-        {
-          "id": "aibetas",
-          "name": "AIBetas 赛事日历",
-          "url": "https://www.aibetas.com/aigc_events/shein-ai-innovation-challenge-2026"
-        }
-      ],
-      "isManual": false,
-      "nicheScore": 73,
-      "nicheReasons": [
-        "垂直野生源头",
-        "中小奖池不卷"
-      ],
-      "firstSeenAt": "2026-12-01T08:28:09.772Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "st-m7bnbf",
@@ -1140,7 +1344,7 @@
         "中小奖池不卷"
       ],
       "firstSeenAt": "2026-12-03T06:34:00.275Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "dp-1qtkw1d",
@@ -1158,7 +1362,7 @@
       "hasCashPrize": true,
       "hasResourceSupport": true,
       "noCodeFriendly": true,
-      "participantsCount": 619,
+      "participantsCount": 620,
       "tags": [
         "海外美元",
         "Beginner Friendly",
@@ -1166,7 +1370,7 @@
         "Social Good",
         "AI向善"
       ],
-      "summary": "主办：SafeSpace · 5 days left · Beginner Friendly / Cybersecurity / Social Good",
+      "summary": "主办：SafeSpace · 4 days left · Beginner Friendly / Cybersecurity / Social Good",
       "coverUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/602/787/datas/medium_square.png",
       "sources": [
         {
@@ -1183,7 +1387,7 @@
         "中小奖池不卷"
       ],
       "firstSeenAt": "2026-12-01T08:42:55.323Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "dp-15zh0f6",
@@ -1201,7 +1405,7 @@
       "hasCashPrize": false,
       "hasResourceSupport": true,
       "noCodeFriendly": true,
-      "participantsCount": 455,
+      "participantsCount": 461,
       "tags": [
         "海外美元",
         "Beginner Friendly",
@@ -1226,7 +1430,7 @@
         "首届/共创型"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "dp-9j00v5",
@@ -1239,12 +1443,12 @@
       "startDate": "2026-10-27T00:00:00Z",
       "deadline": "2026-12-09T23:59:59Z",
       "dateText": "Oct 27 - Dec 09, 2026",
-      "prizeText": "社区荣誉 / 奖品见详情",
+      "prizeText": "1 项非现金/工具奖品",
       "prizeAmountCny": 0,
-      "hasCashPrize": true,
-      "hasResourceSupport": false,
+      "hasCashPrize": false,
+      "hasResourceSupport": true,
       "noCodeFriendly": false,
-      "participantsCount": 991,
+      "participantsCount": 1000,
       "tags": [
         "海外美元",
         "Education",
@@ -1261,12 +1465,12 @@
         }
       ],
       "isManual": false,
-      "nicheScore": 60,
+      "nicheScore": 46,
       "nicheReasons": [
         "海外信息差"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "ms-97cbdb",
@@ -1303,7 +1507,7 @@
       "nicheScore": 52,
       "nicheReasons": [],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "bh-1r5uo43",
@@ -1344,7 +1548,7 @@
         "中小奖池不卷"
       ],
       "firstSeenAt": "2026-12-04T20:28:45.748Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "hdx-teuzkw",
@@ -1367,7 +1571,7 @@
         "活动行",
         "野生黑客松"
       ],
-      "summary": "2026金融科技创新与应用大会第七届长三角金融科技创新与应用大赛总决赛暨AI产业应用专题赛 12月10日08:30 上海青浦 上海黄浦华大亚浦金融科技应用研究院 上海黄浦华大亚浦金融科技应用研究院 活动6 粉丝725 留言 +关注 248",
+      "summary": "2026金融科技创新与应用大会第七届长三角金融科技创新与应用大赛总决赛暨AI产业应用专题赛 12月10日08:30 上海青浦 上海黄浦华大亚浦金融科技应用研究院 上海黄浦华大亚浦金融科技应用研究院 活动6 粉丝727 留言 +关注 358",
       "coverUrl": "https://cdn.huodongxing.com/logo/202611/1889294149500/436179607398133_v2small.jpg",
       "sources": [
         {
@@ -1383,7 +1587,7 @@
         "首届/共创型"
       ],
       "firstSeenAt": "2026-12-03T06:34:00.275Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "ai100-rblh2z",
@@ -1431,7 +1635,7 @@
         "中小奖池不卷"
       ],
       "firstSeenAt": "2026-12-01T01:23:52.557Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "dp-1qjlace",
@@ -1449,7 +1653,7 @@
       "hasCashPrize": true,
       "hasResourceSupport": false,
       "noCodeFriendly": true,
-      "participantsCount": 356,
+      "participantsCount": 359,
       "tags": [
         "海外美元",
         "Beginner Friendly",
@@ -1474,7 +1678,7 @@
         "中小奖池不卷"
       ],
       "firstSeenAt": "2026-12-01T08:42:55.323Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "dp-1ug7lit",
@@ -1515,7 +1719,7 @@
         "竞争适中(60人)"
       ],
       "firstSeenAt": "2026-12-01T08:42:55.323Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "dp-5xzry1",
@@ -1533,14 +1737,14 @@
       "hasCashPrize": true,
       "hasResourceSupport": true,
       "noCodeFriendly": true,
-      "participantsCount": 436,
+      "participantsCount": 446,
       "tags": [
         "海外美元",
         "Beginner Friendly",
         "Machine Learning/AI",
         "Open Ended"
       ],
-      "summary": "主办：AI OpenBuild · 6 days left · Beginner Friendly / Machine Learning/AI / Open Ended",
+      "summary": "主办：AI OpenBuild · 5 days left · Beginner Friendly / Machine Learning/AI / Open Ended",
       "coverUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/785/560/datas/medium_square.png",
       "sources": [
         {
@@ -1556,7 +1760,7 @@
         "中小奖池不卷"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "manual-zheshang-lingzhu-2026",
@@ -1594,7 +1798,7 @@
       ],
       "isManual": true,
       "firstSeenAt": "2026-11-28T09:35:00+08:00",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z",
+      "lastSeenAt": "2026-12-05T20:01:51.398Z",
       "nicheScore": 93,
       "nicheReasons": [
         "人工挖掘信息差",
@@ -1618,7 +1822,7 @@
       "hasCashPrize": true,
       "hasResourceSupport": false,
       "noCodeFriendly": false,
-      "participantsCount": 717,
+      "participantsCount": 719,
       "tags": [
         "海外美元",
         "Machine Learning/AI",
@@ -1642,7 +1846,7 @@
         "海外信息差"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "dp-tk39v6",
@@ -1655,12 +1859,12 @@
       "startDate": "2026-11-11T00:00:00Z",
       "deadline": "2026-12-11T23:59:59Z",
       "dateText": "Nov 11 - Dec 11, 2026",
-      "prizeText": "社区荣誉 / 奖品见详情",
+      "prizeText": "3 项非现金/工具奖品",
       "prizeAmountCny": 0,
-      "hasCashPrize": true,
-      "hasResourceSupport": false,
+      "hasCashPrize": false,
+      "hasResourceSupport": true,
       "noCodeFriendly": false,
-      "participantsCount": 1358,
+      "participantsCount": 1379,
       "tags": [
         "海外美元",
         "Databases",
@@ -1684,7 +1888,7 @@
         "海外信息差"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "ht-1fym1g8",
@@ -1705,7 +1909,9 @@
       "participantsCount": 8,
       "tags": [
         "黑客松",
-        "线下"
+        "线下",
+        "联谱精选",
+        "黑客松/赛"
       ],
       "summary": "国内赛区总奖金人民币 27,000 元，全部为现金：冠军 10,000 元，亚军 5,000 元，季军 3,000 元，最佳 V2Fun 产品应用奖 5,000 元，最佳创意表达奖 2,000 元，最佳体验呈现奖 2,000 元。官方未写虚拟币或实物。",
       "coverUrl": "/_next/image?url=https%3A%2F%2Fpseo-prod-cn.v2fun.art%2Fpseo%2Fprod-cn%2Finteractive%2F4588ccafa8a4b5b6e756c63de36d5fc2f3c61225982978ea8cf7e7bfaf092fc9%2Fassets%2Fhackathon-one-room-cn-og.jpg&w=3840&q=75",
@@ -1714,6 +1920,11 @@
           "id": "hackertrip",
           "name": "HackerTrip",
           "url": "https://hackertrip.space/hackathon/ht-v2fun-room-cn-2026-45bc6afe"
+        },
+        {
+          "id": "lianpu",
+          "name": "联谱 Lianpu",
+          "url": "https://lianpu.com/event/v2fun-2026-3d-ai-hei-ke-song"
         }
       ],
       "isManual": false,
@@ -1724,7 +1935,7 @@
         "中小奖池不卷"
       ],
       "firstSeenAt": "2026-11-29T20:05:51.437Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "dp-1m2bxjp",
@@ -1742,7 +1953,7 @@
       "hasCashPrize": false,
       "hasResourceSupport": true,
       "noCodeFriendly": true,
-      "participantsCount": 3,
+      "participantsCount": 4,
       "tags": [
         "海外美元",
         "Beginner Friendly",
@@ -1762,10 +1973,50 @@
       "nicheScore": 78,
       "nicheReasons": [
         "海外信息差",
-        "低竞争(仅3人参与)"
+        "低竞争(仅4人参与)"
       ],
       "firstSeenAt": "2026-12-05T06:39:12.872Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
+    },
+    {
+      "id": "dp-vrws95",
+      "title": "BUILD 4 ALL",
+      "url": "https://build4all.devpost.com/",
+      "organizer": "CS4ALL",
+      "region": "overseas",
+      "format": "online",
+      "location": "Online",
+      "startDate": "2026-12-05T00:00:00Z",
+      "deadline": "2026-12-12T23:59:59Z",
+      "dateText": "Dec 05 - 12, 2026",
+      "prizeText": "4 项非现金/工具奖品",
+      "prizeAmountCny": 0,
+      "hasCashPrize": false,
+      "hasResourceSupport": true,
+      "noCodeFriendly": true,
+      "participantsCount": 235,
+      "tags": [
+        "海外美元",
+        "Beginner Friendly",
+        "Education",
+        "Machine Learning/AI"
+      ],
+      "summary": "主办：CS4ALL · 7 days left · Beginner Friendly / Education / Machine Learning/AI",
+      "coverUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/631/271/datas/medium_square.jpg",
+      "sources": [
+        {
+          "id": "devpost",
+          "name": "Devpost",
+          "url": "https://build4all.devpost.com/"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 60,
+      "nicheReasons": [
+        "海外信息差"
+      ],
+      "firstSeenAt": "2026-12-05T20:01:51.398Z",
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "ht-1oh6dm3",
@@ -1783,7 +2034,7 @@
       "hasCashPrize": true,
       "hasResourceSupport": false,
       "noCodeFriendly": false,
-      "participantsCount": 4,
+      "participantsCount": 5,
       "tags": [
         "黑客松",
         "线下",
@@ -1809,11 +2060,11 @@
       "nicheScore": 98,
       "nicheReasons": [
         "垂直野生源头",
-        "低竞争(仅4人参与)",
+        "低竞争(仅5人参与)",
         "首届/共创型"
       ],
       "firstSeenAt": "2026-12-01T08:11:08.836Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "ht-rxi4v2",
@@ -1852,7 +2103,7 @@
         "低竞争(仅6人参与)"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "wta-1tii2x7",
@@ -1892,7 +2143,7 @@
         "首届/共创型"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "st-yceqoj",
@@ -1910,13 +2161,13 @@
       "hasCashPrize": true,
       "hasResourceSupport": false,
       "noCodeFriendly": true,
-      "participantsCount": 457,
+      "participantsCount": 466,
       "tags": [
         "美元赏金",
         "开源/独立开发",
         "Superteam"
       ],
-      "summary": "主办：Raenest · 线上直结美元赏金 · 当前仅 457 份提交",
+      "summary": "主办：Raenest · 线上直结美元赏金 · 当前仅 466 份提交",
       "coverUrl": "https://res.cloudinary.com/dgvnuwspr/image/upload/v1772183458/earn-sponsor/kppeyghrmc6hmayhbwei.png",
       "sources": [
         {
@@ -1932,7 +2183,7 @@
         "中小奖池不卷"
       ],
       "firstSeenAt": "2026-12-01T08:11:08.836Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "dp-1we7yvl",
@@ -1945,12 +2196,12 @@
       "startDate": "2026-11-10T00:00:00Z",
       "deadline": "2026-12-13T23:59:59Z",
       "dateText": "Nov 10 - Dec 13, 2026",
-      "prizeText": "社区荣誉 / 奖品见详情",
+      "prizeText": "5 项非现金/工具奖品",
       "prizeAmountCny": 0,
-      "hasCashPrize": true,
-      "hasResourceSupport": false,
+      "hasCashPrize": false,
+      "hasResourceSupport": true,
       "noCodeFriendly": true,
-      "participantsCount": 296,
+      "participantsCount": 300,
       "tags": [
         "海外美元",
         "Beginner Friendly",
@@ -1975,7 +2226,7 @@
         "首届/共创型"
       ],
       "firstSeenAt": "2026-12-01T08:42:55.323Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "ll-8jyrzi",
@@ -2002,7 +2253,7 @@
         "MCP / Skill",
         "黑客松"
       ],
-      "summary": "RegisterOnlineDEC 11 - 13720AGENT STACK 48 - AI Agents & Tools HackathonA 48-hour online hackathon to build specialized AI agents or the tools that power them — including APIs, MCP servers, SDKs, connectors, integrations",
+      "summary": "RegisterOnlineDEC 11 - 13727AGENT STACK 48 - AI Agents & Tools HackathonA 48-hour online hackathon to build specialized AI agents or the tools that power them — including APIs, MCP servers, SDKs, connectors, integrations",
       "coverUrl": "https://lablab.build/_next/image?url=https%3A%2F%2Fstorage.googleapis.com%2Flablab-static-eu%2Fevents%2FAGENT-STACK-48_Hackathon_Thumbnail_-05--2-_vrbc7lbjjw7gp4m1jqjpz3d7.jpg&w=1920&q=75",
       "sources": [
         {
@@ -2019,7 +2270,7 @@
         "前沿新赛道"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "ai100-1m6qbp8",
@@ -2058,7 +2309,7 @@
         "中小奖池不卷"
       ],
       "firstSeenAt": "2026-12-01T01:23:52.557Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "ai100-1lwqq09",
@@ -2098,7 +2349,7 @@
         "垂直野生源头"
       ],
       "firstSeenAt": "2026-12-01T01:23:52.557Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "dp-1u67ztu",
@@ -2114,16 +2365,16 @@
       "prizeText": "$500（约 ¥3,600）",
       "prizeAmountCny": 3600,
       "hasCashPrize": true,
-      "hasResourceSupport": true,
+      "hasResourceSupport": false,
       "noCodeFriendly": true,
-      "participantsCount": 420,
+      "participantsCount": 424,
       "tags": [
         "海外美元",
         "Open Ended",
         "Beginner Friendly",
         "Low/No Code"
       ],
-      "summary": "主办：Silicon Hacks Team · 11 days left · Open Ended / Beginner Friendly / Low/No Code",
+      "summary": "主办：Silicon Hacks Team · 10 days left · Open Ended / Beginner Friendly / Low/No Code",
       "coverUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/825/168/datas/medium_square.png",
       "sources": [
         {
@@ -2139,7 +2390,7 @@
         "中小奖池不卷"
       ],
       "firstSeenAt": "2026-12-01T08:42:55.323Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "dp-17cudyq",
@@ -2155,9 +2406,9 @@
       "prizeText": "$50,000（约 ¥36万）",
       "prizeAmountCny": 360000,
       "hasCashPrize": true,
-      "hasResourceSupport": false,
+      "hasResourceSupport": true,
       "noCodeFriendly": false,
-      "participantsCount": 3773,
+      "participantsCount": 3803,
       "tags": [
         "海外美元",
         "IoT",
@@ -2181,7 +2432,7 @@
         "海外信息差"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "manual-100k-vibecoding-hackathon-2026",
@@ -2217,7 +2468,7 @@
       ],
       "isManual": true,
       "firstSeenAt": "2026-12-01T10:55:00+08:00",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z",
+      "lastSeenAt": "2026-12-05T20:01:51.398Z",
       "nicheScore": 89,
       "nicheReasons": [
         "人工挖掘信息差",
@@ -2260,7 +2511,7 @@
       ],
       "isManual": true,
       "firstSeenAt": "2026-12-01T08:40:00+08:00",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z",
+      "lastSeenAt": "2026-12-05T20:01:51.398Z",
       "nicheScore": 98,
       "nicheReasons": [
         "人工挖掘信息差",
@@ -2284,7 +2535,7 @@
       "hasCashPrize": true,
       "hasResourceSupport": false,
       "noCodeFriendly": true,
-      "participantsCount": 71,
+      "participantsCount": 73,
       "tags": [
         "海外美元",
         "AR/VR",
@@ -2304,10 +2555,10 @@
       "nicheScore": 70,
       "nicheReasons": [
         "海外信息差",
-        "竞争适中(71人)"
+        "竞争适中(73人)"
       ],
       "firstSeenAt": "2026-12-01T08:42:55.323Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "dp-ql1tlv",
@@ -2350,7 +2601,46 @@
         "中小奖池不卷"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
+    },
+    {
+      "id": "ab-sisr3y",
+      "title": "腾讯设计Ardot「救救我的AI味儿」改造大赛",
+      "url": "https://www.aibetas.com/aigc_events/ardot-ai-flavor-redesign-2026",
+      "organizer": "AIBetas 赛事日历收录",
+      "region": "domestic",
+      "format": "online",
+      "location": "线上（AIBetas 收录）",
+      "startDate": null,
+      "deadline": "2026-12-19T23:59:59+08:00",
+      "dateText": "截止 2026-12-19 · 14天后截止",
+      "prizeText": "约 ¥4.2万",
+      "prizeAmountCny": 42000,
+      "hasCashPrize": true,
+      "hasResourceSupport": false,
+      "noCodeFriendly": true,
+      "participantsCount": null,
+      "tags": [
+        "AIBetas",
+        "综合创作"
+      ],
+      "summary": "[综合创作] 4.2万元奖金，12月20日截止",
+      "coverUrl": "",
+      "sources": [
+        {
+          "id": "aibetas",
+          "name": "AIBetas 赛事日历",
+          "url": "https://www.aibetas.com/aigc_events/ardot-ai-flavor-redesign-2026"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 73,
+      "nicheReasons": [
+        "垂直野生源头",
+        "中小奖池不卷"
+      ],
+      "firstSeenAt": "2026-12-01T08:28:09.772Z",
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "dp-1ixau3z",
@@ -2368,7 +2658,7 @@
       "hasCashPrize": true,
       "hasResourceSupport": true,
       "noCodeFriendly": true,
-      "participantsCount": 104,
+      "participantsCount": 105,
       "tags": [
         "海外美元",
         "AR/VR",
@@ -2389,11 +2679,11 @@
       "nicheScore": 78,
       "nicheReasons": [
         "海外信息差",
-        "竞争适中(104人)",
+        "竞争适中(105人)",
         "首届/共创型"
       ],
       "firstSeenAt": "2026-12-01T08:42:55.323Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "ht-1gkehc7",
@@ -2411,7 +2701,7 @@
       "hasCashPrize": true,
       "hasResourceSupport": false,
       "noCodeFriendly": false,
-      "participantsCount": 53,
+      "participantsCount": 54,
       "tags": [
         "黑客松",
         "混合",
@@ -2430,11 +2720,11 @@
       "nicheScore": 91,
       "nicheReasons": [
         "垂直野生源头",
-        "竞争适中(53人)",
+        "竞争适中(54人)",
         "首届/共创型"
       ],
       "firstSeenAt": "2026-12-01T01:23:52.557Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "manual-gs1hk-iot-hackathon-2027",
@@ -2471,7 +2761,7 @@
       ],
       "isManual": true,
       "firstSeenAt": "2026-12-05T22:05:00+08:00",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z",
+      "lastSeenAt": "2026-12-05T20:01:51.398Z",
       "nicheScore": 85,
       "nicheReasons": [
         "人工挖掘信息差",
@@ -2515,7 +2805,7 @@
         "竞争适中(53人)"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "ai100-1kipk1f",
@@ -2556,46 +2846,7 @@
         "中小奖池不卷"
       ],
       "firstSeenAt": "2026-12-04T07:36:55.007Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
-    },
-    {
-      "id": "ab-sisr3y",
-      "title": "腾讯设计Ardot「救救我的AI味儿」改造大赛",
-      "url": "https://www.aibetas.com/aigc_events/ardot-ai-flavor-redesign-2026",
-      "organizer": "AIBetas 赛事日历收录",
-      "region": "domestic",
-      "format": "online",
-      "location": "线上（AIBetas 收录）",
-      "startDate": null,
-      "deadline": "2026-12-20T23:59:59+08:00",
-      "dateText": "截止 2026-12-20 · 15天后截止",
-      "prizeText": "约 ¥4.2万",
-      "prizeAmountCny": 42000,
-      "hasCashPrize": true,
-      "hasResourceSupport": false,
-      "noCodeFriendly": true,
-      "participantsCount": null,
-      "tags": [
-        "AIBetas",
-        "综合创作"
-      ],
-      "summary": "[综合创作] 4.2万元奖金，12月20日截止",
-      "coverUrl": "",
-      "sources": [
-        {
-          "id": "aibetas",
-          "name": "AIBetas 赛事日历",
-          "url": "https://www.aibetas.com/aigc_events/ardot-ai-flavor-redesign-2026"
-        }
-      ],
-      "isManual": false,
-      "nicheScore": 73,
-      "nicheReasons": [
-        "垂直野生源头",
-        "中小奖池不卷"
-      ],
-      "firstSeenAt": "2026-12-01T08:28:09.772Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "dp-jom5ij",
@@ -2613,7 +2864,7 @@
       "hasCashPrize": true,
       "hasResourceSupport": false,
       "noCodeFriendly": true,
-      "participantsCount": 61,
+      "participantsCount": 62,
       "tags": [
         "海外美元",
         "Beginner Friendly",
@@ -2633,11 +2884,11 @@
       "nicheScore": 76,
       "nicheReasons": [
         "海外信息差",
-        "竞争适中(61人)",
+        "竞争适中(62人)",
         "中小奖池不卷"
       ],
       "firstSeenAt": "2026-12-01T08:42:55.323Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "dp-1pzm2yg",
@@ -2655,7 +2906,7 @@
       "hasCashPrize": true,
       "hasResourceSupport": true,
       "noCodeFriendly": true,
-      "participantsCount": 396,
+      "participantsCount": 398,
       "tags": [
         "海外美元",
         "Beginner Friendly",
@@ -2680,7 +2931,7 @@
         "中小奖池不卷"
       ],
       "firstSeenAt": "2026-12-01T08:42:55.323Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "bh-1ysfsyy",
@@ -2721,7 +2972,7 @@
         "中小奖池不卷"
       ],
       "firstSeenAt": "2026-12-02T01:35:15.278Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "ht-y8rvg7",
@@ -2761,7 +3012,7 @@
         "首届/共创型"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "zc-1ggwfaq",
@@ -2779,15 +3030,15 @@
       "hasCashPrize": true,
       "hasResourceSupport": false,
       "noCodeFriendly": true,
-      "participantsCount": 413,
+      "participantsCount": 418,
       "tags": [
         "站酷",
         "小比赛",
         "AIGC创作",
         "设计大赛"
       ],
-      "summary": "设计大赛 · 距离截稿还有16天 · 当前 413 人参与 / 375 件作品，支持用 AI 辅助视觉/IP/玩法创作。",
-      "coverUrl": "https://img.zcool.cn/community/event_cover/dc056af2f3a14306a71000018f1f.jpg?k=6d499e2f3077e54e62ba950dff1bfe73&t=6b1436f8",
+      "summary": "设计大赛 · 距离截稿还有15天 · 当前 418 人参与 / 375 件作品，支持用 AI 辅助视觉/IP/玩法创作。",
+      "coverUrl": "https://img.zcool.cn/community/event_cover/dc056af2f3a14306a71000018f1f.jpg?k=ecb69ae0ade21131b5dd826ba187e72f&t=6b1489d3",
       "sources": [
         {
           "id": "zcool",
@@ -2801,7 +3052,7 @@
         "垂直野生源头"
       ],
       "firstSeenAt": "2026-12-01T08:42:55.323Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "dp-okw7h0",
@@ -2819,14 +3070,14 @@
       "hasCashPrize": true,
       "hasResourceSupport": false,
       "noCodeFriendly": true,
-      "participantsCount": 1862,
+      "participantsCount": 1877,
       "tags": [
         "海外美元",
         "Beginner Friendly",
         "Machine Learning/AI",
         "Open Ended"
       ],
-      "summary": "主办：Arbiter  · 16 days left · Beginner Friendly / Machine Learning/AI / Open Ended",
+      "summary": "主办：Arbiter  · 15 days left · Beginner Friendly / Machine Learning/AI / Open Ended",
       "coverUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/004/995/823/datas/medium_square.jpg",
       "sources": [
         {
@@ -2842,7 +3093,7 @@
         "中小奖池不卷"
       ],
       "firstSeenAt": "2026-12-05T06:39:12.872Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "dp-yqoyk5",
@@ -2858,9 +3109,9 @@
       "prizeText": "$120,000（约 ¥86.4万）",
       "prizeAmountCny": 864000,
       "hasCashPrize": true,
-      "hasResourceSupport": false,
+      "hasResourceSupport": true,
       "noCodeFriendly": false,
-      "participantsCount": 7693,
+      "participantsCount": 7775,
       "tags": [
         "海外美元",
         "Machine Learning/AI",
@@ -2883,7 +3134,7 @@
         "海外信息差"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "ht-4t8ds7",
@@ -2923,7 +3174,49 @@
         "低竞争(仅2人参与)"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
+    },
+    {
+      "id": "ab-s39gp8",
+      "title": "TRAE AI全国大学生创造力大赛",
+      "url": "https://www.aibetas.com/aigc_events/trae-university-creativity-2026",
+      "organizer": "AIBetas 赛事日历收录",
+      "region": "domestic",
+      "format": "online",
+      "location": "线上（AIBetas 收录）",
+      "startDate": null,
+      "deadline": "2026-12-24T23:59:59+08:00",
+      "dateText": "截止 2026-12-24 · 19天后截止",
+      "prizeText": "最高3万元",
+      "prizeAmountCny": 30000,
+      "hasCashPrize": true,
+      "hasResourceSupport": false,
+      "noCodeFriendly": false,
+      "participantsCount": null,
+      "tags": [
+        "AIBetas",
+        "AI应用",
+        "Vibe Coding",
+        "高校友好"
+      ],
+      "summary": "[AI应用] 个人最高3万元，12月25日截止",
+      "coverUrl": "",
+      "sources": [
+        {
+          "id": "aibetas",
+          "name": "AIBetas 赛事日历",
+          "url": "https://www.aibetas.com/aigc_events/trae-university-creativity-2026"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 66,
+      "nicheReasons": [
+        "垂直野生源头",
+        "前沿新赛道",
+        "中小奖池不卷"
+      ],
+      "firstSeenAt": "2026-12-01T08:28:09.772Z",
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "ms-7t7zwi",
@@ -2962,7 +3255,7 @@
         "中小奖池不卷"
       ],
       "firstSeenAt": "2026-12-05T06:39:12.872Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "st-3kknb0",
@@ -3005,7 +3298,7 @@
         "中小奖池不卷"
       ],
       "firstSeenAt": "2026-12-01T08:11:08.836Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "dp-xpu5rs",
@@ -3046,7 +3339,7 @@
         "竞争适中(120人)"
       ],
       "firstSeenAt": "2026-12-01T08:42:55.323Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "dp-ueqd1o",
@@ -3064,14 +3357,14 @@
       "hasCashPrize": false,
       "hasResourceSupport": true,
       "noCodeFriendly": true,
-      "participantsCount": 222,
+      "participantsCount": 223,
       "tags": [
         "海外美元",
         "Machine Learning/AI",
         "Beginner Friendly",
         "Low/No Code"
       ],
-      "summary": "主办：LoveHack · 20 days left · Machine Learning/AI / Beginner Friendly / Low/No Code",
+      "summary": "主办：LoveHack · 19 days left · Machine Learning/AI / Beginner Friendly / Low/No Code",
       "coverUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/855/318/datas/medium_square.jpg",
       "sources": [
         {
@@ -3086,7 +3379,7 @@
         "海外信息差"
       ],
       "firstSeenAt": "2026-12-04T07:36:55.007Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "ai100-1k8pycg",
@@ -3123,49 +3416,7 @@
         "垂直野生源头"
       ],
       "firstSeenAt": "2026-12-04T07:36:55.007Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
-    },
-    {
-      "id": "ab-s39gp8",
-      "title": "TRAE AI全国大学生创造力大赛",
-      "url": "https://www.aibetas.com/aigc_events/trae-university-creativity-2026",
-      "organizer": "AIBetas 赛事日历收录",
-      "region": "domestic",
-      "format": "online",
-      "location": "线上（AIBetas 收录）",
-      "startDate": null,
-      "deadline": "2026-12-25T23:59:59+08:00",
-      "dateText": "截止 2026-12-25 · 20天后截止",
-      "prizeText": "最高3万元",
-      "prizeAmountCny": 30000,
-      "hasCashPrize": true,
-      "hasResourceSupport": false,
-      "noCodeFriendly": false,
-      "participantsCount": null,
-      "tags": [
-        "AIBetas",
-        "AI应用",
-        "Vibe Coding",
-        "高校友好"
-      ],
-      "summary": "[AI应用] 个人最高3万元，12月25日截止",
-      "coverUrl": "",
-      "sources": [
-        {
-          "id": "aibetas",
-          "name": "AIBetas 赛事日历",
-          "url": "https://www.aibetas.com/aigc_events/trae-university-creativity-2026"
-        }
-      ],
-      "isManual": false,
-      "nicheScore": 66,
-      "nicheReasons": [
-        "垂直野生源头",
-        "前沿新赛道",
-        "中小奖池不卷"
-      ],
-      "firstSeenAt": "2026-12-01T08:28:09.772Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "dp-187gzgx",
@@ -3183,7 +3434,7 @@
       "hasCashPrize": true,
       "hasResourceSupport": true,
       "noCodeFriendly": true,
-      "participantsCount": 1149,
+      "participantsCount": 1159,
       "tags": [
         "海外美元",
         "Beginner Friendly",
@@ -3206,7 +3457,7 @@
         "中小奖池不卷"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "ai100-1lcrimb",
@@ -3246,7 +3497,7 @@
         "垂直野生源头"
       ],
       "firstSeenAt": "2026-12-01T11:00:16.951Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "dp-1hp58wa",
@@ -3287,7 +3538,7 @@
         "低竞争(仅1人参与)"
       ],
       "firstSeenAt": "2026-12-05T14:08:20.709Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "dp-1hf5n7b",
@@ -3329,7 +3580,7 @@
         "低竞争(仅1人参与)"
       ],
       "firstSeenAt": "2026-12-05T14:08:20.709Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "dp-1hz4ul9",
@@ -3347,7 +3598,7 @@
       "hasCashPrize": true,
       "hasResourceSupport": false,
       "noCodeFriendly": false,
-      "participantsCount": 1,
+      "participantsCount": 3,
       "tags": [
         "海外美元",
         "Databases",
@@ -3366,10 +3617,10 @@
       "nicheScore": 78,
       "nicheReasons": [
         "海外信息差",
-        "低竞争(仅1人参与)"
+        "低竞争(仅3人参与)"
       ],
       "firstSeenAt": "2026-12-05T14:08:20.709Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "dp-1qji4uf",
@@ -3387,7 +3638,7 @@
       "hasCashPrize": true,
       "hasResourceSupport": true,
       "noCodeFriendly": true,
-      "participantsCount": 1108,
+      "participantsCount": 1118,
       "tags": [
         "海外美元",
         "Beginner Friendly",
@@ -3410,7 +3661,7 @@
         "海外信息差"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "ms-9r8d9a",
@@ -3448,7 +3699,7 @@
         "首届/共创型"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "manual-tsmc-careerhack-2027",
@@ -3486,7 +3737,7 @@
       ],
       "isManual": true,
       "firstSeenAt": "2026-12-05T22:06:00+08:00",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z",
+      "lastSeenAt": "2026-12-05T20:01:51.398Z",
       "nicheScore": 93,
       "nicheReasons": [
         "人工挖掘信息差",
@@ -3533,7 +3784,7 @@
         "中小奖池不卷"
       ],
       "firstSeenAt": "2026-12-04T07:36:55.007Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "dp-jdryq1",
@@ -3551,7 +3802,7 @@
       "hasCashPrize": true,
       "hasResourceSupport": false,
       "noCodeFriendly": true,
-      "participantsCount": 8,
+      "participantsCount": 10,
       "tags": [
         "海外美元",
         "AR/VR",
@@ -3571,10 +3822,10 @@
       "nicheScore": 78,
       "nicheReasons": [
         "海外信息差",
-        "低竞争(仅8人参与)"
+        "低竞争(仅10人参与)"
       ],
       "firstSeenAt": "2026-12-05T14:08:20.709Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "dp-jnrkf0",
@@ -3592,7 +3843,7 @@
       "hasCashPrize": true,
       "hasResourceSupport": false,
       "noCodeFriendly": false,
-      "participantsCount": 10,
+      "participantsCount": 12,
       "tags": [
         "海外美元",
         "AR/VR",
@@ -3612,10 +3863,168 @@
       "nicheScore": 78,
       "nicheReasons": [
         "海外信息差",
-        "低竞争(仅10人参与)"
+        "低竞争(仅12人参与)"
       ],
       "firstSeenAt": "2026-12-01T11:00:16.951Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
+    },
+    {
+      "id": "ab-1munh69",
+      "title": "2026镇江首届AIGC视频创作大赛",
+      "url": "https://www.aibetas.com/aigc_events/zhenjiang-aigc-video-competition-2026",
+      "organizer": "AIBetas 赛事日历收录",
+      "region": "domestic",
+      "format": "online",
+      "location": "线上（AIBetas 收录）",
+      "startDate": null,
+      "deadline": "2026-12-30T23:59:59+08:00",
+      "dateText": "截止 2026-12-30 · 25天后截止",
+      "prizeText": "最高1.5万元税前奖金",
+      "prizeAmountCny": 15000,
+      "hasCashPrize": true,
+      "hasResourceSupport": false,
+      "noCodeFriendly": true,
+      "participantsCount": null,
+      "tags": [
+        "AIBetas",
+        "AI视频",
+        "AIGC创作"
+      ],
+      "summary": "[AI视频] 最高1.5万元税前奖金，12月31日截止",
+      "coverUrl": "",
+      "sources": [
+        {
+          "id": "aibetas",
+          "name": "AIBetas 赛事日历",
+          "url": "https://www.aibetas.com/aigc_events/zhenjiang-aigc-video-competition-2026"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 81,
+      "nicheReasons": [
+        "垂直野生源头",
+        "首届/共创型",
+        "中小奖池不卷"
+      ],
+      "firstSeenAt": "2026-12-01T08:28:09.772Z",
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
+    },
+    {
+      "id": "ab-n3geuk",
+      "title": "“阳光下的红十字”河北省首届公益AI创作大赛作品征集启事",
+      "url": "https://www.aibetas.com/aigc_events/641",
+      "organizer": "AIBetas 赛事日历收录",
+      "region": "domestic",
+      "format": "online",
+      "location": "线上（AIBetas 收录）",
+      "startDate": null,
+      "deadline": "2026-12-30T23:59:59+08:00",
+      "dateText": "截止 2026-12-30 · 25天后截止",
+      "prizeText": "见 AIBetas 详情页",
+      "prizeAmountCny": 0,
+      "hasCashPrize": false,
+      "hasResourceSupport": false,
+      "noCodeFriendly": true,
+      "participantsCount": null,
+      "tags": [
+        "AIBetas",
+        "综合创作",
+        "AI向善"
+      ],
+      "summary": "“阳光下的红十字”河北省首届公益AI创作大赛作品征集启事",
+      "coverUrl": "",
+      "sources": [
+        {
+          "id": "aibetas",
+          "name": "AIBetas 赛事日历",
+          "url": "https://www.aibetas.com/aigc_events/641"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 75,
+      "nicheReasons": [
+        "垂直野生源头",
+        "首届/共创型"
+      ],
+      "firstSeenAt": "2026-12-02T01:35:15.278Z",
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
+    },
+    {
+      "id": "ab-j1zul4",
+      "title": "B站AI创造公开赛S2",
+      "url": "https://www.aibetas.com/aigc_events/bilibili-ai-creation-open-competition-s2-2026",
+      "organizer": "AIBetas 赛事日历收录",
+      "region": "domestic",
+      "format": "online",
+      "location": "线上（AIBetas 收录）",
+      "startDate": null,
+      "deadline": "2026-12-30T23:59:59+08:00",
+      "dateText": "截止 2026-12-30 · 25天后截止",
+      "prizeText": "最高100万元",
+      "prizeAmountCny": 1000000,
+      "hasCashPrize": true,
+      "hasResourceSupport": false,
+      "noCodeFriendly": false,
+      "participantsCount": null,
+      "tags": [
+        "AIBetas",
+        "AI应用"
+      ],
+      "summary": "[AI应用] 最高100万元，持续征集",
+      "coverUrl": "",
+      "sources": [
+        {
+          "id": "aibetas",
+          "name": "AIBetas 赛事日历",
+          "url": "https://www.aibetas.com/aigc_events/bilibili-ai-creation-open-competition-s2-2026"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 67,
+      "nicheReasons": [
+        "垂直野生源头"
+      ],
+      "firstSeenAt": "2026-12-04T07:36:55.007Z",
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
+    },
+    {
+      "id": "ab-whjt1b",
+      "title": "粤港澳大湾区AIGC短剧制作征集大赛",
+      "url": "https://www.aibetas.com/aigc_events/103",
+      "organizer": "AIBetas 赛事日历收录",
+      "region": "domestic",
+      "format": "online",
+      "location": "线上（AIBetas 收录）",
+      "startDate": null,
+      "deadline": "2026-12-30T23:59:59+08:00",
+      "dateText": "截止 2026-12-30 · 25天后截止",
+      "prizeText": "见 AIBetas 详情页",
+      "prizeAmountCny": 0,
+      "hasCashPrize": false,
+      "hasResourceSupport": false,
+      "noCodeFriendly": true,
+      "participantsCount": null,
+      "tags": [
+        "AIBetas",
+        "AI视频",
+        "AIGC创作"
+      ],
+      "summary": "粤港澳大湾区AIGC短剧制作征集大赛",
+      "coverUrl": "",
+      "sources": [
+        {
+          "id": "aibetas",
+          "name": "AIBetas 赛事日历",
+          "url": "https://www.aibetas.com/aigc_events/103"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 67,
+      "nicheReasons": [
+        "垂直野生源头"
+      ],
+      "firstSeenAt": "2026-12-04T07:36:55.007Z",
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "zc-1hav8dn",
@@ -3640,8 +4049,8 @@
         "AIGC创作",
         "设计大赛"
       ],
-      "summary": "设计大赛 · 距离截稿还有25天 · 当前 182 人参与 / 177 件作品，支持用 AI 辅助视觉/IP/玩法创作。",
-      "coverUrl": "https://img.zcool.cn/community/event_cover/39d76af42ebd4306a71000c2e45a.jpg?k=c3ef1a56c7ae6971646a81600ccb738e&t=6b1436f8",
+      "summary": "设计大赛 · 距离截稿还有24天 · 当前 182 人参与 / 177 件作品，支持用 AI 辅助视觉/IP/玩法创作。",
+      "coverUrl": "https://img.zcool.cn/community/event_cover/39d76af42ebd4306a71000c2e45a.jpg?k=d6a1688602f854bfb84c77dd13058d22&t=6b1489d3",
       "sources": [
         {
           "id": "zcool",
@@ -3655,7 +4064,7 @@
         "垂直野生源头"
       ],
       "firstSeenAt": "2026-12-01T08:42:55.323Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "ms-rlgyv8",
@@ -3694,7 +4103,7 @@
         "首届/共创型"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "ai100-mru61e",
@@ -3733,7 +4142,7 @@
         "首届/共创型"
       ],
       "firstSeenAt": "2026-12-01T01:23:52.557Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "ms-17c5qou",
@@ -3771,7 +4180,7 @@
         "低竞争(仅20人参与)"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "bh-1trgpa8",
@@ -3812,7 +4221,7 @@
         "中小奖池不卷"
       ],
       "firstSeenAt": "2026-12-01T08:11:08.836Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "ms-ll7u2c",
@@ -3850,48 +4259,7 @@
         "低竞争(仅1人参与)"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
-    },
-    {
-      "id": "ab-1munh69",
-      "title": "2026镇江首届AIGC视频创作大赛",
-      "url": "https://www.aibetas.com/aigc_events/zhenjiang-aigc-video-competition-2026",
-      "organizer": "AIBetas 赛事日历收录",
-      "region": "domestic",
-      "format": "online",
-      "location": "线上（AIBetas 收录）",
-      "startDate": null,
-      "deadline": "2026-12-31T23:59:59+08:00",
-      "dateText": "截止 2026-12-31 · 26天后截止",
-      "prizeText": "最高1.5万元税前奖金",
-      "prizeAmountCny": 15000,
-      "hasCashPrize": true,
-      "hasResourceSupport": false,
-      "noCodeFriendly": true,
-      "participantsCount": null,
-      "tags": [
-        "AIBetas",
-        "AI视频",
-        "AIGC创作"
-      ],
-      "summary": "[AI视频] 最高1.5万元税前奖金，12月31日截止",
-      "coverUrl": "",
-      "sources": [
-        {
-          "id": "aibetas",
-          "name": "AIBetas 赛事日历",
-          "url": "https://www.aibetas.com/aigc_events/zhenjiang-aigc-video-competition-2026"
-        }
-      ],
-      "isManual": false,
-      "nicheScore": 81,
-      "nicheReasons": [
-        "垂直野生源头",
-        "首届/共创型",
-        "中小奖池不卷"
-      ],
-      "firstSeenAt": "2026-12-01T08:28:09.772Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "manual-openatom-4th-2026",
@@ -3927,51 +4295,11 @@
       ],
       "isManual": true,
       "firstSeenAt": "2026-12-01T10:56:00+08:00",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z",
+      "lastSeenAt": "2026-12-05T20:01:51.398Z",
       "nicheScore": 75,
       "nicheReasons": [
         "人工挖掘信息差"
       ]
-    },
-    {
-      "id": "ab-n3geuk",
-      "title": "“阳光下的红十字”河北省首届公益AI创作大赛作品征集启事",
-      "url": "https://www.aibetas.com/aigc_events/641",
-      "organizer": "AIBetas 赛事日历收录",
-      "region": "domestic",
-      "format": "online",
-      "location": "线上（AIBetas 收录）",
-      "startDate": null,
-      "deadline": "2026-12-31T23:59:59+08:00",
-      "dateText": "截止 2026-12-31 · 26天后截止",
-      "prizeText": "见 AIBetas 详情页",
-      "prizeAmountCny": 0,
-      "hasCashPrize": false,
-      "hasResourceSupport": false,
-      "noCodeFriendly": true,
-      "participantsCount": null,
-      "tags": [
-        "AIBetas",
-        "综合创作",
-        "AI向善"
-      ],
-      "summary": "“阳光下的红十字”河北省首届公益AI创作大赛作品征集启事",
-      "coverUrl": "",
-      "sources": [
-        {
-          "id": "aibetas",
-          "name": "AIBetas 赛事日历",
-          "url": "https://www.aibetas.com/aigc_events/641"
-        }
-      ],
-      "isManual": false,
-      "nicheScore": 75,
-      "nicheReasons": [
-        "垂直野生源头",
-        "首届/共创型"
-      ],
-      "firstSeenAt": "2026-12-02T01:35:15.278Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
     },
     {
       "id": "ai100-1oymcmy",
@@ -4018,84 +4346,7 @@
         "垂直野生源头"
       ],
       "firstSeenAt": "2026-12-01T08:28:09.772Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
-    },
-    {
-      "id": "ab-j1zul4",
-      "title": "B站AI创造公开赛S2",
-      "url": "https://www.aibetas.com/aigc_events/bilibili-ai-creation-open-competition-s2-2026",
-      "organizer": "AIBetas 赛事日历收录",
-      "region": "domestic",
-      "format": "online",
-      "location": "线上（AIBetas 收录）",
-      "startDate": null,
-      "deadline": "2026-12-31T23:59:59+08:00",
-      "dateText": "截止 2026-12-31 · 26天后截止",
-      "prizeText": "最高100万元",
-      "prizeAmountCny": 1000000,
-      "hasCashPrize": true,
-      "hasResourceSupport": false,
-      "noCodeFriendly": false,
-      "participantsCount": null,
-      "tags": [
-        "AIBetas",
-        "AI应用"
-      ],
-      "summary": "[AI应用] 最高100万元，持续征集",
-      "coverUrl": "",
-      "sources": [
-        {
-          "id": "aibetas",
-          "name": "AIBetas 赛事日历",
-          "url": "https://www.aibetas.com/aigc_events/bilibili-ai-creation-open-competition-s2-2026"
-        }
-      ],
-      "isManual": false,
-      "nicheScore": 67,
-      "nicheReasons": [
-        "垂直野生源头"
-      ],
-      "firstSeenAt": "2026-12-04T07:36:55.007Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
-    },
-    {
-      "id": "ab-whjt1b",
-      "title": "粤港澳大湾区AIGC短剧制作征集大赛",
-      "url": "https://www.aibetas.com/aigc_events/103",
-      "organizer": "AIBetas 赛事日历收录",
-      "region": "domestic",
-      "format": "online",
-      "location": "线上（AIBetas 收录）",
-      "startDate": null,
-      "deadline": "2026-12-31T23:59:59+08:00",
-      "dateText": "截止 2026-12-31 · 26天后截止",
-      "prizeText": "见 AIBetas 详情页",
-      "prizeAmountCny": 0,
-      "hasCashPrize": false,
-      "hasResourceSupport": false,
-      "noCodeFriendly": true,
-      "participantsCount": null,
-      "tags": [
-        "AIBetas",
-        "AI视频",
-        "AIGC创作"
-      ],
-      "summary": "粤港澳大湾区AIGC短剧制作征集大赛",
-      "coverUrl": "",
-      "sources": [
-        {
-          "id": "aibetas",
-          "name": "AIBetas 赛事日历",
-          "url": "https://www.aibetas.com/aigc_events/103"
-        }
-      ],
-      "isManual": false,
-      "nicheScore": 67,
-      "nicheReasons": [
-        "垂直野生源头"
-      ],
-      "firstSeenAt": "2026-12-04T07:36:55.007Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "tc-195esgr",
@@ -4134,7 +4385,7 @@
         "中小奖池不卷"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "tc-19zdljo",
@@ -4172,7 +4423,7 @@
       "nicheScore": 52,
       "nicheReasons": [],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "dp-1idbmq1",
@@ -4190,7 +4441,7 @@
       "hasCashPrize": false,
       "hasResourceSupport": true,
       "noCodeFriendly": true,
-      "participantsCount": 38,
+      "participantsCount": 39,
       "tags": [
         "海外美元",
         "Beginner Friendly",
@@ -4211,10 +4462,10 @@
       "nicheScore": 70,
       "nicheReasons": [
         "海外信息差",
-        "竞争适中(38人)"
+        "竞争适中(39人)"
       ],
       "firstSeenAt": "2026-12-01T08:42:55.323Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "dp-ru181d",
@@ -4232,7 +4483,7 @@
       "hasCashPrize": false,
       "hasResourceSupport": true,
       "noCodeFriendly": true,
-      "participantsCount": 46,
+      "participantsCount": 48,
       "tags": [
         "海外美元",
         "Beginner Friendly",
@@ -4240,7 +4491,7 @@
         "Education",
         "黑客松"
       ],
-      "summary": "主办：COLORSTACKatFIU · 27 days left · Beginner Friendly / Cybersecurity / Education",
+      "summary": "主办：COLORSTACKatFIU · 26 days left · Beginner Friendly / Cybersecurity / Education",
       "coverUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/578/109/datas/medium_square.png",
       "sources": [
         {
@@ -4253,10 +4504,10 @@
       "nicheScore": 70,
       "nicheReasons": [
         "海外信息差",
-        "竞争适中(46人)"
+        "竞争适中(48人)"
       ],
       "firstSeenAt": "2026-12-01T11:00:16.951Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "dp-1e5gb5g",
@@ -4274,7 +4525,7 @@
       "hasCashPrize": false,
       "hasResourceSupport": true,
       "noCodeFriendly": true,
-      "participantsCount": 427,
+      "participantsCount": 428,
       "tags": [
         "海外美元",
         "Music/Art",
@@ -4296,50 +4547,7 @@
         "海外信息差"
       ],
       "firstSeenAt": "2026-12-05T06:39:12.872Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
-    },
-    {
-      "id": "hq-11yuvcf",
-      "title": "2026 Bittensor Global Hackathon",
-      "url": "https://www.hackquest.io/hackathons/2026-Bittensor-Global-Hackathon",
-      "organizer": "HackQuest Ecosystem",
-      "region": "overseas",
-      "format": "online",
-      "location": "Online",
-      "startDate": null,
-      "deadline": "2027-01-04T14:08:23.878Z",
-      "dateText": "Registration · a month left",
-      "prizeText": "17,000 USD（约 ¥12.2万）",
-      "prizeAmountCny": 122400,
-      "hasCashPrize": true,
-      "hasResourceSupport": true,
-      "noCodeFriendly": false,
-      "participantsCount": null,
-      "tags": [
-        "HackQuest",
-        "海外美元",
-        "Buildathon",
-        "黑客松",
-        "开源赏金"
-      ],
-      "summary": "Registrationa month left2026 Bittensor Global Hackathon Tech StackAllParticipants144LevelgeneralTypeonlineTotal Prizes:17,000 USD",
-      "coverUrl": "/images/hackathon/prize.svg",
-      "sources": [
-        {
-          "id": "hackquest",
-          "name": "HackQuest",
-          "url": "https://www.hackquest.io/hackathons/2026-Bittensor-Global-Hackathon"
-        }
-      ],
-      "isManual": false,
-      "nicheScore": 80,
-      "nicheReasons": [
-        "论坛/公益/小赏金",
-        "首届/共创型",
-        "中小奖池不卷"
-      ],
-      "firstSeenAt": "2026-12-01T08:11:08.836Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "ms-837llh",
@@ -4378,7 +4586,50 @@
         "低竞争(仅2人参与)"
       ],
       "firstSeenAt": "2026-12-05T06:39:12.872Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
+    },
+    {
+      "id": "hq-11yuvcf",
+      "title": "2026 Bittensor Global Hackathon",
+      "url": "https://www.hackquest.io/hackathons/2026-Bittensor-Global-Hackathon",
+      "organizer": "HackQuest Ecosystem",
+      "region": "overseas",
+      "format": "online",
+      "location": "Online",
+      "startDate": null,
+      "deadline": "2027-01-04T20:01:54.786Z",
+      "dateText": "Registration · a month left",
+      "prizeText": "17,000 USD（约 ¥12.2万）",
+      "prizeAmountCny": 122400,
+      "hasCashPrize": true,
+      "hasResourceSupport": true,
+      "noCodeFriendly": false,
+      "participantsCount": null,
+      "tags": [
+        "HackQuest",
+        "海外美元",
+        "Buildathon",
+        "黑客松",
+        "开源赏金"
+      ],
+      "summary": "Registrationa month left2026 Bittensor Global Hackathon Tech StackAllParticipants166LevelgeneralTypeonlineTotal Prizes:17,000 USD",
+      "coverUrl": "/images/hackathon/prize.svg",
+      "sources": [
+        {
+          "id": "hackquest",
+          "name": "HackQuest",
+          "url": "https://www.hackquest.io/hackathons/2026-Bittensor-Global-Hackathon"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 80,
+      "nicheReasons": [
+        "论坛/公益/小赏金",
+        "首届/共创型",
+        "中小奖池不卷"
+      ],
+      "firstSeenAt": "2026-12-01T08:11:08.836Z",
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "bh-fwavjz",
@@ -4418,7 +4669,7 @@
         "垂直野生源头"
       ],
       "firstSeenAt": "2026-12-01T08:11:08.836Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "manual-aicd-global-hackathon-2027",
@@ -4454,7 +4705,7 @@
       ],
       "isManual": true,
       "firstSeenAt": "2026-12-05T22:07:00+08:00",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z",
+      "lastSeenAt": "2026-12-05T20:01:51.398Z",
       "nicheScore": 77,
       "nicheReasons": [
         "人工挖掘信息差"
@@ -4498,7 +4749,7 @@
         "首届/共创型"
       ],
       "firstSeenAt": "2026-12-04T20:28:45.748Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "st-vzbja",
@@ -4539,7 +4790,7 @@
         "中小奖池不卷"
       ],
       "firstSeenAt": "2026-12-01T08:11:08.836Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "dp-t042h8",
@@ -4557,7 +4808,7 @@
       "hasCashPrize": true,
       "hasResourceSupport": true,
       "noCodeFriendly": false,
-      "participantsCount": 3452,
+      "participantsCount": 3523,
       "tags": [
         "海外美元",
         "Machine Learning/AI",
@@ -4583,7 +4834,7 @@
         "首届/共创型"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "dp-xwq5h8",
@@ -4601,7 +4852,7 @@
       "hasCashPrize": true,
       "hasResourceSupport": false,
       "noCodeFriendly": false,
-      "participantsCount": 2194,
+      "participantsCount": 2223,
       "tags": [
         "海外美元",
         "Databases",
@@ -4624,49 +4875,7 @@
         "海外信息差"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
-    },
-    {
-      "id": "dp-1qlk2i5",
-      "title": "Syntax Summit",
-      "url": "https://syntax-summit.devpost.com/",
-      "organizer": "Student Organization",
-      "region": "overseas",
-      "format": "online",
-      "location": "Online",
-      "startDate": "2026-07-18T00:00:00Z",
-      "deadline": "2027-01-14T23:59:59Z",
-      "dateText": "Jul 18, 2026 - Jan 14, 2027",
-      "prizeText": "6 项非现金/工具奖品",
-      "prizeAmountCny": 0,
-      "hasCashPrize": false,
-      "hasResourceSupport": true,
-      "noCodeFriendly": false,
-      "participantsCount": 499,
-      "tags": [
-        "海外美元",
-        "DevOps",
-        "Machine Learning/AI",
-        "Robotic Process Automation",
-        "高校友好",
-        "开源赏金"
-      ],
-      "summary": "主办：Student Organization · about 1 month left · DevOps / Machine Learning/AI / Robotic Process Automation",
-      "coverUrl": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/004/929/208/datas/medium_square.png",
-      "sources": [
-        {
-          "id": "devpost",
-          "name": "Devpost",
-          "url": "https://syntax-summit.devpost.com/"
-        }
-      ],
-      "isManual": false,
-      "nicheScore": 60,
-      "nicheReasons": [
-        "海外信息差"
-      ],
-      "firstSeenAt": "2026-12-05T06:39:12.872Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "manual-ecv2026-agent-2026",
@@ -4702,7 +4911,7 @@
       ],
       "isManual": true,
       "firstSeenAt": "2026-12-01T10:57:00+08:00",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z",
+      "lastSeenAt": "2026-12-05T20:01:51.398Z",
       "nicheScore": 84,
       "nicheReasons": [
         "人工挖掘信息差",
@@ -4725,7 +4934,7 @@
       "hasCashPrize": false,
       "hasResourceSupport": true,
       "noCodeFriendly": false,
-      "participantsCount": 1113,
+      "participantsCount": 1120,
       "tags": [
         "海外美元",
         "Education",
@@ -4747,7 +4956,7 @@
         "海外信息差"
       ],
       "firstSeenAt": "2026-12-01T08:30:35.184Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "mlh-1anky3i",
@@ -4787,7 +4996,7 @@
         "海外信息差"
       ],
       "firstSeenAt": "2026-12-01T08:11:08.836Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "he-19lytus",
@@ -4829,7 +5038,7 @@
         "前沿新赛道"
       ],
       "firstSeenAt": "2026-12-01T11:00:16.951Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "ht-c0fsko",
@@ -4868,7 +5077,7 @@
         "竞争适中(59人)"
       ],
       "firstSeenAt": "2026-12-02T01:35:15.278Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "dp-qzxve0",
@@ -4911,7 +5120,7 @@
         "首届/共创型"
       ],
       "firstSeenAt": "2026-12-01T08:42:55.323Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "dp-12ws497",
@@ -4929,7 +5138,7 @@
       "hasCashPrize": true,
       "hasResourceSupport": false,
       "noCodeFriendly": false,
-      "participantsCount": 1120,
+      "participantsCount": 1204,
       "tags": [
         "海外美元",
         "Machine Learning/AI",
@@ -4954,7 +5163,7 @@
         "前沿新赛道"
       ],
       "firstSeenAt": "2026-12-02T01:35:15.278Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "ai100-1p8lybx",
@@ -4995,7 +5204,7 @@
         "中小奖池不卷"
       ],
       "firstSeenAt": "2026-12-01T11:00:16.951Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "manual-asia-ai-video-2026",
@@ -5031,7 +5240,7 @@
       ],
       "isManual": true,
       "firstSeenAt": "2026-12-01T09:30:00+08:00",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z",
+      "lastSeenAt": "2026-12-05T20:01:51.398Z",
       "nicheScore": 76,
       "nicheReasons": [
         "人工挖掘信息差"
@@ -5075,7 +5284,7 @@
         "海外信息差"
       ],
       "firstSeenAt": "2026-12-03T06:34:00.275Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "dp-5dcagi",
@@ -5116,7 +5325,7 @@
         "竞争适中(56人)"
       ],
       "firstSeenAt": "2026-11-29T06:14:39.704Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "dp-yflwyh",
@@ -5134,7 +5343,7 @@
       "hasCashPrize": true,
       "hasResourceSupport": false,
       "noCodeFriendly": true,
-      "participantsCount": 205,
+      "participantsCount": 208,
       "tags": [
         "海外美元",
         "Quantum",
@@ -5159,7 +5368,7 @@
         "中小奖池不卷"
       ],
       "firstSeenAt": "2026-12-01T08:42:55.323Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "dp-14ata81",
@@ -5177,7 +5386,7 @@
       "hasCashPrize": true,
       "hasResourceSupport": false,
       "noCodeFriendly": false,
-      "participantsCount": 698,
+      "participantsCount": 710,
       "tags": [
         "海外美元",
         "AR/VR",
@@ -5200,7 +5409,7 @@
         "海外信息差"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "dp-1ipql6q",
@@ -5218,7 +5427,7 @@
       "hasCashPrize": false,
       "hasResourceSupport": true,
       "noCodeFriendly": false,
-      "participantsCount": 10,
+      "participantsCount": 12,
       "tags": [
         "海外美元",
         "Machine Learning/AI",
@@ -5240,10 +5449,10 @@
       "nicheScore": 78,
       "nicheReasons": [
         "海外信息差",
-        "低竞争(仅10人参与)"
+        "低竞争(仅12人参与)"
       ],
       "firstSeenAt": "2026-12-04T07:36:55.007Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "dp-8z0th7",
@@ -5283,7 +5492,7 @@
         "海外信息差"
       ],
       "firstSeenAt": "2026-12-01T08:42:55.323Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "bh-a8w2j5",
@@ -5323,7 +5532,7 @@
         "垂直野生源头"
       ],
       "firstSeenAt": "2026-12-01T08:11:08.836Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "manual-nctid-oled-ai-2026",
@@ -5359,7 +5568,7 @@
       ],
       "isManual": true,
       "firstSeenAt": "2026-12-05T22:04:00+08:00",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z",
+      "lastSeenAt": "2026-12-05T20:01:51.398Z",
       "nicheScore": 79,
       "nicheReasons": [
         "人工挖掘信息差"
@@ -5374,7 +5583,7 @@
       "format": "online",
       "location": "Online",
       "startDate": null,
-      "deadline": "2027-03-05T14:08:23.877Z",
+      "deadline": "2027-03-05T20:01:54.785Z",
       "dateText": "Registration · 3 months left",
       "prizeText": "100,000 USD（约 ¥72万）",
       "prizeAmountCny": 720000,
@@ -5403,7 +5612,7 @@
         "论坛/公益/小赏金"
       ],
       "firstSeenAt": "2026-12-01T08:11:08.836Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "bh-wybhb7",
@@ -5443,7 +5652,7 @@
         "垂直野生源头"
       ],
       "firstSeenAt": "2026-12-03T06:34:00.275Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "bh-io6whp",
@@ -5485,7 +5694,7 @@
         "中小奖池不卷"
       ],
       "firstSeenAt": "2026-12-02T01:35:15.278Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "manual-quectel-qdc-2027",
@@ -5522,7 +5731,7 @@
       ],
       "isManual": true,
       "firstSeenAt": "2026-12-05T22:01:00+08:00",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z",
+      "lastSeenAt": "2026-12-05T20:01:51.398Z",
       "nicheScore": 84,
       "nicheReasons": [
         "人工挖掘信息差",
@@ -5564,7 +5773,7 @@
       ],
       "isManual": true,
       "firstSeenAt": "2026-12-05T22:00:00+08:00",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z",
+      "lastSeenAt": "2026-12-05T20:01:51.398Z",
       "nicheScore": 76,
       "nicheReasons": [
         "人工挖掘信息差"
@@ -5616,7 +5825,7 @@
         "垂直野生源头"
       ],
       "firstSeenAt": "2026-12-01T09:31:17.841Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "ai100-1lcod4c",
@@ -5665,7 +5874,7 @@
         "中小奖池不卷"
       ],
       "firstSeenAt": "2026-12-01T11:00:16.951Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "dp-18rg6uv",
@@ -5683,7 +5892,7 @@
       "hasCashPrize": false,
       "hasResourceSupport": true,
       "noCodeFriendly": true,
-      "participantsCount": 37,
+      "participantsCount": 38,
       "tags": [
         "海外美元",
         "Beginner Friendly",
@@ -5703,10 +5912,10 @@
       "nicheScore": 70,
       "nicheReasons": [
         "海外信息差",
-        "竞争适中(37人)"
+        "竞争适中(38人)"
       ],
       "firstSeenAt": "2026-12-01T08:42:55.323Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "ms-798sik",
@@ -5747,7 +5956,7 @@
         "中小奖池不卷"
       ],
       "firstSeenAt": "2026-12-05T06:39:12.872Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "hn-ohu7ud",
@@ -5789,7 +5998,7 @@
         "首届/共创型"
       ],
       "firstSeenAt": "2026-12-02T01:35:15.278Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "hn-blnkmi",
@@ -5832,7 +6041,7 @@
         "首届/共创型"
       ],
       "firstSeenAt": "2026-12-02T01:35:15.278Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "hn-12yullc",
@@ -5874,89 +6083,48 @@
         "首届/共创型"
       ],
       "firstSeenAt": "2026-12-02T01:35:15.278Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
-      "id": "ghb-yqsibn",
-      "title": "[aLexzzz430/Cognitive-OS] [ Bounty $3k ] [ Research ] Collect and compare AI-generated AGI architecture proposals",
-      "url": "https://github.com/aLexzzz430/Cognitive-OS/issues/5",
-      "organizer": "GitHub · aLexzzz430/Cognitive-OS",
+      "id": "ghb-15jk4b3",
+      "title": "[warpspeedopen-source/warpspeed-bounties] [PAID BOUNTY - $440] Messenger Group Chat Poll Creation & Voting UI",
+      "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/issues/3",
+      "organizer": "GitHub · warpspeedopen-source/warpspeed-bounties",
       "region": "overseas",
       "format": "online",
       "location": "Global Online (GitHub Issue PR)",
-      "startDate": "2026-05-22T20:12:15Z",
+      "startDate": "2026-05-28T19:35:25Z",
       "deadline": null,
       "dateText": "更新于 2026-12-05 · 开放认领",
-      "prizeText": "$3k（约 ¥2.2万）",
-      "prizeAmountCny": 21600,
+      "prizeText": "$440（约 ¥3,168）",
+      "prizeAmountCny": 3168,
       "hasCashPrize": true,
       "hasResourceSupport": false,
       "noCodeFriendly": false,
-      "participantsCount": 108,
+      "participantsCount": 41,
       "tags": [
         "开源赏金",
         "小比赛",
         "GitHub"
       ],
-      "summary": "Objective Collect, preserve, and compare AGI architecture proposals generated by multiple AI systems. The goal is not to paste generic AI answers, but",
+      "summary": "Bounty Overview Build a poll creation and voting feature for group chats in the warpSpeed app. The feature should allow users to create polls directly",
       "coverUrl": "",
       "sources": [
         {
           "id": "github_bounties",
           "name": "GitHub 小赏金",
-          "url": "https://github.com/aLexzzz430/Cognitive-OS/issues/5"
+          "url": "https://github.com/warpspeedopen-source/warpspeed-bounties/issues/3"
         }
       ],
       "isManual": false,
       "nicheScore": 82,
       "nicheReasons": [
         "论坛/公益/小赏金",
-        "竞争适中(108人)",
+        "竞争适中(41人)",
         "中小奖池不卷"
       ],
-      "firstSeenAt": "2026-12-05T06:39:12.872Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
-    },
-    {
-      "id": "j52-daozxl",
-      "title": "“秦小卫”数字IP公益形象全民征集",
-      "url": "https://www.52jingsai.com/article-24054-1.html",
-      "organizer": "我爱竞赛网 · 科技频道",
-      "region": "domestic",
-      "format": "online",
-      "location": "全国线上（高校 / 地方征集）",
-      "startDate": null,
-      "deadline": null,
-      "dateText": "近期开放（见我爱竞赛网）",
-      "prizeText": "奖金 / 荣誉证书（见简章）",
-      "prizeAmountCny": 0,
-      "hasCashPrize": false,
-      "hasResourceSupport": false,
-      "noCodeFriendly": true,
-      "participantsCount": null,
-      "tags": [
-        "小比赛",
-        "高校小赛",
-        "我爱竞赛网",
-        "AI向善"
-      ],
-      "summary": "“秦小卫”数字IP公益形象全民征集 — 收录自我爱竞赛网科技频道，适合大学生与个人创作者低门槛参与。",
-      "coverUrl": "",
-      "sources": [
-        {
-          "id": "52jingsai",
-          "name": "我爱竞赛网",
-          "url": "https://www.52jingsai.com/article-24054-1.html"
-        }
-      ],
-      "isManual": false,
-      "nicheScore": 75,
-      "nicheReasons": [
-        "垂直野生源头",
-        "首届/共创型"
-      ],
-      "firstSeenAt": "2026-12-01T09:31:17.841Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "firstSeenAt": "2026-12-05T20:01:51.398Z",
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "1zj-2gllig",
@@ -5997,37 +6165,38 @@
         "首届/共创型"
       ],
       "firstSeenAt": "2026-12-01T09:31:17.841Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
-      "id": "wta-75oqei",
-      "title": "AI 视频挑战赛 ↗",
-      "url": "https://videobattle.waytoagi.com/",
-      "organizer": "WaytoAGI 社区联动",
+      "id": "j52-daozxl",
+      "title": "“秦小卫”数字IP公益形象全民征集",
+      "url": "https://www.52jingsai.com/article-24054-1.html",
+      "organizer": "我爱竞赛网 · 科技频道",
       "region": "domestic",
       "format": "online",
-      "location": "线上",
+      "location": "全国线上（高校 / 地方征集）",
       "startDate": null,
       "deadline": null,
-      "dateText": "近期活动",
-      "prizeText": "社区/品牌奖池（见详情）",
+      "dateText": "近期开放（见我爱竞赛网）",
+      "prizeText": "奖金 / 荣誉证书（见简章）",
       "prizeAmountCny": 0,
       "hasCashPrize": false,
       "hasResourceSupport": false,
       "noCodeFriendly": true,
       "participantsCount": null,
       "tags": [
-        "WaytoAGI",
-        "共创",
-        "AIGC创作"
+        "小比赛",
+        "高校小赛",
+        "我爱竞赛网",
+        "AI向善"
       ],
-      "summary": "AI 视频挑战赛 ↗",
+      "summary": "“秦小卫”数字IP公益形象全民征集 — 收录自我爱竞赛网科技频道，适合大学生与个人创作者低门槛参与。",
       "coverUrl": "",
       "sources": [
         {
-          "id": "waytoagi",
-          "name": "WaytoAGI",
-          "url": "https://videobattle.waytoagi.com/"
+          "id": "52jingsai",
+          "name": "我爱竞赛网",
+          "url": "https://www.52jingsai.com/article-24054-1.html"
         }
       ],
       "isManual": false,
@@ -6036,8 +6205,8 @@
         "垂直野生源头",
         "首届/共创型"
       ],
-      "firstSeenAt": "2026-12-04T07:36:55.007Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "firstSeenAt": "2026-12-01T09:31:17.841Z",
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "sj-12xz26k",
@@ -6077,7 +6246,7 @@
         "首届/共创型"
       ],
       "firstSeenAt": "2026-12-01T11:00:16.951Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "sj-9r790k",
@@ -6117,7 +6286,7 @@
         "首届/共创型"
       ],
       "firstSeenAt": "2026-12-01T11:00:16.951Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "sj-1c2jw45",
@@ -6157,7 +6326,47 @@
         "首届/共创型"
       ],
       "firstSeenAt": "2026-12-01T08:28:09.772Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
+    },
+    {
+      "id": "wta-75oqei",
+      "title": "AI 视频挑战赛 ↗",
+      "url": "https://videobattle.waytoagi.com/",
+      "organizer": "WaytoAGI 社区联动",
+      "region": "domestic",
+      "format": "online",
+      "location": "线上",
+      "startDate": null,
+      "deadline": null,
+      "dateText": "近期活动",
+      "prizeText": "社区/品牌奖池（见详情）",
+      "prizeAmountCny": 0,
+      "hasCashPrize": false,
+      "hasResourceSupport": false,
+      "noCodeFriendly": true,
+      "participantsCount": null,
+      "tags": [
+        "WaytoAGI",
+        "共创",
+        "AIGC创作"
+      ],
+      "summary": "AI 视频挑战赛 ↗",
+      "coverUrl": "",
+      "sources": [
+        {
+          "id": "waytoagi",
+          "name": "WaytoAGI",
+          "url": "https://videobattle.waytoagi.com/"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 75,
+      "nicheReasons": [
+        "垂直野生源头",
+        "首届/共创型"
+      ],
+      "firstSeenAt": "2026-12-04T07:36:55.007Z",
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "dd-gzpnsi",
@@ -6198,7 +6407,7 @@
         "首届/共创型"
       ],
       "firstSeenAt": "2026-12-01T09:31:17.841Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "dd-1arf260",
@@ -6239,7 +6448,7 @@
         "首届/共创型"
       ],
       "firstSeenAt": "2026-12-01T09:31:17.841Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "ab-1ywto5g",
@@ -6279,358 +6488,49 @@
         "中小奖池不卷"
       ],
       "firstSeenAt": "2026-12-01T09:31:17.841Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
-      "id": "j52-16j90sd",
-      "title": "有奖征集！强强、国国的新形象等你打造！",
-      "url": "https://www.52jingsai.com/article-24205-1.html",
-      "organizer": "我爱竞赛网 · 科技频道",
-      "region": "domestic",
+      "id": "ghb-1xv446a",
+      "title": "[claude-builders-bounty/claude-builders-bounty] [BOUNTY $50] SKILL: Generate a structured CHANGELOG from git history",
+      "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/1",
+      "organizer": "GitHub · claude-builders-bounty/claude-builders-bounty",
+      "region": "overseas",
       "format": "online",
-      "location": "全国线上（高校 / 地方征集）",
-      "startDate": null,
+      "location": "Global Online (GitHub Issue PR)",
+      "startDate": "2026-03-27T00:55:36Z",
       "deadline": null,
-      "dateText": "近期开放（见我爱竞赛网）",
-      "prizeText": "奖金 / 荣誉证书（见简章）",
-      "prizeAmountCny": 0,
+      "dateText": "更新于 2026-12-05 · 开放认领",
+      "prizeText": "$50（约 ¥360）",
+      "prizeAmountCny": 360,
       "hasCashPrize": true,
       "hasResourceSupport": false,
-      "noCodeFriendly": true,
-      "participantsCount": null,
-      "tags": [
-        "小比赛",
-        "高校小赛",
-        "我爱竞赛网"
-      ],
-      "summary": "有奖征集！强强、国国的新形象等你打造！ — 收录自我爱竞赛网科技频道，适合大学生与个人创作者低门槛参与。",
-      "coverUrl": "",
-      "sources": [
-        {
-          "id": "52jingsai",
-          "name": "我爱竞赛网",
-          "url": "https://www.52jingsai.com/article-24205-1.html"
-        }
-      ],
-      "isManual": false,
-      "nicheScore": 67,
-      "nicheReasons": [
-        "垂直野生源头"
-      ],
-      "firstSeenAt": "2026-12-01T09:31:17.841Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
-    },
-    {
-      "id": "j52-4il5r8",
-      "title": "报名开启！第三届青年绿色科技创新大赛！",
-      "url": "https://www.52jingsai.com/article-24228-1.html",
-      "organizer": "我爱竞赛网 · 科技频道",
-      "region": "domestic",
-      "format": "online",
-      "location": "全国线上（高校 / 地方征集）",
-      "startDate": null,
-      "deadline": null,
-      "dateText": "近期开放（见我爱竞赛网）",
-      "prizeText": "奖金 / 荣誉证书（见简章）",
-      "prizeAmountCny": 0,
-      "hasCashPrize": false,
-      "hasResourceSupport": false,
       "noCodeFriendly": false,
-      "participantsCount": null,
+      "participantsCount": 2433,
       "tags": [
+        "开源赏金",
         "小比赛",
-        "高校小赛",
-        "我爱竞赛网"
+        "GitHub",
+        "MCP / Skill"
       ],
-      "summary": "报名开启！第三届青年绿色科技创新大赛！ — 收录自我爱竞赛网科技频道，适合大学生与个人创作者低门槛参与。",
+      "summary": "💰 Bounty: $50 — powered by Opire https://opire.dev Description Create a Claude Code skill SKILL.md or a bash script that automatically generates a st",
       "coverUrl": "",
       "sources": [
         {
-          "id": "52jingsai",
-          "name": "我爱竞赛网",
-          "url": "https://www.52jingsai.com/article-24228-1.html"
+          "id": "github_bounties",
+          "name": "GitHub 小赏金",
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/1"
         }
       ],
       "isManual": false,
-      "nicheScore": 67,
+      "nicheScore": 69,
       "nicheReasons": [
-        "垂直野生源头"
+        "论坛/公益/小赏金",
+        "前沿新赛道",
+        "中小奖池不卷"
       ],
-      "firstSeenAt": "2026-12-03T06:34:00.275Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
-    },
-    {
-      "id": "j52-6secjj",
-      "title": "2026第三届自然资源文化创意大赛",
-      "url": "https://www.52jingsai.com/article-24104-1.html",
-      "organizer": "我爱竞赛网 · 科技频道",
-      "region": "domestic",
-      "format": "online",
-      "location": "全国线上（高校 / 地方征集）",
-      "startDate": null,
-      "deadline": null,
-      "dateText": "近期开放（见我爱竞赛网）",
-      "prizeText": "奖金 / 荣誉证书（见简章）",
-      "prizeAmountCny": 0,
-      "hasCashPrize": false,
-      "hasResourceSupport": false,
-      "noCodeFriendly": true,
-      "participantsCount": null,
-      "tags": [
-        "小比赛",
-        "高校小赛",
-        "我爱竞赛网"
-      ],
-      "summary": "2026第三届自然资源文化创意大赛 — 收录自我爱竞赛网科技频道，适合大学生与个人创作者低门槛参与。",
-      "coverUrl": "",
-      "sources": [
-        {
-          "id": "52jingsai",
-          "name": "我爱竞赛网",
-          "url": "https://www.52jingsai.com/article-24104-1.html"
-        }
-      ],
-      "isManual": false,
-      "nicheScore": 67,
-      "nicheReasons": [
-        "垂直野生源头"
-      ],
-      "firstSeenAt": "2026-12-01T09:31:17.841Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
-    },
-    {
-      "id": "j52-dkolmk",
-      "title": "2026中国自行车电动自行车设计大赛",
-      "url": "https://www.52jingsai.com/article-24053-1.html",
-      "organizer": "我爱竞赛网 · 科技频道",
-      "region": "domestic",
-      "format": "online",
-      "location": "全国线上（高校 / 地方征集）",
-      "startDate": null,
-      "deadline": null,
-      "dateText": "近期开放（见我爱竞赛网）",
-      "prizeText": "奖金 / 荣誉证书（见简章）",
-      "prizeAmountCny": 0,
-      "hasCashPrize": false,
-      "hasResourceSupport": false,
-      "noCodeFriendly": true,
-      "participantsCount": null,
-      "tags": [
-        "小比赛",
-        "高校小赛",
-        "我爱竞赛网"
-      ],
-      "summary": "2026中国自行车电动自行车设计大赛 — 收录自我爱竞赛网科技频道，适合大学生与个人创作者低门槛参与。",
-      "coverUrl": "",
-      "sources": [
-        {
-          "id": "52jingsai",
-          "name": "我爱竞赛网",
-          "url": "https://www.52jingsai.com/article-24053-1.html"
-        }
-      ],
-      "isManual": false,
-      "nicheScore": 67,
-      "nicheReasons": [
-        "垂直野生源头"
-      ],
-      "firstSeenAt": "2026-12-01T09:31:17.841Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
-    },
-    {
-      "id": "j52-q0ttr6",
-      "title": "第八届粤港澳大湾区文化创意设计大赛",
-      "url": "https://www.52jingsai.com/article-23894-1.html",
-      "organizer": "我爱竞赛网 · 科技频道",
-      "region": "domestic",
-      "format": "online",
-      "location": "全国线上（高校 / 地方征集）",
-      "startDate": null,
-      "deadline": null,
-      "dateText": "近期开放（见我爱竞赛网）",
-      "prizeText": "奖金 / 荣誉证书（见简章）",
-      "prizeAmountCny": 0,
-      "hasCashPrize": false,
-      "hasResourceSupport": false,
-      "noCodeFriendly": true,
-      "participantsCount": null,
-      "tags": [
-        "小比赛",
-        "高校小赛",
-        "我爱竞赛网"
-      ],
-      "summary": "第八届粤港澳大湾区文化创意设计大赛 — 收录自我爱竞赛网科技频道，适合大学生与个人创作者低门槛参与。",
-      "coverUrl": "",
-      "sources": [
-        {
-          "id": "52jingsai",
-          "name": "我爱竞赛网",
-          "url": "https://www.52jingsai.com/article-23894-1.html"
-        }
-      ],
-      "isManual": false,
-      "nicheScore": 67,
-      "nicheReasons": [
-        "垂直野生源头"
-      ],
-      "firstSeenAt": "2026-12-01T09:31:17.841Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
-    },
-    {
-      "id": "j52-1tzi253",
-      "title": "【榜单赛事】第20届中国好创意-第3届乡村旅游非凡设计专项赛",
-      "url": "https://www.52jingsai.com/article-23866-1.html",
-      "organizer": "我爱竞赛网 · 科技频道",
-      "region": "domestic",
-      "format": "online",
-      "location": "全国线上（高校 / 地方征集）",
-      "startDate": null,
-      "deadline": null,
-      "dateText": "近期开放（见我爱竞赛网）",
-      "prizeText": "奖金 / 荣誉证书（见简章）",
-      "prizeAmountCny": 0,
-      "hasCashPrize": false,
-      "hasResourceSupport": false,
-      "noCodeFriendly": true,
-      "participantsCount": null,
-      "tags": [
-        "小比赛",
-        "高校小赛",
-        "我爱竞赛网"
-      ],
-      "summary": "【榜单赛事】第20届中国好创意-第3届乡村旅游非凡设计专项赛 — 收录自我爱竞赛网科技频道，适合大学生与个人创作者低门槛参与。",
-      "coverUrl": "",
-      "sources": [
-        {
-          "id": "52jingsai",
-          "name": "我爱竞赛网",
-          "url": "https://www.52jingsai.com/article-23866-1.html"
-        }
-      ],
-      "isManual": false,
-      "nicheScore": 67,
-      "nicheReasons": [
-        "垂直野生源头"
-      ],
-      "firstSeenAt": "2026-12-01T09:31:17.841Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
-    },
-    {
-      "id": "j52-1u9hnu2",
-      "title": "第二届中国非物质文化遗产数智创新创意大赛",
-      "url": "https://www.52jingsai.com/article-23865-1.html",
-      "organizer": "我爱竞赛网 · 科技频道",
-      "region": "domestic",
-      "format": "online",
-      "location": "全国线上（高校 / 地方征集）",
-      "startDate": null,
-      "deadline": null,
-      "dateText": "近期开放（见我爱竞赛网）",
-      "prizeText": "奖金 / 荣誉证书（见简章）",
-      "prizeAmountCny": 0,
-      "hasCashPrize": false,
-      "hasResourceSupport": false,
-      "noCodeFriendly": true,
-      "participantsCount": null,
-      "tags": [
-        "小比赛",
-        "高校小赛",
-        "我爱竞赛网"
-      ],
-      "summary": "第二届中国非物质文化遗产数智创新创意大赛 — 收录自我爱竞赛网科技频道，适合大学生与个人创作者低门槛参与。",
-      "coverUrl": "",
-      "sources": [
-        {
-          "id": "52jingsai",
-          "name": "我爱竞赛网",
-          "url": "https://www.52jingsai.com/article-23865-1.html"
-        }
-      ],
-      "isManual": false,
-      "nicheScore": 67,
-      "nicheReasons": [
-        "垂直野生源头"
-      ],
-      "firstSeenAt": "2026-12-01T09:31:17.841Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
-    },
-    {
-      "id": "j52-ode6oz",
-      "title": "2026《中国国家旅游》文创设计大赛",
-      "url": "https://www.52jingsai.com/article-23840-1.html",
-      "organizer": "我爱竞赛网 · 科技频道",
-      "region": "domestic",
-      "format": "online",
-      "location": "全国线上（高校 / 地方征集）",
-      "startDate": null,
-      "deadline": null,
-      "dateText": "近期开放（见我爱竞赛网）",
-      "prizeText": "奖金 / 荣誉证书（见简章）",
-      "prizeAmountCny": 0,
-      "hasCashPrize": false,
-      "hasResourceSupport": false,
-      "noCodeFriendly": true,
-      "participantsCount": null,
-      "tags": [
-        "小比赛",
-        "高校小赛",
-        "我爱竞赛网"
-      ],
-      "summary": "2026《中国国家旅游》文创设计大赛 — 收录自我爱竞赛网科技频道，适合大学生与个人创作者低门槛参与。",
-      "coverUrl": "",
-      "sources": [
-        {
-          "id": "52jingsai",
-          "name": "我爱竞赛网",
-          "url": "https://www.52jingsai.com/article-23840-1.html"
-        }
-      ],
-      "isManual": false,
-      "nicheScore": 67,
-      "nicheReasons": [
-        "垂直野生源头"
-      ],
-      "firstSeenAt": "2026-12-01T09:31:17.841Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
-    },
-    {
-      "id": "j52-11pt4sk",
-      "title": "全国三维数字化创新设计大赛数字化设计与制造大赛",
-      "url": "https://www.52jingsai.com/article-23799-1.html",
-      "organizer": "我爱竞赛网 · 科技频道",
-      "region": "domestic",
-      "format": "online",
-      "location": "全国线上（高校 / 地方征集）",
-      "startDate": null,
-      "deadline": null,
-      "dateText": "近期开放（见我爱竞赛网）",
-      "prizeText": "奖金 / 荣誉证书（见简章）",
-      "prizeAmountCny": 0,
-      "hasCashPrize": false,
-      "hasResourceSupport": false,
-      "noCodeFriendly": true,
-      "participantsCount": null,
-      "tags": [
-        "小比赛",
-        "高校小赛",
-        "我爱竞赛网"
-      ],
-      "summary": "全国三维数字化创新设计大赛数字化设计与制造大赛 — 收录自我爱竞赛网科技频道，适合大学生与个人创作者低门槛参与。",
-      "coverUrl": "",
-      "sources": [
-        {
-          "id": "52jingsai",
-          "name": "我爱竞赛网",
-          "url": "https://www.52jingsai.com/article-23799-1.html"
-        }
-      ],
-      "isManual": false,
-      "nicheScore": 67,
-      "nicheReasons": [
-        "垂直野生源头"
-      ],
-      "firstSeenAt": "2026-12-01T09:31:17.841Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "firstSeenAt": "2026-12-05T20:01:51.398Z",
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "1zj-1g0qnkf",
@@ -6671,7 +6571,7 @@
         "垂直野生源头"
       ],
       "firstSeenAt": "2026-12-01T09:31:17.841Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "1zj-tkwcbn",
@@ -6711,7 +6611,7 @@
         "垂直野生源头"
       ],
       "firstSeenAt": "2026-12-01T09:31:17.841Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "1zj-1ozbk2t",
@@ -6750,7 +6650,7 @@
         "垂直野生源头"
       ],
       "firstSeenAt": "2026-12-01T09:31:17.841Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "1zj-1er3fxm",
@@ -6789,7 +6689,7 @@
         "垂直野生源头"
       ],
       "firstSeenAt": "2026-12-01T09:31:17.841Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "1zj-1jmlpkh",
@@ -6828,7 +6728,7 @@
         "垂直野生源头"
       ],
       "firstSeenAt": "2026-12-01T09:31:17.841Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "1zj-1mb2j0q",
@@ -6867,37 +6767,37 @@
         "垂直野生源头"
       ],
       "firstSeenAt": "2026-12-01T09:31:17.841Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
-      "id": "lp-skfner",
-      "title": "「相遇」主题周日黑客松 ｜Ship it Sunday #016",
-      "url": "https://lianpu.com/event/ship-it-sunday-016-meeting-theme",
-      "organizer": "联谱 Lianpu 收录",
+      "id": "j52-16j90sd",
+      "title": "有奖征集！强强、国国的新形象等你打造！",
+      "url": "https://www.52jingsai.com/article-24205-1.html",
+      "organizer": "我爱竞赛网 · 科技频道",
       "region": "domestic",
       "format": "online",
-      "location": "线上",
+      "location": "全国线上（高校 / 地方征集）",
       "startDate": null,
       "deadline": null,
-      "dateText": "近期举行（见联谱详情）",
-      "prizeText": "奖金 / 孵化权益见活动页",
+      "dateText": "近期开放（见我爱竞赛网）",
+      "prizeText": "奖金 / 荣誉证书（见简章）",
       "prizeAmountCny": 0,
-      "hasCashPrize": false,
+      "hasCashPrize": true,
       "hasResourceSupport": false,
-      "noCodeFriendly": false,
+      "noCodeFriendly": true,
       "participantsCount": null,
       "tags": [
-        "联谱精选",
-        "黑客松/赛",
-        "黑客松"
+        "小比赛",
+        "高校小赛",
+        "我爱竞赛网"
       ],
-      "summary": "「相遇」主题周日黑客松 ｜Ship it Sunday #016",
+      "summary": "有奖征集！强强、国国的新形象等你打造！ — 收录自我爱竞赛网科技频道，适合大学生与个人创作者低门槛参与。",
       "coverUrl": "",
       "sources": [
         {
-          "id": "lianpu",
-          "name": "联谱 Lianpu",
-          "url": "https://lianpu.com/event/ship-it-sunday-016-meeting-theme"
+          "id": "52jingsai",
+          "name": "我爱竞赛网",
+          "url": "https://www.52jingsai.com/article-24205-1.html"
         }
       ],
       "isManual": false,
@@ -6905,78 +6805,38 @@
       "nicheReasons": [
         "垂直野生源头"
       ],
-      "firstSeenAt": "2026-12-01T01:23:52.557Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "firstSeenAt": "2026-12-01T09:31:17.841Z",
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
-      "id": "lp-1btlunj",
-      "title": "Rebuild-Z × GEIA AI 与具身智能黑客松北京场",
-      "url": "https://lianpu.com/event/rebuild-z-geia-ai-embodied-intelligence-hackathon-beijing",
-      "organizer": "联谱 Lianpu 收录",
-      "region": "domestic",
-      "format": "offline",
-      "location": "北京",
-      "startDate": null,
-      "deadline": null,
-      "dateText": "近期举行（见联谱详情）",
-      "prizeText": "奖金 / 孵化权益见活动页",
-      "prizeAmountCny": 0,
-      "hasCashPrize": false,
-      "hasResourceSupport": false,
-      "noCodeFriendly": false,
-      "participantsCount": null,
-      "tags": [
-        "联谱精选",
-        "黑客松/赛",
-        "黑客松",
-        "硬件/具身"
-      ],
-      "summary": "Rebuild-Z × GEIA AI 与具身智能黑客松北京场",
-      "coverUrl": "",
-      "sources": [
-        {
-          "id": "lianpu",
-          "name": "联谱 Lianpu",
-          "url": "https://lianpu.com/event/rebuild-z-geia-ai-embodied-intelligence-hackathon-beijing"
-        }
-      ],
-      "isManual": false,
-      "nicheScore": 67,
-      "nicheReasons": [
-        "垂直野生源头"
-      ],
-      "firstSeenAt": "2026-12-01T08:11:08.836Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
-    },
-    {
-      "id": "lp-1uth4ag",
-      "title": "Ryze Hacks 2026 线上学生黑客松",
-      "url": "https://lianpu.com/event/ryze-hacks-2026-online-student-hackathon",
-      "organizer": "联谱 Lianpu 收录",
+      "id": "j52-4il5r8",
+      "title": "报名开启！第三届青年绿色科技创新大赛！",
+      "url": "https://www.52jingsai.com/article-24228-1.html",
+      "organizer": "我爱竞赛网 · 科技频道",
       "region": "domestic",
       "format": "online",
-      "location": "线上",
+      "location": "全国线上（高校 / 地方征集）",
       "startDate": null,
       "deadline": null,
-      "dateText": "近期举行（见联谱详情）",
-      "prizeText": "奖金 / 孵化权益见活动页",
+      "dateText": "近期开放（见我爱竞赛网）",
+      "prizeText": "奖金 / 荣誉证书（见简章）",
       "prizeAmountCny": 0,
       "hasCashPrize": false,
       "hasResourceSupport": false,
       "noCodeFriendly": false,
       "participantsCount": null,
       "tags": [
-        "联谱精选",
-        "黑客松/赛",
-        "黑客松"
+        "小比赛",
+        "高校小赛",
+        "我爱竞赛网"
       ],
-      "summary": "Ryze Hacks 2026 线上学生黑客松",
+      "summary": "报名开启！第三届青年绿色科技创新大赛！ — 收录自我爱竞赛网科技频道，适合大学生与个人创作者低门槛参与。",
       "coverUrl": "",
       "sources": [
         {
-          "id": "lianpu",
-          "name": "联谱 Lianpu",
-          "url": "https://lianpu.com/event/ryze-hacks-2026-online-student-hackathon"
+          "id": "52jingsai",
+          "name": "我爱竞赛网",
+          "url": "https://www.52jingsai.com/article-24228-1.html"
         }
       ],
       "isManual": false,
@@ -6984,8 +6844,281 @@
       "nicheReasons": [
         "垂直野生源头"
       ],
-      "firstSeenAt": "2026-12-02T01:35:15.278Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "firstSeenAt": "2026-12-03T06:34:00.275Z",
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
+    },
+    {
+      "id": "j52-6secjj",
+      "title": "2026第三届自然资源文化创意大赛",
+      "url": "https://www.52jingsai.com/article-24104-1.html",
+      "organizer": "我爱竞赛网 · 科技频道",
+      "region": "domestic",
+      "format": "online",
+      "location": "全国线上（高校 / 地方征集）",
+      "startDate": null,
+      "deadline": null,
+      "dateText": "近期开放（见我爱竞赛网）",
+      "prizeText": "奖金 / 荣誉证书（见简章）",
+      "prizeAmountCny": 0,
+      "hasCashPrize": false,
+      "hasResourceSupport": false,
+      "noCodeFriendly": true,
+      "participantsCount": null,
+      "tags": [
+        "小比赛",
+        "高校小赛",
+        "我爱竞赛网"
+      ],
+      "summary": "2026第三届自然资源文化创意大赛 — 收录自我爱竞赛网科技频道，适合大学生与个人创作者低门槛参与。",
+      "coverUrl": "",
+      "sources": [
+        {
+          "id": "52jingsai",
+          "name": "我爱竞赛网",
+          "url": "https://www.52jingsai.com/article-24104-1.html"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 67,
+      "nicheReasons": [
+        "垂直野生源头"
+      ],
+      "firstSeenAt": "2026-12-01T09:31:17.841Z",
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
+    },
+    {
+      "id": "j52-dkolmk",
+      "title": "2026中国自行车电动自行车设计大赛",
+      "url": "https://www.52jingsai.com/article-24053-1.html",
+      "organizer": "我爱竞赛网 · 科技频道",
+      "region": "domestic",
+      "format": "online",
+      "location": "全国线上（高校 / 地方征集）",
+      "startDate": null,
+      "deadline": null,
+      "dateText": "近期开放（见我爱竞赛网）",
+      "prizeText": "奖金 / 荣誉证书（见简章）",
+      "prizeAmountCny": 0,
+      "hasCashPrize": false,
+      "hasResourceSupport": false,
+      "noCodeFriendly": true,
+      "participantsCount": null,
+      "tags": [
+        "小比赛",
+        "高校小赛",
+        "我爱竞赛网"
+      ],
+      "summary": "2026中国自行车电动自行车设计大赛 — 收录自我爱竞赛网科技频道，适合大学生与个人创作者低门槛参与。",
+      "coverUrl": "",
+      "sources": [
+        {
+          "id": "52jingsai",
+          "name": "我爱竞赛网",
+          "url": "https://www.52jingsai.com/article-24053-1.html"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 67,
+      "nicheReasons": [
+        "垂直野生源头"
+      ],
+      "firstSeenAt": "2026-12-01T09:31:17.841Z",
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
+    },
+    {
+      "id": "j52-q0ttr6",
+      "title": "第八届粤港澳大湾区文化创意设计大赛",
+      "url": "https://www.52jingsai.com/article-23894-1.html",
+      "organizer": "我爱竞赛网 · 科技频道",
+      "region": "domestic",
+      "format": "online",
+      "location": "全国线上（高校 / 地方征集）",
+      "startDate": null,
+      "deadline": null,
+      "dateText": "近期开放（见我爱竞赛网）",
+      "prizeText": "奖金 / 荣誉证书（见简章）",
+      "prizeAmountCny": 0,
+      "hasCashPrize": false,
+      "hasResourceSupport": false,
+      "noCodeFriendly": true,
+      "participantsCount": null,
+      "tags": [
+        "小比赛",
+        "高校小赛",
+        "我爱竞赛网"
+      ],
+      "summary": "第八届粤港澳大湾区文化创意设计大赛 — 收录自我爱竞赛网科技频道，适合大学生与个人创作者低门槛参与。",
+      "coverUrl": "",
+      "sources": [
+        {
+          "id": "52jingsai",
+          "name": "我爱竞赛网",
+          "url": "https://www.52jingsai.com/article-23894-1.html"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 67,
+      "nicheReasons": [
+        "垂直野生源头"
+      ],
+      "firstSeenAt": "2026-12-01T09:31:17.841Z",
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
+    },
+    {
+      "id": "j52-1tzi253",
+      "title": "【榜单赛事】第20届中国好创意-第3届乡村旅游非凡设计专项赛",
+      "url": "https://www.52jingsai.com/article-23866-1.html",
+      "organizer": "我爱竞赛网 · 科技频道",
+      "region": "domestic",
+      "format": "online",
+      "location": "全国线上（高校 / 地方征集）",
+      "startDate": null,
+      "deadline": null,
+      "dateText": "近期开放（见我爱竞赛网）",
+      "prizeText": "奖金 / 荣誉证书（见简章）",
+      "prizeAmountCny": 0,
+      "hasCashPrize": false,
+      "hasResourceSupport": false,
+      "noCodeFriendly": true,
+      "participantsCount": null,
+      "tags": [
+        "小比赛",
+        "高校小赛",
+        "我爱竞赛网"
+      ],
+      "summary": "【榜单赛事】第20届中国好创意-第3届乡村旅游非凡设计专项赛 — 收录自我爱竞赛网科技频道，适合大学生与个人创作者低门槛参与。",
+      "coverUrl": "",
+      "sources": [
+        {
+          "id": "52jingsai",
+          "name": "我爱竞赛网",
+          "url": "https://www.52jingsai.com/article-23866-1.html"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 67,
+      "nicheReasons": [
+        "垂直野生源头"
+      ],
+      "firstSeenAt": "2026-12-01T09:31:17.841Z",
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
+    },
+    {
+      "id": "j52-1u9hnu2",
+      "title": "第二届中国非物质文化遗产数智创新创意大赛",
+      "url": "https://www.52jingsai.com/article-23865-1.html",
+      "organizer": "我爱竞赛网 · 科技频道",
+      "region": "domestic",
+      "format": "online",
+      "location": "全国线上（高校 / 地方征集）",
+      "startDate": null,
+      "deadline": null,
+      "dateText": "近期开放（见我爱竞赛网）",
+      "prizeText": "奖金 / 荣誉证书（见简章）",
+      "prizeAmountCny": 0,
+      "hasCashPrize": false,
+      "hasResourceSupport": false,
+      "noCodeFriendly": true,
+      "participantsCount": null,
+      "tags": [
+        "小比赛",
+        "高校小赛",
+        "我爱竞赛网"
+      ],
+      "summary": "第二届中国非物质文化遗产数智创新创意大赛 — 收录自我爱竞赛网科技频道，适合大学生与个人创作者低门槛参与。",
+      "coverUrl": "",
+      "sources": [
+        {
+          "id": "52jingsai",
+          "name": "我爱竞赛网",
+          "url": "https://www.52jingsai.com/article-23865-1.html"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 67,
+      "nicheReasons": [
+        "垂直野生源头"
+      ],
+      "firstSeenAt": "2026-12-01T09:31:17.841Z",
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
+    },
+    {
+      "id": "j52-ode6oz",
+      "title": "2026《中国国家旅游》文创设计大赛",
+      "url": "https://www.52jingsai.com/article-23840-1.html",
+      "organizer": "我爱竞赛网 · 科技频道",
+      "region": "domestic",
+      "format": "online",
+      "location": "全国线上（高校 / 地方征集）",
+      "startDate": null,
+      "deadline": null,
+      "dateText": "近期开放（见我爱竞赛网）",
+      "prizeText": "奖金 / 荣誉证书（见简章）",
+      "prizeAmountCny": 0,
+      "hasCashPrize": false,
+      "hasResourceSupport": false,
+      "noCodeFriendly": true,
+      "participantsCount": null,
+      "tags": [
+        "小比赛",
+        "高校小赛",
+        "我爱竞赛网"
+      ],
+      "summary": "2026《中国国家旅游》文创设计大赛 — 收录自我爱竞赛网科技频道，适合大学生与个人创作者低门槛参与。",
+      "coverUrl": "",
+      "sources": [
+        {
+          "id": "52jingsai",
+          "name": "我爱竞赛网",
+          "url": "https://www.52jingsai.com/article-23840-1.html"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 67,
+      "nicheReasons": [
+        "垂直野生源头"
+      ],
+      "firstSeenAt": "2026-12-01T09:31:17.841Z",
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
+    },
+    {
+      "id": "j52-11pt4sk",
+      "title": "全国三维数字化创新设计大赛数字化设计与制造大赛",
+      "url": "https://www.52jingsai.com/article-23799-1.html",
+      "organizer": "我爱竞赛网 · 科技频道",
+      "region": "domestic",
+      "format": "online",
+      "location": "全国线上（高校 / 地方征集）",
+      "startDate": null,
+      "deadline": null,
+      "dateText": "近期开放（见我爱竞赛网）",
+      "prizeText": "奖金 / 荣誉证书（见简章）",
+      "prizeAmountCny": 0,
+      "hasCashPrize": false,
+      "hasResourceSupport": false,
+      "noCodeFriendly": true,
+      "participantsCount": null,
+      "tags": [
+        "小比赛",
+        "高校小赛",
+        "我爱竞赛网"
+      ],
+      "summary": "全国三维数字化创新设计大赛数字化设计与制造大赛 — 收录自我爱竞赛网科技频道，适合大学生与个人创作者低门槛参与。",
+      "coverUrl": "",
+      "sources": [
+        {
+          "id": "52jingsai",
+          "name": "我爱竞赛网",
+          "url": "https://www.52jingsai.com/article-23799-1.html"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 67,
+      "nicheReasons": [
+        "垂直野生源头"
+      ],
+      "firstSeenAt": "2026-12-01T09:31:17.841Z",
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "sj-7ta15r",
@@ -7025,7 +7158,7 @@
         "垂直野生源头"
       ],
       "firstSeenAt": "2026-12-01T11:00:16.951Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "sj-455mco",
@@ -7064,7 +7197,7 @@
         "垂直野生源头"
       ],
       "firstSeenAt": "2026-12-01T11:00:16.951Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "sj-pxfli1",
@@ -7103,7 +7236,7 @@
         "垂直野生源头"
       ],
       "firstSeenAt": "2026-12-01T01:23:52.557Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "sj-1dc8cn8",
@@ -7142,7 +7275,7 @@
         "垂直野生源头"
       ],
       "firstSeenAt": "2026-12-01T11:00:16.951Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "sj-3bs9mv",
@@ -7181,7 +7314,7 @@
         "垂直野生源头"
       ],
       "firstSeenAt": "2026-12-01T11:00:16.951Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "sj-b6pdi9",
@@ -7220,7 +7353,7 @@
         "垂直野生源头"
       ],
       "firstSeenAt": "2026-12-01T11:00:16.951Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "sj-1rmee02",
@@ -7259,7 +7392,7 @@
         "垂直野生源头"
       ],
       "firstSeenAt": "2026-12-01T11:00:16.951Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "sj-ie7up2",
@@ -7298,7 +7431,201 @@
         "垂直野生源头"
       ],
       "firstSeenAt": "2026-12-04T07:36:55.007Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
+    },
+    {
+      "id": "lp-skfner",
+      "title": "「相遇」主题周日黑客松 ｜Ship it Sunday #016",
+      "url": "https://lianpu.com/event/ship-it-sunday-016-meeting-theme",
+      "organizer": "联谱 Lianpu 收录",
+      "region": "domestic",
+      "format": "online",
+      "location": "线上",
+      "startDate": null,
+      "deadline": null,
+      "dateText": "近期举行（见联谱详情）",
+      "prizeText": "奖金 / 孵化权益见活动页",
+      "prizeAmountCny": 0,
+      "hasCashPrize": false,
+      "hasResourceSupport": false,
+      "noCodeFriendly": false,
+      "participantsCount": null,
+      "tags": [
+        "联谱精选",
+        "黑客松/赛",
+        "黑客松"
+      ],
+      "summary": "「相遇」主题周日黑客松 ｜Ship it Sunday #016",
+      "coverUrl": "",
+      "sources": [
+        {
+          "id": "lianpu",
+          "name": "联谱 Lianpu",
+          "url": "https://lianpu.com/event/ship-it-sunday-016-meeting-theme"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 67,
+      "nicheReasons": [
+        "垂直野生源头"
+      ],
+      "firstSeenAt": "2026-12-01T01:23:52.557Z",
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
+    },
+    {
+      "id": "lp-1btlunj",
+      "title": "Rebuild-Z × GEIA AI 与具身智能黑客松北京场",
+      "url": "https://lianpu.com/event/rebuild-z-geia-ai-embodied-intelligence-hackathon-beijing",
+      "organizer": "联谱 Lianpu 收录",
+      "region": "domestic",
+      "format": "offline",
+      "location": "北京",
+      "startDate": null,
+      "deadline": null,
+      "dateText": "近期举行（见联谱详情）",
+      "prizeText": "奖金 / 孵化权益见活动页",
+      "prizeAmountCny": 0,
+      "hasCashPrize": false,
+      "hasResourceSupport": false,
+      "noCodeFriendly": false,
+      "participantsCount": null,
+      "tags": [
+        "联谱精选",
+        "黑客松/赛",
+        "黑客松",
+        "硬件/具身"
+      ],
+      "summary": "Rebuild-Z × GEIA AI 与具身智能黑客松北京场",
+      "coverUrl": "",
+      "sources": [
+        {
+          "id": "lianpu",
+          "name": "联谱 Lianpu",
+          "url": "https://lianpu.com/event/rebuild-z-geia-ai-embodied-intelligence-hackathon-beijing"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 67,
+      "nicheReasons": [
+        "垂直野生源头"
+      ],
+      "firstSeenAt": "2026-12-01T08:11:08.836Z",
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
+    },
+    {
+      "id": "lp-1uth4ag",
+      "title": "Ryze Hacks 2026 线上学生黑客松",
+      "url": "https://lianpu.com/event/ryze-hacks-2026-online-student-hackathon",
+      "organizer": "联谱 Lianpu 收录",
+      "region": "domestic",
+      "format": "online",
+      "location": "线上",
+      "startDate": null,
+      "deadline": null,
+      "dateText": "近期举行（见联谱详情）",
+      "prizeText": "奖金 / 孵化权益见活动页",
+      "prizeAmountCny": 0,
+      "hasCashPrize": false,
+      "hasResourceSupport": false,
+      "noCodeFriendly": false,
+      "participantsCount": null,
+      "tags": [
+        "联谱精选",
+        "黑客松/赛",
+        "黑客松"
+      ],
+      "summary": "Ryze Hacks 2026 线上学生黑客松",
+      "coverUrl": "",
+      "sources": [
+        {
+          "id": "lianpu",
+          "name": "联谱 Lianpu",
+          "url": "https://lianpu.com/event/ryze-hacks-2026-online-student-hackathon"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 67,
+      "nicheReasons": [
+        "垂直野生源头"
+      ],
+      "firstSeenAt": "2026-12-02T01:35:15.278Z",
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
+    },
+    {
+      "id": "lp-q284uj",
+      "title": "河南省第八届“金盾信安杯”网络与数据安全大赛",
+      "url": "https://lianpu.com/event/henan-8th-jindun-xinan-cup-network-data-security-competition",
+      "organizer": "联谱 Lianpu 收录",
+      "region": "domestic",
+      "format": "online",
+      "location": "线上",
+      "startDate": null,
+      "deadline": null,
+      "dateText": "近期举行（见联谱详情）",
+      "prizeText": "奖金 / 孵化权益见活动页",
+      "prizeAmountCny": 0,
+      "hasCashPrize": false,
+      "hasResourceSupport": false,
+      "noCodeFriendly": false,
+      "participantsCount": null,
+      "tags": [
+        "联谱精选",
+        "黑客松/赛"
+      ],
+      "summary": "河南省第八届“金盾信安杯”网络与数据安全大赛",
+      "coverUrl": "",
+      "sources": [
+        {
+          "id": "lianpu",
+          "name": "联谱 Lianpu",
+          "url": "https://lianpu.com/event/henan-8th-jindun-xinan-cup-network-data-security-competition"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 67,
+      "nicheReasons": [
+        "垂直野生源头"
+      ],
+      "firstSeenAt": "2026-12-05T20:01:51.398Z",
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
+    },
+    {
+      "id": "lp-zminkz",
+      "title": "We Love AI 创新创业大赛",
+      "url": "https://lianpu.com/event/we-love-ai-chuang-xin-chuang-ye-da-sai",
+      "organizer": "联谱 Lianpu 收录",
+      "region": "domestic",
+      "format": "online",
+      "location": "线上",
+      "startDate": null,
+      "deadline": null,
+      "dateText": "近期举行（见联谱详情）",
+      "prizeText": "奖金 / 孵化权益见活动页",
+      "prizeAmountCny": 0,
+      "hasCashPrize": false,
+      "hasResourceSupport": false,
+      "noCodeFriendly": false,
+      "participantsCount": null,
+      "tags": [
+        "联谱精选",
+        "黑客松/赛"
+      ],
+      "summary": "We Love AI 创新创业大赛",
+      "coverUrl": "",
+      "sources": [
+        {
+          "id": "lianpu",
+          "name": "联谱 Lianpu",
+          "url": "https://lianpu.com/event/we-love-ai-chuang-xin-chuang-ye-da-sai"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 67,
+      "nicheReasons": [
+        "垂直野生源头"
+      ],
+      "firstSeenAt": "2026-12-05T20:01:51.398Z",
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "jj-ja5pc8",
@@ -7336,7 +7663,7 @@
         "论坛/公益/小赏金"
       ],
       "firstSeenAt": "2026-12-04T20:28:45.748Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "jj-1x5llj1",
@@ -7373,37 +7700,153 @@
         "论坛/公益/小赏金"
       ],
       "firstSeenAt": "2026-12-04T20:28:45.748Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
-      "id": "ghb-1t65ooh",
-      "title": "[claude-builders-bounty/claude-builders-bounty] [BOUNTY $100] HOOK: Pre-tool-use hook that blocks destructive bash commands",
-      "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/3",
+      "id": "jj-szkmrv",
+      "title": "上海开源大赛为选手提供专属token优惠",
+      "url": "https://juejin.cn/post/7684111931514634259",
+      "organizer": "稀土掘金首发公告",
+      "region": "domestic",
+      "format": "offline",
+      "location": "见原文公告",
+      "startDate": null,
+      "deadline": null,
+      "dateText": "发布于 2026-09-11",
+      "prizeText": "见掘金原文",
+      "prizeAmountCny": 0,
+      "hasCashPrize": false,
+      "hasResourceSupport": true,
+      "noCodeFriendly": false,
+      "participantsCount": null,
+      "tags": [
+        "掘金线索",
+        "开源赏金"
+      ],
+      "summary": "2026上海开源软件应用创新大赛报名进行中，一项面向参赛选手的福利同步上线：模力方舟为大赛选手提供t",
+      "coverUrl": "",
+      "sources": [
+        {
+          "id": "juejin",
+          "name": "稀土掘金",
+          "url": "https://juejin.cn/post/7684111931514634259"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 66,
+      "nicheReasons": [
+        "论坛/公益/小赏金"
+      ],
+      "firstSeenAt": "2026-12-05T20:01:51.398Z",
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
+    },
+    {
+      "id": "jj-lpic0r",
+      "title": "从具身智能到桌面小装置，北京开源创新赛硬件赛道面向全国创客开放",
+      "url": "https://juejin.cn/post/7687542245027332096",
+      "organizer": "稀土掘金首发公告",
+      "region": "domestic",
+      "format": "offline",
+      "location": "见原文公告",
+      "startDate": null,
+      "deadline": null,
+      "dateText": "发布于 2026-09-21",
+      "prizeText": "见掘金原文",
+      "prizeAmountCny": 0,
+      "hasCashPrize": false,
+      "hasResourceSupport": true,
+      "noCodeFriendly": false,
+      "participantsCount": null,
+      "tags": [
+        "掘金线索",
+        "硬件/具身",
+        "开源赏金"
+      ],
+      "summary": "开源最早从代码开始，后来有人把电路图、结构件模型和固件一起分享到互联网上，硬件图纸也能被下载、被改进",
+      "coverUrl": "",
+      "sources": [
+        {
+          "id": "juejin",
+          "name": "稀土掘金",
+          "url": "https://juejin.cn/post/7687542245027332096"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 66,
+      "nicheReasons": [
+        "论坛/公益/小赏金"
+      ],
+      "firstSeenAt": "2026-12-05T20:01:51.398Z",
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
+    },
+    {
+      "id": "jj-wizqwn",
+      "title": "2026上海开源大赛奖金公布，共57个获奖名额，特设学生奖",
+      "url": "https://juejin.cn/post/7688638938341818403",
+      "organizer": "稀土掘金首发公告",
+      "region": "domestic",
+      "format": "offline",
+      "location": "见原文公告",
+      "startDate": null,
+      "deadline": null,
+      "dateText": "发布于 2026-09-24",
+      "prizeText": "见掘金原文",
+      "prizeAmountCny": 0,
+      "hasCashPrize": true,
+      "hasResourceSupport": false,
+      "noCodeFriendly": false,
+      "participantsCount": null,
+      "tags": [
+        "掘金线索",
+        "开源赏金"
+      ],
+      "summary": "9月22日，2026上海开源软件应用创新大赛公布奖金方案。三个赛道独立评奖，基础奖项30个，另设三类",
+      "coverUrl": "",
+      "sources": [
+        {
+          "id": "juejin",
+          "name": "稀土掘金",
+          "url": "https://juejin.cn/post/7688638938341818403"
+        }
+      ],
+      "isManual": false,
+      "nicheScore": 66,
+      "nicheReasons": [
+        "论坛/公益/小赏金"
+      ],
+      "firstSeenAt": "2026-12-05T20:01:51.398Z",
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
+    },
+    {
+      "id": "ghb-egbu9c",
+      "title": "[claude-builders-bounty/claude-builders-bounty] [BOUNTY $150] AGENT: Claude Code sub-agent that reviews a PR and posts a structured comment",
+      "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/4",
       "organizer": "GitHub · claude-builders-bounty/claude-builders-bounty",
       "region": "overseas",
       "format": "online",
       "location": "Global Online (GitHub Issue PR)",
-      "startDate": "2026-03-27T00:55:40Z",
+      "startDate": "2026-03-27T00:55:42Z",
       "deadline": null,
       "dateText": "更新于 2026-12-05 · 开放认领",
-      "prizeText": "$100（约 ¥720）",
-      "prizeAmountCny": 720,
+      "prizeText": "$150（约 ¥1,080）",
+      "prizeAmountCny": 1080,
       "hasCashPrize": true,
       "hasResourceSupport": false,
       "noCodeFriendly": false,
-      "participantsCount": 1907,
+      "participantsCount": 1658,
       "tags": [
         "开源赏金",
         "小比赛",
-        "GitHub"
+        "GitHub",
+        "Agent"
       ],
-      "summary": "💰 Bounty: $100 — powered by Opire https://opire.dev Description Create a Claude Code pre-tool-use hook in Python or bash that intercepts dangerous ba",
+      "summary": "💰 Bounty: $150 — powered by Opire https://opire.dev Description Create a Claude Code agent that takes a PR diff as input, analyzes it, and returns a ",
       "coverUrl": "",
       "sources": [
         {
           "id": "github_bounties",
           "name": "GitHub 小赏金",
-          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/3"
+          "url": "https://github.com/claude-builders-bounty/claude-builders-bounty/issues/4"
         }
       ],
       "isManual": false,
@@ -7412,8 +7855,8 @@
         "论坛/公益/小赏金",
         "中小奖池不卷"
       ],
-      "firstSeenAt": "2026-12-05T14:08:20.709Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "firstSeenAt": "2026-12-05T20:01:51.398Z",
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "j52-1uo11yq",
@@ -7452,7 +7895,7 @@
         "垂直野生源头"
       ],
       "firstSeenAt": "2026-12-01T09:31:17.841Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "j52-1t0o2q7",
@@ -7492,7 +7935,7 @@
         "垂直野生源头"
       ],
       "firstSeenAt": "2026-12-01T09:31:17.841Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "devto-12cyoa2",
@@ -7535,7 +7978,7 @@
         "中小奖池不卷"
       ],
       "firstSeenAt": "2026-12-01T08:28:50.093Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "tc-b106qw",
@@ -7577,12 +8020,12 @@
         "中小奖池不卷"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
-      "id": "lp-17jpqij",
-      "title": "48H 和真实世界碰一碰 ｜ 首届地瓜机器人黑客松",
-      "url": "https://lianpu.com/event/di-gua-robotics-hackathon",
+      "id": "ms-15o84j0",
+      "title": "48H和真实世界碰一碰｜首届地瓜机器人黑客松",
+      "url": "https://hackathon.d-robotics.cc/apply",
       "organizer": "地瓜机器人",
       "region": "domestic",
       "format": "online",
@@ -7597,21 +8040,14 @@
       "noCodeFriendly": false,
       "participantsCount": null,
       "tags": [
-        "联谱精选",
-        "黑客松/赛",
-        "黑客松",
-        "硬件/具身",
         "AI赛事",
-        "魔搭"
+        "魔搭",
+        "黑客松",
+        "硬件/具身"
       ],
       "summary": "欢迎来到2026地瓜机器人黑客松，和真实世界碰一碰！",
       "coverUrl": "",
       "sources": [
-        {
-          "id": "lianpu",
-          "name": "联谱 Lianpu",
-          "url": "https://lianpu.com/event/di-gua-robotics-hackathon"
-        },
         {
           "id": "modelscope",
           "name": "魔搭社区",
@@ -7619,13 +8055,12 @@
         }
       ],
       "isManual": false,
-      "nicheScore": 75,
+      "nicheScore": 60,
       "nicheReasons": [
-        "垂直野生源头",
         "首届/共创型"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "manual-ai-youth-good-2026",
@@ -7663,7 +8098,7 @@
       ],
       "isManual": true,
       "firstSeenAt": "2026-11-28T09:00:00+08:00",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z",
+      "lastSeenAt": "2026-12-05T20:01:51.398Z",
       "nicheScore": 87,
       "nicheReasons": [
         "人工挖掘信息差",
@@ -7710,7 +8145,7 @@
         "前沿新赛道"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "ms-1kzw0sm",
@@ -7748,7 +8183,7 @@
       "nicheScore": 52,
       "nicheReasons": [],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "devto-fer5yh",
@@ -7790,7 +8225,7 @@
         "中小奖池不卷"
       ],
       "firstSeenAt": "2026-12-01T08:28:50.093Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     },
     {
       "id": "ms-cjap6y",
@@ -7830,7 +8265,7 @@
         "中小奖池不卷"
       ],
       "firstSeenAt": "2026-11-28T10:45:08.403Z",
-      "lastSeenAt": "2026-12-05T14:08:20.709Z"
+      "lastSeenAt": "2026-12-05T20:01:51.398Z"
     }
   ]
 }
