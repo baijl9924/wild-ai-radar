@@ -65,6 +65,7 @@ export default function App() {
   const [onlySoon, setOnlySoon] = useState(false);
   const [onlyHighNiche, setOnlyHighNiche] = useState(false);
   const [onlySmall, setOnlySmall] = useState(false);
+  const [excludeVideo, setExcludeVideo] = useState(false);
   const [onlyCash, setOnlyCash] = useState(false);
   const [onlyOnline, setOnlyOnline] = useState(false);
   const [onlyNoCode, setOnlyNoCode] = useState(false);
@@ -227,6 +228,14 @@ export default function App() {
         const smallPrize = e.prizeAmountCny > 0 && e.prizeAmountCny <= 60000;
         if (!isSmallTag && !lowComp && !smallPrize) return false;
       }
+      if (excludeVideo) {
+        const titleAndTags = `${e.title} ${e.tags.join(' ')}`;
+        const isVideoContest =
+          /短片|短视频|漫剧|短剧|影视|视频|电影|微剧|影像|片场|春晚|摄影|配音|动画|film|movie|video\s*(challenge|battle|contest|bounty|generation)/i.test(
+            titleAndTags,
+          ) || /AI\s*短片|AIGC\s*漫剧|AI\s*视频创作|短视频征集|AI\s*漫剧/i.test(e.summary || '');
+        if (isVideoContest) return false;
+      }
       if (onlyCash && !e.hasCashPrize) return false;
       if (onlyOnline && e.format !== 'online') return false;
       if (onlyNoCode && !e.noCodeFriendly) return false;
@@ -263,6 +272,7 @@ export default function App() {
     onlySoon,
     onlyHighNiche,
     onlySmall,
+    excludeVideo,
     onlyCash,
     onlyOnline,
     onlyNoCode,
@@ -280,6 +290,7 @@ export default function App() {
     setOnlySoon(false);
     setOnlyHighNiche(false);
     setOnlySmall(false);
+    setExcludeVideo(false);
     setOnlyCash(false);
     setOnlyOnline(false);
     setOnlyNoCode(false);
@@ -294,6 +305,7 @@ export default function App() {
     onlySoon ||
     onlyHighNiche ||
     onlySmall ||
+    excludeVideo ||
     onlyCash ||
     onlyOnline ||
     onlyNoCode ||
@@ -660,6 +672,9 @@ export default function App() {
             </button>
             <button onClick={() => setOnlySmall((v) => !v)} className={chipCls(onlySmall)}>
               🌱 小比赛/小赏金
+            </button>
+            <button onClick={() => setExcludeVideo((v) => !v)} className={chipCls(excludeVideo)}>
+              🚫 屏蔽视频/短片
             </button>
             <button onClick={() => setOnlyCash((v) => !v)} className={chipCls(onlyCash)}>
               💰 有现金/美元奖
