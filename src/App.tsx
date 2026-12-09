@@ -64,6 +64,7 @@ export default function App() {
   const [onlyNew, setOnlyNew] = useState(false);
   const [onlySoon, setOnlySoon] = useState(false);
   const [onlyHighNiche, setOnlyHighNiche] = useState(false);
+  const [onlySniper, setOnlySniper] = useState(false);
   const [onlySmall, setOnlySmall] = useState(false);
   const [excludeVideo, setExcludeVideo] = useState(false);
   const [onlyCash, setOnlyCash] = useState(false);
@@ -222,6 +223,14 @@ export default function App() {
       if (onlyNew && !isNewlyDiscovered(e, nowMs, 72)) return false;
       if (onlySoon && !(cd.urgency === 'critical' || cd.urgency === 'soon')) return false;
       if (onlyHighNiche && e.nicheScore < 75) return false;
+      if (onlySniper) {
+        if (e.format === 'offline') return false;
+        if (e.tags.some((t) => /仅代金券\/非现金|资格受限/.test(t))) return false;
+        const lowCount = typeof e.participantsCount === 'number' && e.participantsCount > 0 && e.participantsCount <= 180;
+        const sniperTag = e.tags.some((t) => /极低竞争|低竞争|美元赏金|开源征稿|达标激励/.test(t));
+        if (!e.hasCashPrize && !e.tags.includes('开源征稿')) return false;
+        if (!lowCount && !sniperTag) return false;
+      }
       if (onlySmall) {
         const isSmallTag = e.tags.some((t) => /小比赛|开源赏金|美元赏金|高校小赛|beginner friendly|新手/i.test(t));
         const lowComp = typeof e.participantsCount === 'number' && e.participantsCount <= 150;
@@ -251,6 +260,12 @@ export default function App() {
 
     list.sort((a, b) => {
       if (sortMode === 'niche') return b.nicheScore - a.nicheScore;
+      if (sortMode === 'participants') {
+        const pa = typeof a.participantsCount === 'number' && a.participantsCount > 0 ? a.participantsCount : Number.MAX_SAFE_INTEGER;
+        const pb = typeof b.participantsCount === 'number' && b.participantsCount > 0 ? b.participantsCount : Number.MAX_SAFE_INTEGER;
+        if (pa !== pb) return pa - pb;
+        return b.nicheScore - a.nicheScore;
+      }
       if (sortMode === 'prize') return (b.prizeAmountCny || 0) - (a.prizeAmountCny || 0);
       if (sortMode === 'newest') return Date.parse(b.firstSeenAt || '') - Date.parse(a.firstSeenAt || '');
       // deadline soonest first
@@ -271,6 +286,7 @@ export default function App() {
     onlyNew,
     onlySoon,
     onlyHighNiche,
+    onlySniper,
     onlySmall,
     excludeVideo,
     onlyCash,
@@ -289,6 +305,7 @@ export default function App() {
     setOnlyNew(false);
     setOnlySoon(false);
     setOnlyHighNiche(false);
+    setOnlySniper(false);
     setOnlySmall(false);
     setExcludeVideo(false);
     setOnlyCash(false);
@@ -304,6 +321,7 @@ export default function App() {
     onlyNew ||
     onlySoon ||
     onlyHighNiche ||
+    onlySniper ||
     onlySmall ||
     excludeVideo ||
     onlyCash ||
@@ -598,6 +616,7 @@ export default function App() {
               >
                 <option value="deadline" className="bg-zinc-900 text-white">排序：截稿最快优先</option>
                 <option value="niche" className="bg-zinc-900 text-white">排序：小众指数最高</option>
+                <option value="participants" className="bg-zinc-900 text-white">排序：参赛人数最少</option>
                 <option value="newest" className="bg-zinc-900 text-white">排序：最新发现优先</option>
                 <option value="prize" className="bg-zinc-900 text-white">排序：奖池最高优先</option>
               </select>
@@ -669,6 +688,9 @@ export default function App() {
             </button>
             <button onClick={() => setOnlyHighNiche((v) => !v)} className={chipCls(onlyHighNiche)}>
               💎 高小众 (≥75)
+            </button>
+            <button onClick={() => setOnlySniper((v) => !v)} className={chipCls(onlySniper)}>
+              🎯 低竞争捡漏 (≤180人真奖)
             </button>
             <button onClick={() => setOnlySmall((v) => !v)} className={chipCls(onlySmall)}>
               🌱 小比赛/小赏金

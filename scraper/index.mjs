@@ -1,6 +1,6 @@
 import { scrapeHackerTrip, SOURCE_META as HACKERTRIP_META } from './adapters/hackertrip.mjs';
 import { scrapeModelScope, SOURCE_META as MODELSCOPE_META } from './adapters/modelscope.mjs';
-import { scrapeDevpost, SOURCE_META as DEVPOST_META } from './adapters/devpost.mjs';
+import { auditDevpostPrizePage, scrapeDevpost, SOURCE_META as DEVPOST_META } from './adapters/devpost.mjs';
 import { scrapeAiTop100, SOURCE_META as AITOP100_META } from './adapters/aitop100.mjs';
 import { scrapeAiBetas, SOURCE_META as AIBETAS_META } from './adapters/aibetas.mjs';
 import { scrapeLianpu, SOURCE_META as LIANPU_META } from './adapters/lianpu.mjs';
@@ -28,6 +28,11 @@ import { scrapeHackerEarth, SOURCE_META as HACKEREARTH_META } from './adapters/h
 import { scrapeTaikai, SOURCE_META as TAIKAI_META } from './adapters/taikai.mjs';
 import { scrapeShejijingsai, SOURCE_META as SHEJIJINGSAI_META } from './adapters/shejijingsai.mjs';
 import { scrapeQbitai, SOURCE_META as QBITAI_META } from './adapters/qbitai.mjs';
+import { scrapeAiContest, SOURCE_META as AICONTEST_META } from './adapters/aicontest.mjs';
+import { scrapeYe4wzp, SOURCE_META as YE4WZP_META } from './adapters/ye4wzp.mjs';
+import { scrapeHowfun, SOURCE_META as HOWFUN_META } from './adapters/howfun.mjs';
+import { scrapeAivsLive, SOURCE_META as AIVS_LIVE_META } from './adapters/aivs_live.mjs';
+import { scrapeAtomGit, SOURCE_META as ATOMGIT_META } from './adapters/atomgit.mjs';
 import {
   cleanText,
   computeNicheScore,
@@ -73,6 +78,11 @@ export const ADAPTERS = [
   { meta: HACKQUEST_META, run: scrapeHackQuest },
   { meta: MLH_META, run: scrapeMlh },
   { meta: SUPERTEAM_META, run: scrapeSuperteam },
+  { meta: AICONTEST_META, run: scrapeAiContest },
+  { meta: YE4WZP_META, run: scrapeYe4wzp },
+  { meta: HOWFUN_META, run: scrapeHowfun },
+  { meta: AIVS_LIVE_META, run: scrapeAivsLive },
+  { meta: ATOMGIT_META, run: scrapeAtomGit },
 ];
 
 function mergeItem(existing, incoming) {
@@ -83,17 +93,18 @@ function mergeItem(existing, incoming) {
     }
   }
 
-  // Prefer higher-detail fields
-  const pickPrizeText =
-    incoming.prizeAmountCny > existing.prizeAmountCny ||
-    (existing.prizeText.includes('见') && !incoming.prizeText.includes('见'))
+  // Prefer higher-detail fields, while preserving verified fake-cash audits
+  const isFakeCash = Boolean(existing.isFakeCash || incoming.isFakeCash);
+  const pickPrizeText = isFakeCash
+    ? (existing.isFakeCash ? existing.prizeText : incoming.prizeText)
+    : incoming.prizeAmountCny > existing.prizeAmountCny ||
+        (existing.prizeText.includes('见') && !incoming.prizeText.includes('见'))
       ? incoming.prizeText
       : existing.prizeText;
 
   const pickDeadline = (() => {
     if (!existing.deadline) return incoming.deadline;
     if (!incoming.deadline) return existing.deadline;
-    // Prefer the earlier (more conservative) non-expired registration deadline if both are valid
     return existing.deadline;
   })();
 
@@ -112,8 +123,9 @@ function mergeItem(existing, incoming) {
     deadline: pickDeadline,
     dateText: existing.dateText.includes('见') && !incoming.dateText.includes('见') ? incoming.dateText : existing.dateText,
     prizeText: pickPrizeText,
-    prizeAmountCny: Math.max(existing.prizeAmountCny || 0, incoming.prizeAmountCny || 0),
-    hasCashPrize: Boolean(existing.hasCashPrize || incoming.hasCashPrize),
+    prizeAmountCny: isFakeCash ? 0 : Math.max(existing.prizeAmountCny || 0, incoming.prizeAmountCny || 0),
+    hasCashPrize: isFakeCash ? false : Boolean(existing.hasCashPrize || incoming.hasCashPrize),
+    isFakeCash,
     hasResourceSupport: Boolean(existing.hasResourceSupport || incoming.hasResourceSupport),
     noCodeFriendly: Boolean(existing.noCodeFriendly || incoming.noCodeFriendly),
     participantsCount:
@@ -121,7 +133,11 @@ function mergeItem(existing, incoming) {
         ? Math.max(existing.participantsCount, incoming.participantsCount)
         : existing.participantsCount ?? incoming.participantsCount,
     tags,
-    summary: incoming.summary.length > existing.summary.length ? incoming.summary : existing.summary,
+    summary: isFakeCash
+      ? (existing.isFakeCash ? existing.summary : incoming.summary)
+      : incoming.summary.length > existing.summary.length
+        ? incoming.summary
+        : existing.summary,
     coverUrl: existing.coverUrl || incoming.coverUrl,
     sources: mergedSources,
     isManual: Boolean(existing.isManual || incoming.isManual),
@@ -258,6 +274,27 @@ export async function runAllScrapers({ previousEvents = [], manualSubmissions = 
     }
   }
 
+  // Post-merge Devpost prize-page audit: catches fake-cash / credit traps (e.g. FrostByte, BurHacks, checkpoint 1) regardless of which aggregator discovered them
+  const devpostAuditTargets = merged
+    .map((ev, idx) => ({ ev, idx }))
+    .filter(
+      ({ ev }) =>
+        /\.devpost\.com\b/i.test(ev.url || '') &&
+        ev.hasCashPrize &&
+        (ev.prizeAmountCny || 0) >= 3000 &&
+        (ev.participantsCount == null || ev.participantsCount <= 450) &&
+        (!ev.deadline || Date.parse(ev.deadline) >= Date.now()),
+    )
+    .sort((a, b) => (a.ev.participantsCount ?? 500) - (b.ev.participantsCount ?? 500))
+    .slice(0, 20);
+
+  if (devpostAuditTargets.length > 0) {
+    const audited = await Promise.all(devpostAuditTargets.map(({ ev }) => auditDevpostPrizePage(ev)));
+    devpostAuditTargets.forEach(({ idx }, i) => {
+      merged[idx] = audited[i];
+    });
+  }
+
   // Enrich with nicheScore, firstSeenAt, lastSeenAt
   let newlyDiscoveredCount = 0;
   const finalEvents = merged.map((ev) => {
@@ -270,7 +307,7 @@ export async function runAllScrapers({ previousEvents = [], manualSubmissions = 
     if (!prev && prevList.length > 0) newlyDiscoveredCount++;
 
     const { nicheScore, nicheReasons } = computeNicheScore(ev);
-    const { nicheBoost, ...cleanEv } = ev;
+    const { nicheBoost, isFakeCash, ...cleanEv } = ev;
 
     return {
       ...cleanEv,

@@ -27,7 +27,7 @@ const TOKEN_USD = {
 };
 
 export async function scrapeSuperteam() {
-  const apiUrl = 'https://earn.superteam.fun/api/listings/?take=35&type=bounty';
+  const apiUrl = 'https://earn.superteam.fun/api/listings/?take=60&type=bounties&status=open';
   const res = await fetchWithTimeout(apiUrl);
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   const list = await res.json();
@@ -49,7 +49,7 @@ export async function scrapeSuperteam() {
     const usdEst = rawAmt * (TOKEN_USD[token] || 1);
     // Include accessible small bounties ($50+) while still filtering out zero-value or spam tasks
     if (usdEst < 50) continue;
-    if (usdEst < 150 && !BUILD_OR_HIGH_RE.test(title) && !/challenge|bounty|create|earn/i.test(title)) continue;
+    if (usdEst < 150 && !BUILD_OR_HIGH_RE.test(title) && !/challenge|bounty|create|earn|race|update/i.test(title)) continue;
 
     const prizeAmountCny = Math.round(usdEst * 7.2);
     const url = `https://earn.superteam.fun/listings/bounty/${b.slug}`;
@@ -76,15 +76,23 @@ export async function scrapeSuperteam() {
       prizeAmountCny,
       hasCashPrize: prizeAmountCny > 0,
       hasResourceSupport: false,
-      noCodeFriendly: detectNoCodeFriendly(fullText) || /writing|video|animation|design|content/i.test(title),
+      noCodeFriendly: detectNoCodeFriendly(fullText) || /writing|video|animation|design|content|race|update/i.test(title),
       participantsCount: submissions,
-      tags: inferTags(fullText, ['美元赏金', usdEst <= 600 ? '小比赛' : '开源/独立开发', agentAllowed ? 'Agent可参与' : 'Superteam'].filter(Boolean)),
+      tags: inferTags(fullText, [
+        '美元赏金',
+        submissions != null && submissions <= 20 ? '低竞争' : '',
+        usdEst <= 1200 ? '小比赛' : '开源/独立开发',
+        agentAllowed ? 'Agent可参与' : 'Superteam',
+      ].filter(Boolean)),
       summary: summary.slice(0, 220),
       coverUrl: b.sponsor?.logo || '',
       sources: [{ id: SOURCE_META.id, name: SOURCE_META.name, url }],
       isManual: false,
+      nicheBoost: submissions != null && submissions <= 15 ? 24 : 10,
     });
   }
 
-  return items.slice(0, 20);
+  // Sort by lowest submission count first so ultra-low-competition USDC bounties are never truncated
+  items.sort((a, b) => (a.participantsCount ?? 9999) - (b.participantsCount ?? 9999));
+  return items.slice(0, 25);
 }

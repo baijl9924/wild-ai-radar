@@ -39,7 +39,7 @@ export async function scrapeModelScope() {
 
   for (const r of races) {
     const title = cleanText(r.Title);
-    if (!title) continue;
+    if (!title || /测试专用|组队【测试】/i.test(title)) continue;
     // Skip pure meetups unless they mention hackathon/competition
     if (r.Category === 'meetup' && !/黑客松|大赛|挑战赛|hackathon/i.test(title)) continue;
 

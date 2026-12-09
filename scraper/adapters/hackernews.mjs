@@ -46,11 +46,14 @@ export async function scrapeHackerNews() {
 
       const hnUrl = `https://news.ycombinator.com/item?id=${h.objectID}`;
       const url = h.url && /^https?:\/\//.test(h.url) ? h.url : hnUrl;
-      const prizeAmountCny = estimatePrizeCny(title);
+      const isCreditOnly = /\b(?:ai\s*)?credits?\b|play[- ]?money|virtual/i.test(title);
+      const prizeAmountCny = isCreditOnly ? 0 : estimatePrizeCny(title);
       const usdMatch = title.match(/\$[\d,]+(?:\.\d+)?[kKmM]?/);
-      const prizeText = usdMatch
-        ? `${usdMatch[0]}（${formatCnyApprox(prizeAmountCny)}）`
-        : '奖金 / 算力额度（见 HN 原帖）';
+      const prizeText = isCreditOnly
+        ? `[非现金/算力券] ${usdMatch ? `${usdMatch[0]} AI Credits` : 'API 算力额度（见 HN 原帖）'}`
+        : usdMatch
+          ? `${usdMatch[0]}（${formatCnyApprox(prizeAmountCny)}）`
+          : '奖金 / 算力额度（见 HN 原帖）';
 
       items.push({
         id: stableId('hn', `hn-${h.objectID}`),
@@ -65,11 +68,12 @@ export async function scrapeHackerNews() {
         dateText: `HN 发布于 ${String(h.created_at || '').slice(0, 10)}`,
         prizeText,
         prizeAmountCny,
-        hasCashPrize: prizeAmountCny > 0 || /prize|\$/i.test(title),
+        hasCashPrize: !isCreditOnly && (prizeAmountCny > 0 || /\bcash\b|\bprize\b|\$/i.test(title)),
+        isFakeCash: isCreditOnly,
         hasResourceSupport: detectResourceSupport(title) || /credit|api/i.test(title),
         noCodeFriendly: detectNoCodeFriendly(title),
         participantsCount: typeof h.points === 'number' ? h.points : null,
-        tags: inferTags(title, ['HN论坛', '极客野生', '海外']),
+        tags: inferTags(title, ['HN论坛', '极客野生', '海外', isCreditOnly ? '仅代金券/非现金' : ''].filter(Boolean)),
         summary: `Hacker News 极客论坛一手发布（${h.points || 0} 赞 · ${h.num_comments || 0} 讨论），极少国内曝光。`,
         coverUrl: '',
         sources: [{ id: SOURCE_META.id, name: SOURCE_META.name, url: hnUrl }],

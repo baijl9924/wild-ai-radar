@@ -80,11 +80,16 @@ export async function scrapeHackerTrip() {
       dateText: dateText || '见官网日程',
       prizeText: prizeText.slice(0, 110),
       prizeAmountCny,
-      hasCashPrize: prizeAmountCny > 0 || /现金|奖金|奖池|元|\$|美元/.test(prizeFull),
+      hasCashPrize:
+        prizeAmountCny > 0 ||
+        (/现金|奖金|奖池|元|\$|美元/.test(prizeFull) && !/待公布|未见统一现金|实物与权益/.test(prizeFull)),
       hasResourceSupport: detectResourceSupport(fullText),
       noCodeFriendly: detectNoCodeFriendly(fullText),
       participantsCount: usersNum,
-      tags: inferTags(fullText, ['黑客松', modeTag].filter(Boolean)),
+      tags: inferTags(
+        fullText,
+        ['黑客松', modeTag, /仅限大学以下学生|高中生/.test(fullText) ? '资格受限' : ''].filter(Boolean),
+      ),
       summary: summary.slice(0, 220),
       coverUrl,
       sources: [{ id: SOURCE_META.id, name: SOURCE_META.name, url }],

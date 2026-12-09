@@ -59,5 +59,5 @@ export interface RadarSnapshot {
   events: CompetitionEvent[];
 }
 
-export type SortMode = 'deadline' | 'niche' | 'newest' | 'prize';
+export type SortMode = 'deadline' | 'niche' | 'participants' | 'newest' | 'prize';
 export type ViewMode = 'cards' | 'table';

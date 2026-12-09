@@ -43,7 +43,12 @@ export async function scrapeGithubBounties() {
       if (!title || BOT_NOISE_RE.test(title)) continue;
 
       const updatedTs = Date.parse(it.updated_at || '');
+      const createdTs = Date.parse(it.created_at || '');
       if (updatedTs && now - updatedTs > 45 * 86400 * 1000) continue;
+      // Skip spam-flooded bounties (e.g. 2000+ comments) and stale zombie bounties
+      const comments = typeof it.comments === 'number' ? it.comments : 0;
+      if (comments > 60) continue;
+      if (createdTs && now - createdTs > 120 * 86400 * 1000 && comments >= 15) continue;
 
       const labels = (it.labels || []).map((l) => cleanText(l.name)).filter(Boolean);
       const labelStr = labels.join(' ');
@@ -86,5 +91,6 @@ export async function scrapeGithubBounties() {
     }
   }
 
+  items.sort((a, b) => (a.participantsCount ?? 999) - (b.participantsCount ?? 999));
   return items.slice(0, 16);
 }

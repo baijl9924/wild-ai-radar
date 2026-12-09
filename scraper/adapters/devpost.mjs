@@ -22,8 +22,73 @@ function stripHtml(s = '') {
   return cleanText(String(s).replace(/<[^>]+>/g, ''));
 }
 
+const FAKE_CASH_PAGE_RE =
+  /(this is not a cash prize|this is a no[- ]cash prize|no[- ]cash prize|momen (?:ai )?(?:\(platform )?credits|pcbway gift card|interview cake license|codecrafters.*vip membership|in platform credits|non[- ]cash prizes? only)/i;
+const RESTRICTED_PAGE_RE =
+  /(aws partner(?:ship| central)?.*(?:only|employees|organizations|network)|high school students? only|teenage builders|ages 13[-–]18|produced by the csai research team|zimbabwe|citizens of india only)/i;
+
+export async function auditDevpostPrizePage(item) {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 7000);
+  try {
+    const res = await fetch(item.url, { signal: controller.signal });
+    if (!res.ok) return item;
+    const html = await res.text();
+    const text = cleanText(
+      html
+        .replace(/<script[\s\S]*?<\/script>/gi, ' ')
+        .replace(/<style[\s\S]*?<\/style>/gi, ' ')
+        .replace(/<[^>]+>/g, ' '),
+    );
+    const isFakeCash = FAKE_CASH_PAGE_RE.test(text);
+    const isRestricted =
+      RESTRICTED_PAGE_RE.test(text) ||
+      /aws partnership|csai research/i.test(item.title || '');
+
+    const regsMatch = text.match(/Participants\s*\((\d+)\)/i);
+    const liveParticipants = regsMatch ? Number(regsMatch[1]) : item.participantsCount;
+
+    const nextTags = [...(item.tags || [])];
+    let nextPrizeText = item.prizeText;
+    let nextCash = item.hasCashPrize;
+    let nextCny = item.prizeAmountCny;
+    let nextSummary = item.summary;
+
+    if (isFakeCash) {
+      nextCash = false;
+      nextCny = 0;
+      if (!nextPrizeText.startsWith('[非现金')) {
+        nextPrizeText = `[非现金/代金券] ${item.prizeText}`;
+      }
+      if (!nextTags.includes('仅代金券/非现金')) nextTags.push('仅代金券/非现金');
+      if (!nextSummary.includes('非现金')) {
+        nextSummary = `⚠️ 官网核验为非现金代金券/会员订阅 · ${item.summary}`;
+      }
+    }
+    if (isRestricted) {
+      if (!nextTags.includes('资格受限')) nextTags.push('资格受限');
+    }
+
+    return {
+      ...item,
+      prizeText: nextPrizeText,
+      prizeAmountCny: nextCny,
+      hasCashPrize: nextCash,
+      isFakeCash,
+      participantsCount: liveParticipants,
+      tags: nextTags.slice(0, 7),
+      summary: nextSummary.slice(0, 220),
+    };
+  } catch {
+    return item;
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
 export async function scrapeDevpost() {
   const urls = [
+    'https://devpost.com/api/hackathons?status[]=open&challenge_type[]=online&order_by=recently-added&per_page=24',
     'https://devpost.com/api/hackathons?status[]=open&status[]=upcoming&themes[]=Machine%20Learning%2FAI&challenge_type[]=online&order_by=recently-added&per_page=24',
     'https://devpost.com/api/hackathons?status[]=open&status[]=upcoming&themes[]=Machine%20Learning%2FAI&challenge_type[]=online&order_by=prize-amount&per_page=10',
     'https://devpost.com/api/hackathons?status[]=open&themes[]=Beginner%20Friendly&challenge_type[]=online&order_by=recently-added&per_page=16',
@@ -90,7 +155,7 @@ export async function scrapeDevpost() {
         dateText: dateText || h.time_left_to_submission || 'Open',
         prizeText,
         prizeAmountCny,
-        hasCashPrize: prizeAmountCny > 0 || (h.prizes_counts?.cash || 0) > 0,
+        hasCashPrize: prizeAmountCny > 0,
         hasResourceSupport: detectResourceSupport(fullText) || (h.prizes_counts?.other || 0) > 0,
         noCodeFriendly: detectNoCodeFriendly(fullText),
         participantsCount: typeof h.registrations_count === 'number' ? h.registrations_count : null,

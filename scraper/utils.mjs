@@ -267,12 +267,12 @@ export function computeNicheScore(item) {
   if (sourceIds.includes('manual')) {
     score += 18;
     reasons.push('人工挖掘信息差');
-  } else if (sourceIds.some((id) => ['aibetas', 'shejijingsai', 'zcool', '52jingsai', '1zj', 'newunivs', 'hackertrip', 'huodongxing', 'lianpu', 'waytoagi', 'aitop100', 'bhuntr'].includes(id))) {
+  } else if (sourceIds.some((id) => ['atomgit', 'howfun', 'ye4wzp', 'aivs_live', 'aibetas', 'shejijingsai', 'zcool', '52jingsai', '1zj', 'newunivs', 'hackertrip', 'huodongxing', 'lianpu', 'waytoagi', 'aitop100', 'bhuntr'].includes(id))) {
     score += 15;
     reasons.push('垂直野生源头');
-  } else if (sourceIds.some((id) => ['github_bounties', 'drivendata', 'taikai', 'hackerearth', 'qbitai', 'v2ex', 'hackernews', 'devto', 'lablab', 'juejin', 'superteam', 'hackquest'].includes(id))) {
+  } else if (sourceIds.some((id) => ['aicontest', 'github_bounties', 'drivendata', 'taikai', 'hackerearth', 'qbitai', 'v2ex', 'hackernews', 'devto', 'lablab', 'juejin', 'superteam', 'hackquest'].includes(id))) {
     score += 14;
-    reasons.push('论坛/公益/小赏金');
+    reasons.push('论坛/核验/小赏金');
   } else if (sourceIds.some((id) => ['devpost', 'mlh'].includes(id))) {
     score += 8;
     reasons.push('海外信息差');
@@ -282,16 +282,33 @@ export function computeNicheScore(item) {
   }
 
   // 2. Participant count signal (low participants = huge opportunity!)
+  const tags = item.tags || [];
+  const isFakeCash = Boolean(item.isFakeCash) || tags.includes('仅代金券/非现金');
+  const isRestricted = tags.includes('资格受限');
+
   if (typeof item.participantsCount === 'number' && item.participantsCount >= 0) {
-    if (item.participantsCount <= 30) {
+    if (item.participantsCount <= 15 && !isFakeCash && !isRestricted) {
+      score += 22;
+      reasons.push(`极低竞争(仅${item.participantsCount}人)`);
+    } else if (item.participantsCount <= 35 && !isFakeCash) {
       score += 18;
       reasons.push(`低竞争(仅${item.participantsCount}人参与)`);
-    } else if (item.participantsCount <= 120) {
-      score += 10;
+    } else if (item.participantsCount <= 150) {
+      score += 11;
       reasons.push(`竞争适中(${item.participantsCount}人)`);
     } else if (item.participantsCount >= 1000) {
       score -= 14;
     }
+  }
+
+  // Penalize fake-cash credit traps & restricted partner/regional contests
+  if (isFakeCash) {
+    score -= 18;
+    reasons.push('非现金/仅代金券');
+  }
+  if (isRestricted) {
+    score -= 16;
+    reasons.push('资格受限');
   }
 
   // 3. Frontier / Wild keywords
