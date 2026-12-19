@@ -2,12 +2,12 @@
   "meta": {
     "version": 2,
     "updated_at": "2026-12-19",
-    "total_channels": 242,
-    "p0_count": 28,
-    "p1_count": 164,
+    "total_channels": 252,
+    "p0_count": 30,
+    "p1_count": 172,
     "p2_count": 50,
     "last_run_summary": "2026-12-19 试跑完成：探索 fr-01~fr-03，新增 9 个全新渠道（总计 242 个），净新增 1 项在期机会。",
-    "recommend_adapter_count": 20,
+    "recommend_adapter_count": 24,
     "pending_frontiers": 21
   },
   "run_history": [
@@ -30,6 +30,13 @@
       "new_channels_added": 9,
       "new_contests_added": 1,
       "notes": "试跑完成：从川渝/云贵桂琼/豫晋陕拓荒沉淀9个全新渠道（含cddo.cloud、opcwiki.net、cnsa.cn等3个推荐建适配器源），去重排除已入库与过期项后净新增1条全国开放AIGC微短剧OPC招募。"
+    },
+    {
+      "date": "2026-12-20",
+      "scope": "multi-channel-dark-corner-hunt (newunivs/bisai/1zj/toujiang/cdec/sun-ada/wevity/koubo/bhuntr/tongal)",
+      "new_channels_added": 10,
+      "new_contests_added": 27,
+      "existing_contests_enriched": 6
     }
   ],
   "channels": [
@@ -5017,6 +5024,223 @@
       "contests_found_total": 1,
       "notes": "fr-02试跑拓荒发现：高频第一时间首发各地省委网信办/文旅厅大型AIGC全球征集启动报道",
       "id": "ch-242"
+    },
+    {
+      "name": "大学生竞赛网 / 创赛云 (newunivs.com)",
+      "url": "https://www.newunivs.com/",
+      "channel_type": "aggregator",
+      "region": "domestic",
+      "focus_tracks": [
+        "高校AI短剧",
+        "AIGC设计",
+        "数字艺术现金赛"
+      ],
+      "priority": "P0",
+      "discovery_method": "auto_adapter",
+      "has_auto_adapter": true,
+      "adapter_name": "newunivs",
+      "recommend_adapter": true,
+      "status": "active",
+      "added_at": "2026-12-20",
+      "last_checked": "2026-12-20",
+      "contests_found_total": 5,
+      "notes": "已修复爬虫超时(12s->25s)与关键词覆盖；高频收录元宇宙设计周、两岸数字艺术年度奖、东方设计奖命题赛等高校现金赛",
+      "id": "ch-243"
+    },
+    {
+      "name": "Wevity 韩国大学生与全民竞赛门户 (wevity.com)",
+      "url": "https://www.wevity.com/",
+      "channel_type": "overseas_hub",
+      "region": "overseas",
+      "focus_tracks": [
+        "韩国AI电影",
+        "全球学生AI短视频",
+        "韩元现金赛"
+      ],
+      "priority": "P0",
+      "discovery_method": "browser_scout",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "recommend_adapter": true,
+      "status": "active",
+      "added_at": "2026-12-20",
+      "last_checked": "2026-12-20",
+      "contests_found_total": 3,
+      "notes": "fr-20拓荒核心发现：韩国最大竞赛聚合站，需筛选无韩国国籍/居留限制的全球开放AI视频赛（已挖出AIMMOVIE/ZENprep/VIVID）",
+      "id": "ch-244"
+    },
+    {
+      "name": "日本公募ガイド Koubo (koubo.jp)",
+      "url": "https://koubo.jp/",
+      "channel_type": "overseas_hub",
+      "region": "overseas",
+      "focus_tracks": [
+        "日本AI映像",
+        "品牌视频公募",
+        "学生奖"
+      ],
+      "priority": "P1",
+      "discovery_method": "browser_scout",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "recommend_adapter": true,
+      "status": "active",
+      "added_at": "2026-12-20",
+      "last_checked": "2026-12-20",
+      "contests_found_total": 1,
+      "notes": "fr-20日本最大公募平台，检索「生成AI 動画/映像」可挖出明文允许AI且不限国籍的日企现金公募（如BOVA 100万日元）",
+      "id": "ch-245"
+    },
+    {
+      "name": "AIMMOVIE AI Film Awards 官网 (awards.aimmovie.com)",
+      "url": "https://awards.aimmovie.com/",
+      "channel_type": "overseas_festival",
+      "region": "overseas",
+      "focus_tracks": [
+        "Full AI电影",
+        "韩元现金奖"
+      ],
+      "priority": "P1",
+      "discovery_method": "browser_scout",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "recommend_adapter": false,
+      "status": "active",
+      "added_at": "2026-12-20",
+      "last_checked": "2026-12-20",
+      "contests_found_total": 1,
+      "notes": "韩国AIMMOVIE全球18+全AI电影大赛官方站（720万韩元/15席，免费直投）",
+      "id": "ch-246"
+    },
+    {
+      "name": "日本宣伝会議 BOVA 视频奖官网 (awardg.sendenkaigi.com)",
+      "url": "https://awardg.sendenkaigi.com/bova/about",
+      "channel_type": "brand_official",
+      "region": "overseas",
+      "focus_tracks": [
+        "品牌AI视频",
+        "学生视频奖",
+        "纯评委"
+      ],
+      "priority": "P1",
+      "discovery_method": "browser_scout",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "recommend_adapter": false,
+      "status": "active",
+      "added_at": "2026-12-20",
+      "last_checked": "2026-12-20",
+      "contests_found_total": 1,
+      "notes": "日本年度权威广告视频大赛，FAQ明文允许生成式AI创作，免费且设≤25岁学生专项奖",
+      "id": "ch-247"
+    },
+    {
+      "name": "孵化科未來 FOCO Future AI公益赛官网 (focofuture.com)",
+      "url": "https://www.focofuture.com/",
+      "channel_type": "brand_official",
+      "region": "overseas",
+      "focus_tracks": [
+        "台湾AI短剧",
+        "AI短片",
+        "华语公益赛"
+      ],
+      "priority": "P1",
+      "discovery_method": "browser_scout",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "recommend_adapter": false,
+      "status": "active",
+      "added_at": "2026-12-20",
+      "last_checked": "2026-12-20",
+      "contests_found_total": 1,
+      "notes": "fr-21发现：举办32.7万新台币/44席全球反诈AI短剧与短片赛，7人纯评委主奖",
+      "id": "ch-248"
+    },
+    {
+      "name": "法国尼康电影节官网 (festivalnikon.fr)",
+      "url": "https://www.festivalnikon.fr/en",
+      "channel_type": "overseas_festival",
+      "region": "overseas",
+      "focus_tracks": [
+        "国际超短片",
+        "6集迷你短剧",
+        "免费影展"
+      ],
+      "priority": "P1",
+      "discovery_method": "browser_scout",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "recommend_adapter": false,
+      "status": "active",
+      "added_at": "2026-12-20",
+      "last_checked": "2026-12-20",
+      "contests_found_total": 1,
+      "notes": "fr-22发现：法国年度免费大型影展，含120-140秒超短片与6集短剧组；允许AI但须声明且禁参导演/编剧等4项奖",
+      "id": "ch-249"
+    },
+    {
+      "name": "Tongal 全球品牌视频与动画赏金平台 (tongal.com)",
+      "url": "https://tongal.com/projects",
+      "channel_type": "overseas_hub",
+      "region": "overseas",
+      "focus_tracks": [
+        "欧美品牌动画",
+        "美元制作赏金",
+        "Pitch制"
+      ],
+      "priority": "P1",
+      "discovery_method": "browser_scout",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "recommend_adapter": true,
+      "status": "active",
+      "added_at": "2026-12-20",
+      "last_checked": "2026-12-20",
+      "contests_found_total": 1,
+      "notes": "欧美知名品牌视频/动画Pitch赏金站，常驻$5,000-$30,000美元商业项目",
+      "id": "ch-250"
+    },
+    {
+      "name": "CAIE 赛一杯全国AI技能挑战赛官网 (race.caieglobal.com)",
+      "url": "https://race.caieglobal.com/",
+      "channel_type": "platform_lab",
+      "region": "domestic",
+      "focus_tracks": [
+        "大学生AIGC教学视频",
+        "系列季度现金赛"
+      ],
+      "priority": "P1",
+      "discovery_method": "browser_scout",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "recommend_adapter": false,
+      "status": "active",
+      "added_at": "2026-12-20",
+      "last_checked": "2026-12-20",
+      "contests_found_total": 1,
+      "notes": "年度4期共100万奖池，第1期专设在校大学生AIGC教学视频赛道",
+      "id": "ch-251"
+    },
+    {
+      "name": "万物OPC 邯郸和氏璧奖赛事官网 (hdopc.com)",
+      "url": "https://hdopc.com/competition/",
+      "channel_type": "county_gov_media",
+      "region": "domestic",
+      "focus_tracks": [
+        "地方政府AIGC短视频",
+        "OPC基地联盟赛"
+      ],
+      "priority": "P1",
+      "discovery_method": "browser_scout",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "recommend_adapter": false,
+      "status": "active",
+      "added_at": "2026-12-20",
+      "last_checked": "2026-12-20",
+      "contests_found_total": 1,
+      "notes": "2026 AIGC和氏璧奖一手官方门户，含80问参赛手册、301张实拍素材库与50+ OPC基地联动信息",
+      "id": "ch-252"
     }
   ],
   "unexplored_frontiers": [

@@ -16,11 +16,11 @@ export const SOURCE_META = {
   category: '国内高校 / 协会科技小赛',
 };
 
-const AI_TECH_RE = /\bai\b|人工智能|数字化|大数据|编程|软件|算法|计算机|大模型|机器人|智能体|aigc|短视频|创客|黑客松|信息科技|科技创新|物联网|小程序/i;
+const AI_TECH_RE = /\bai\b|人工智能|数字化|数字艺术|大数据|编程|软件|算法|计算机|大模型|机器人|智能体|aigc|短视频|微短剧|短剧|漫剧|动画|二次元|影像|微电影|元宇宙|创客|黑客松|信息科技|科技创新|物联网|小程序/i;
 const EXCLUDE_EXAM_RE = /宪法|普通话|心理|教资|外交|国学|英语|词汇|翻译|书法|作文|朗诵|知识竞赛|科普竞赛|职业规划|大纲|修订通知/i;
 
 export async function scrapeNewUnivs() {
-  const res = await fetchWithTimeout(SOURCE_META.url);
+  const res = await fetchWithTimeout(SOURCE_META.url, {}, 25000);
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   const html = await res.text();
   const $ = cheerio.load(html);
@@ -66,5 +66,5 @@ export async function scrapeNewUnivs() {
     });
   });
 
-  return items.slice(0, 10);
+  return items.slice(0, 25);
 }
