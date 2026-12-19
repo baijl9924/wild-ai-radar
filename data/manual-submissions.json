@@ -12295,5 +12295,33 @@
     "sourceName": "手动收录",
     "nicheBoost": 20,
     "addedAt": "2026-12-19T14:32:00+08:00"
+  },
+  {
+    "id": "frontier-20261219-chengdu-shaocheng-opc",
+    "title": "成都少城国际文创谷 AIGC 微短剧产业社区（麦芽传媒 × 跳跃视界）全国 OPC 创作者招募",
+    "url": "https://cddo.cloud/all?search=1&tag=%E9%9D%92%E7%BE%8A%E5%8C%BA&industry=artificial-intelligence",
+    "organizer": "成都市青羊区少城国际文创谷管委会 / 重庆麦芽传媒 / 北京跳跃视界",
+    "region": "domestic",
+    "format": "online",
+    "location": "四川·成都青羊区（面向全国不限地域招募）",
+    "deadline": null,
+    "dateText": "长期滚动招募（2026-11起持续评估）",
+    "prizeText": "[资源扶持] 免费剧本与选题库 + 算力支持与平台补贴 + 一线团队实操培训 + 免费办公创作空间 + 优秀AI微短剧直通海外发行渠道",
+    "prizeAmountCny": 0,
+    "hasCashPrize": false,
+    "hasResourceSupport": true,
+    "noCodeFriendly": true,
+    "tags": [
+      "AI短剧",
+      "县区融媒/地方赛",
+      "每日新渠拓荒",
+      "纯评委无投票",
+      "低竞争"
+    ],
+    "summary": "[每日新渠拓荒·fr-01川渝·滚动招募] 来源：营商观 (cddo.cloud) / 锦绣青羊官微。成都市首个 AIGC 数字内容产业集聚区与 AIGC 微短剧产业社区（11月23日已开园），面向全国个人 OPC 创作者与团队滚动评估入驻（提交个人/团队介绍及代表作品，无大众投票），提供免费剧本选题库、算力补贴、一线团队指导及海外发行通道。",
+    "sourceId": "manual",
+    "sourceName": "手动收录",
+    "nicheBoost": 22,
+    "addedAt": "2026-12-19T23:50:00+08:00"
   }
 ]

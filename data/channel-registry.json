@@ -2,13 +2,13 @@
   "meta": {
     "version": 2,
     "updated_at": "2026-12-19",
-    "total_channels": 233,
-    "p0_count": 24,
-    "p1_count": 159,
+    "total_channels": 242,
+    "p0_count": 28,
+    "p1_count": 164,
     "p2_count": 50,
-    "last_run_summary": "初始化完成（v2 拓荒模式）：已入库 233 个历史渠道作为排除基准，配置 24 个未探索新渠道拓荒方向队列。",
-    "recommend_adapter_count": 17,
-    "pending_frontiers": 24
+    "last_run_summary": "2026-12-19 试跑完成：探索 fr-01~fr-03，新增 9 个全新渠道（总计 242 个），净新增 1 项在期机会。",
+    "recommend_adapter_count": 20,
+    "pending_frontiers": 21
   },
   "run_history": [
     {
@@ -18,6 +18,18 @@
       "new_contests_added": 30,
       "total_radar_events": 670,
       "notes": "完成渠道表单初始化并入库前四轮全部审计渠道"
+    },
+    {
+      "date": "2026-12-19",
+      "mode": "test_run",
+      "frontiers_explored": [
+        "fr-01",
+        "fr-02",
+        "fr-03"
+      ],
+      "new_channels_added": 9,
+      "new_contests_added": 1,
+      "notes": "试跑完成：从川渝/云贵桂琼/豫晋陕拓荒沉淀9个全新渠道（含cddo.cloud、opcwiki.net、cnsa.cn等3个推荐建适配器源），去重排除已入库与过期项后净新增1条全国开放AIGC微短剧OPC招募。"
     }
   ],
   "channels": [
@@ -4807,12 +4819,210 @@
       "contests_found_total": 1,
       "notes": "暗渠来源：「看见广誉远·“智”敬五百年」广誉远AI短视频创意大赛",
       "recommend_adapter": false
+    },
+    {
+      "name": "营商观 (cddo.cloud · 区县AI/OPC政策与征集聚合)",
+      "url": "https://cddo.cloud/",
+      "channel_type": "aggregator",
+      "region": "domestic",
+      "focus_tracks": [
+        "AI短剧",
+        "县区AI视频",
+        "OPC政策扶持"
+      ],
+      "priority": "P0",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "recommend_adapter": true,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "fr-01试跑拓荒发现：持续追踪成都/上海/深圳/苏州/杭州/重庆等区县级Token中心与AIGC微短剧OPC创作者征集（如成都少城国际文创谷）",
+      "id": "ch-234"
+    },
+    {
+      "name": "人人都是 OPC (opcwiki.net · 全国OPC社区与政策库)",
+      "url": "https://opcwiki.net/policy/",
+      "channel_type": "aggregator",
+      "region": "domestic",
+      "focus_tracks": [
+        "AI短剧",
+        "OPC微短剧",
+        "地方AI政策"
+      ],
+      "priority": "P0",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "recommend_adapter": true,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 0,
+      "notes": "fr-03试跑拓荒发现：收录全国38城OPC政策与1000个区县OPC社区目录，可作为发现新地方AI+OPC微短剧大赛的母源",
+      "id": "ch-235"
+    },
+    {
+      "name": "云南日报·云新闻 / 云南发布 (yndaily.com)",
+      "url": "https://ynrb-wap.yndaily.com/",
+      "channel_type": "county_gov_media",
+      "region": "domestic",
+      "focus_tracks": [
+        "县区AI视频",
+        "AI短剧",
+        "纯评委无投票"
+      ],
+      "priority": "P0",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "recommend_adapter": false,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "fr-02试跑拓荒发现：首发2026-12-17「新时代七彩云南·AI创计划」全球AIGC征集原文（纯评委40/30/20/10权重，2027-04-30截稿）",
+      "id": "ch-236"
+    },
+    {
+      "name": "云南网 (yunnan.cn · 省级网信AIGC专题)",
+      "url": "https://www.yunnan.cn/",
+      "channel_type": "county_gov_media",
+      "region": "domestic",
+      "focus_tracks": [
+        "县区AI视频",
+        "地方文旅",
+        "政务条线"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "recommend_adapter": false,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "fr-02试跑拓荒发现：云南省委网信办联合百度App举办AIGC赛事官方投稿承接站",
+      "id": "ch-237"
+    },
+    {
+      "name": "四川在线 / 川观新闻地方频道 (scol.com.cn)",
+      "url": "https://www.scol.com.cn/",
+      "channel_type": "county_gov_media",
+      "region": "domestic",
+      "focus_tracks": [
+        "县区AI视频",
+        "AI短剧",
+        "地方文旅"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "recommend_adapter": false,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "fr-01试跑拓荒发现：首发四川地市级AIGC文旅大赛（如宜宾AI文旅5万赛）及川渝网信网评AIGC赛",
+      "id": "ch-238"
+    },
+    {
+      "name": "中国网络视听节目服务协会官网 (cnsa.cn)",
+      "url": "http://www.cnsa.cn/",
+      "channel_type": "platform_lab",
+      "region": "domestic",
+      "focus_tracks": [
+        "AI短剧",
+        "AI漫剧",
+        "权威官方赛"
+      ],
+      "priority": "P0",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "recommend_adapter": true,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 0,
+      "notes": "fr-01试跑拓荒发现：广电总局指导行业协会官网，发布中国网络视听大会AI超级创作者挑战赛、微短剧与AI漫剧全球征集",
+      "id": "ch-239"
+    },
+    {
+      "name": "未来设计师 NCDA 全国高校数字艺术设计大赛官网",
+      "url": "https://www.ncda.org.cn/",
+      "channel_type": "platform_lab",
+      "region": "domestic",
+      "focus_tracks": [
+        "AI短片",
+        "高校国赛",
+        "AIGC专项"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "recommend_adapter": false,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 0,
+      "notes": "fr-01/02试跑拓荒发现：含川渝云贵桂琼等全部省级赛区，设AIGC/数字影像专项现金赛（单项最高10万，春季开赛）",
+      "id": "ch-240"
+    },
+    {
+      "name": "全国高校计算机能力挑战赛官网 (ncccu.org.cn)",
+      "url": "https://www.ncccu.org.cn/",
+      "channel_type": "platform_lab",
+      "region": "domestic",
+      "focus_tracks": [
+        "AIGC创意设计",
+        "数字媒体",
+        "高校国赛"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "recommend_adapter": false,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 0,
+      "notes": "fr-01试跑拓荒发现：含数字媒体创新设计/AIGC创意设计赛道，2026第八届已进入决赛公示，2027第九届可追踪",
+      "id": "ch-241"
+    },
+    {
+      "name": "中国新闻网地方与文娱频道 (chinanews.com.cn)",
+      "url": "https://www.chinanews.com.cn/wenhua/",
+      "channel_type": "county_gov_media",
+      "region": "domestic",
+      "focus_tracks": [
+        "县区AI视频",
+        "地方文旅",
+        "AIGC创作"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "recommend_adapter": false,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "fr-02试跑拓荒发现：高频第一时间首发各地省委网信办/文旅厅大型AIGC全球征集启动报道",
+      "id": "ch-242"
     }
   ],
   "unexplored_frontiers": [
     {
       "id": "fr-01",
-      "status": "pending",
+      "status": "explored",
       "area": "川渝县区融媒体与文旅局",
       "channel_kind": "county_gov_media",
       "search_angles": [
@@ -4822,7 +5032,7 @@
     },
     {
       "id": "fr-02",
-      "status": "pending",
+      "status": "explored",
       "area": "云南/广西/海南县域文旅与景区官微",
       "channel_kind": "county_gov_media",
       "search_angles": [
@@ -4832,7 +5042,7 @@
     },
     {
       "id": "fr-03",
-      "status": "pending",
+      "status": "explored",
       "area": "河南/山西/陕西市县融媒与非遗博物馆",
       "channel_kind": "county_gov_media",
       "search_angles": [
