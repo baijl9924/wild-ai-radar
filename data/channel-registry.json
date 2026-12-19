@@ -1,0 +1,5054 @@
+{
+  "meta": {
+    "version": 2,
+    "updated_at": "2026-12-19",
+    "total_channels": 233,
+    "p0_count": 24,
+    "p1_count": 159,
+    "p2_count": 50,
+    "last_run_summary": "初始化完成（v2 拓荒模式）：已入库 233 个历史渠道作为排除基准，配置 24 个未探索新渠道拓荒方向队列。",
+    "recommend_adapter_count": 17,
+    "pending_frontiers": 24
+  },
+  "run_history": [
+    {
+      "date": "2026-12-19",
+      "new_channels_added": 233,
+      "channels_checked": 233,
+      "new_contests_added": 30,
+      "total_radar_events": 670,
+      "notes": "完成渠道表单初始化并入库前四轮全部审计渠道"
+    }
+  ],
+  "channels": [
+    {
+      "id": "ch-001",
+      "name": "全球征集网 (1zj.com 短视频/文创)",
+      "url": "https://www.1zj.com/",
+      "channel_type": "aggregator",
+      "region": "domestic",
+      "focus_tracks": [
+        "县区AI视频",
+        "地方文旅",
+        "文创设计"
+      ],
+      "priority": "P0",
+      "discovery_method": "existing_adapter",
+      "has_auto_adapter": true,
+      "adapter_name": "zhengji1zj",
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 12,
+      "notes": "县级文旅/街道办/融媒首发捡漏高频源（如苏州虎丘街道、北京AI城市IP、山西陵川等）",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-002",
+      "name": "设计竞赛网 (shejijingsai.com)",
+      "url": "https://www.shejijingsai.com/",
+      "channel_type": "aggregator",
+      "region": "domestic",
+      "focus_tracks": [
+        "县区AI视频",
+        "地方文旅",
+        "政务条线"
+      ],
+      "priority": "P0",
+      "discovery_method": "existing_adapter",
+      "has_auto_adapter": true,
+      "adapter_name": "shejijingsai",
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 10,
+      "notes": "高频收录省市县文旅/消防/广电/融媒AIGC视频赛",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-003",
+      "name": "AIBetas 竞赛库",
+      "url": "https://www.aibetas.com/aigc_events",
+      "channel_type": "aggregator",
+      "region": "domestic",
+      "focus_tracks": [
+        "AI短剧",
+        "县区AI视频",
+        "纯评委无投票"
+      ],
+      "priority": "P0",
+      "discovery_method": "existing_adapter",
+      "has_auto_adapter": true,
+      "adapter_name": "aibetas",
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 18,
+      "notes": "国内最全AIGC视频与地方赛日历之一（收录镇江、宜春、邯郸、文博会等）",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-004",
+      "name": "AITOP100 AI活动专区",
+      "url": "https://www.aitop100.cn/activity/index.html",
+      "channel_type": "aggregator",
+      "region": "domestic",
+      "focus_tracks": [
+        "AI短剧",
+        "AI视频",
+        "县区AI视频"
+      ],
+      "priority": "P0",
+      "discovery_method": "existing_adapter",
+      "has_auto_adapter": true,
+      "adapter_name": "aitop100",
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 15,
+      "notes": "国内头部AI影视/漫剧/品牌命题与地方赛高频更新",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-005",
+      "name": "AIVS Live (aivs.one)",
+      "url": "https://aivs.one/",
+      "channel_type": "aggregator",
+      "region": "global",
+      "focus_tracks": [
+        "AI短剧",
+        "AI视频",
+        "海外美元赛"
+      ],
+      "priority": "P0",
+      "discovery_method": "existing_adapter",
+      "has_auto_adapter": true,
+      "adapter_name": "aivs_live",
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 10,
+      "notes": "专注AI视频/短剧竞赛的实时聚合站",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-006",
+      "name": "AI Contest Radar (aicontest.info)",
+      "url": "https://aicontest.info/",
+      "channel_type": "aggregator",
+      "region": "global",
+      "focus_tracks": [
+        "AI短剧",
+        "海外AI短片",
+        "纯评委无投票"
+      ],
+      "priority": "P0",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 14,
+      "notes": "海外低竞争AI短片/动画现金赛金矿（收录角川JCIAFF、BLOOM、TapNow、Pollo、珍岛等）",
+      "recommend_adapter": true
+    },
+    {
+      "id": "ch-007",
+      "name": "Entr.win AI Film Contests",
+      "url": "https://entr.win/",
+      "channel_type": "aggregator",
+      "region": "global",
+      "focus_tracks": [
+        "AI短剧",
+        "海外AI短片",
+        "独立电影节"
+      ],
+      "priority": "P0",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 6,
+      "notes": "及时收录海外新兴AI短剧/电影节现金赛（Flick、AIFFNZ、Dobogo、BiFu等）",
+      "recommend_adapter": true
+    },
+    {
+      "id": "ch-008",
+      "name": "Nietzsci AI 赛事目录 (中国区)",
+      "url": "https://aicontest.nietzsci.com/china/",
+      "channel_type": "aggregator",
+      "region": "global",
+      "focus_tracks": [
+        "AI短剧",
+        "AI视频",
+        "品牌命题"
+      ],
+      "priority": "P0",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 8,
+      "notes": "高密度整理国内外AI视频现金赛与截止时间（AIC编号目录）",
+      "recommend_adapter": true
+    },
+    {
+      "id": "ch-009",
+      "name": "MakeDot AI Comp Radar",
+      "url": "https://makedot.aicreatehome.com/aicompradar/",
+      "channel_type": "aggregator",
+      "region": "domestic",
+      "focus_tracks": [
+        "AI短剧",
+        "AIMV",
+        "AI视频"
+      ],
+      "priority": "P0",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 5,
+      "notes": "收录美图MVLAND、国内垂类AI视频与音乐剧情赛",
+      "recommend_adapter": true
+    },
+    {
+      "id": "ch-010",
+      "name": "新片场 Shotlab / 活动广场",
+      "url": "https://www.xinpianchang.com/",
+      "channel_type": "forum_community",
+      "region": "domestic",
+      "focus_tracks": [
+        "AI短剧",
+        "AIMV",
+        "品牌命题"
+      ],
+      "priority": "P0",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 5,
+      "notes": "影视创作社区，高频发无限画布/艺人MV/品牌AIGC纯评委赛",
+      "recommend_adapter": true
+    },
+    {
+      "id": "ch-011",
+      "name": "艺术竞赛网 (yishujs.com)",
+      "url": "http://www.yishujs.com/",
+      "channel_type": "aggregator",
+      "region": "domestic",
+      "focus_tracks": [
+        "县区AI视频",
+        "文创IP短片",
+        "纯评委无投票"
+      ],
+      "priority": "P0",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 4,
+      "notes": "收录极冷门文创/宠物/高校/地方AIGC短片专项赛（如喵启万象）",
+      "recommend_adapter": true
+    },
+    {
+      "id": "ch-012",
+      "name": "投奖网 (toujiang.today)",
+      "url": "https://www.toujiang.today/",
+      "channel_type": "film_festival",
+      "region": "domestic",
+      "focus_tracks": [
+        "AI短片",
+        "独立影展",
+        "纯评委无投票"
+      ],
+      "priority": "P0",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 4,
+      "notes": "独立电影节与AI短片竞赛单元垂直索引（如西双版纳国际电影周）",
+      "recommend_adapter": true
+    },
+    {
+      "id": "ch-013",
+      "name": "TapNow Arena 赛事区",
+      "url": "https://app.tapnow.ai/",
+      "channel_type": "ai_video_tool",
+      "region": "global",
+      "focus_tracks": [
+        "AI短片",
+        "AI动画",
+        "纯评委无投票"
+      ],
+      "priority": "P0",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 4,
+      "notes": "报名人数极少的纯评委AI视频工具现金赛（NO EXTRAS仅16人、体育动画仅79人）",
+      "recommend_adapter": true
+    },
+    {
+      "id": "ch-014",
+      "name": "可灵 AI 全球/国内活动专区",
+      "url": "https://klingai.com/app/activity-zone",
+      "channel_type": "ai_video_tool",
+      "region": "global",
+      "focus_tracks": [
+        "AI短剧",
+        "AI动画",
+        "AIMV"
+      ],
+      "priority": "P0",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 6,
+      "notes": "高频发放万美元级纯评委AI动作/动画/MV现金赛",
+      "recommend_adapter": true
+    },
+    {
+      "id": "ch-015",
+      "name": "即梦 AI / 剪映官方创作激励",
+      "url": "https://jimeng.jianying.com/",
+      "channel_type": "ai_video_tool",
+      "region": "domestic",
+      "focus_tracks": [
+        "AI短剧",
+        "漫剧",
+        "AI短视频"
+      ],
+      "priority": "P0",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 4,
+      "notes": "国内头部AI短剧/漫剧官方赛道与平台扶持计划",
+      "recommend_adapter": true
+    },
+    {
+      "id": "ch-016",
+      "name": "Vidu / 生数科技创作社区",
+      "url": "https://www.vidu.cn/",
+      "channel_type": "ai_video_tool",
+      "region": "domestic",
+      "focus_tracks": [
+        "AI短剧",
+        "AI动画",
+        "AI短片"
+      ],
+      "priority": "P0",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 3,
+      "notes": "高频联合广电/品牌/漫剧平台举办AIGC动画短片赛",
+      "recommend_adapter": true
+    },
+    {
+      "id": "ch-017",
+      "name": "海螺 AI / MiniMax 创作者活动",
+      "url": "https://hailuoai.com/",
+      "channel_type": "ai_video_tool",
+      "region": "global",
+      "focus_tracks": [
+        "AI短剧",
+        "AI短片"
+      ],
+      "priority": "P0",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 3,
+      "notes": "国内外AI短片与视觉故事竞赛高频合作方",
+      "recommend_adapter": true
+    },
+    {
+      "id": "ch-018",
+      "name": "阜博 SeeBay 赛事专区",
+      "url": "https://max.seebay.cn/jobs",
+      "channel_type": "platform_lab",
+      "region": "domestic",
+      "focus_tracks": [
+        "县区AI视频",
+        "AI短剧",
+        "纯评委无投票"
+      ],
+      "priority": "P0",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 4,
+      "notes": "高频承接地方政府与文旅AIGC纯评委赛（温州潮龙湾13.1万、温故知鲜7万等）",
+      "recommend_adapter": true
+    },
+    {
+      "id": "ch-019",
+      "name": "ActionTV AI视频赛事平台",
+      "url": "https://www.actiontv.cn/",
+      "channel_type": "ai_video_tool",
+      "region": "domestic",
+      "focus_tracks": [
+        "县区AI视频",
+        "AI短剧",
+        "纯评委无投票"
+      ],
+      "priority": "P0",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 3,
+      "notes": "承接地方高新区/文旅纯盲评AIGC视频赛（如镇江高新区8万）",
+      "recommend_adapter": true
+    },
+    {
+      "id": "ch-020",
+      "name": "FilmFreeway AI Film Festivals",
+      "url": "https://filmfreeway.com/festivals",
+      "channel_type": "film_festival",
+      "region": "global",
+      "focus_tracks": [
+        "AI短片",
+        "海外AI短剧",
+        "纯评委无投票"
+      ],
+      "priority": "P0",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 6,
+      "notes": "全球独立AI电影节与澳门/新西兰/伦敦/澳洲纯评委现金赛源头",
+      "recommend_adapter": true
+    },
+    {
+      "id": "ch-021",
+      "name": "Curious Refuge AI Contests",
+      "url": "https://curiousrefuge.com/",
+      "channel_type": "forum_community",
+      "region": "global",
+      "focus_tracks": [
+        "AI短片",
+        "海外AI短剧"
+      ],
+      "priority": "P0",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 3,
+      "notes": "全球AI电影人社区，常首发小众海外AI影展与工具赛",
+      "recommend_adapter": true
+    },
+    {
+      "id": "ch-022",
+      "name": "魔搭社区 ModelScope 活动",
+      "url": "https://modelscope.cn/events",
+      "channel_type": "platform_lab",
+      "region": "domestic",
+      "focus_tracks": [
+        "AI短片",
+        "AI应用",
+        "赏金赛"
+      ],
+      "priority": "P0",
+      "discovery_method": "existing_adapter",
+      "has_auto_adapter": true,
+      "adapter_name": "modelscope",
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 5,
+      "notes": "高频联合AIGC社区举办小额纯评委赏金赛及开源课题赛",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-023",
+      "name": "WaytoAGI 活动日历",
+      "url": "https://events.waytoagi.com/",
+      "channel_type": "forum_community",
+      "region": "domestic",
+      "focus_tracks": [
+        "AI短剧",
+        "AI视频",
+        "AIGC共创"
+      ],
+      "priority": "P0",
+      "discovery_method": "existing_adapter",
+      "has_auto_adapter": true,
+      "adapter_name": "waytoagi",
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 5,
+      "notes": "国内最大AI学习社群之一，常首发垂直AIGC短片/黑客松赛",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-024",
+      "name": "中国大学生在线 / 教育部网文节",
+      "url": "https://dxs.moe.gov.cn/",
+      "channel_type": "county_gov_media",
+      "region": "domestic",
+      "focus_tracks": [
+        "AI微短剧",
+        "高校官方赛"
+      ],
+      "priority": "P0",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 3,
+      "notes": "教育部及全国高校团委/学院官微AI微短剧与数智影像权威源",
+      "recommend_adapter": true
+    },
+    {
+      "id": "ch-025",
+      "name": "Devpost",
+      "url": "https://devpost.com/hackathons",
+      "channel_type": "aggregator",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "existing_adapter",
+      "has_auto_adapter": true,
+      "adapter_name": "devpost",
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 2,
+      "notes": "Live API returned 63 open/upcoming hackathons; top 20 rules audited via search_web for China eligibility & real cash vs credits.",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-026",
+      "name": "DoraHacks",
+      "url": "https://dorahacks.io/hackathon",
+      "channel_type": "aggregator",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "Pi Next (200k USDT, Jan 5), Terminal 3 ($1.8k, Dec 24), Stellar Full Orbit ($10k XLM, Dec 29), Shutter DAO.",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-027",
+      "name": "Kaggle",
+      "url": "https://www.kaggle.com/competitions",
+      "channel_type": "aggregator",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 4,
+      "notes": "PLE Agent Harness ($400k, Jan 5), Google Quantum AI ($150k, Jan 20), NFL Big Data Bowl ($100k, Jan 6), Name That LLM ($50k, Jan 14), Santa 2026 ($50k, Jan 28), OFC 2027 ML (Jan 23).",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-028",
+      "name": "Zindi",
+      "url": "https://zindi.africa/competitions",
+      "channel_type": "aggregator",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 3,
+      "notes": "Live API 30 items -> 5 strictly active >=2026-12-19: AI Agents for RAN (€30k, Feb 5), TelcoRetrieve (€20k+MWC, Jan 13), AMD Physical AI Safety ($10k, Feb 14), Green Rising Methane ($10k, Apr 18), FarmEdge TinyML ($1k, Ma",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-029",
+      "name": "Codabench",
+      "url": "https://www.codabench.org/competitions/",
+      "channel_type": "aggregator",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "WACV 2027 ReVA Drone VLM ($1k), ICASSP 2027 Grand Challenges, SemEval 2027 AgentRisk & ArtEmotion-28.",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-030",
+      "name": "DrivenData",
+      "url": "https://www.drivendata.org/competitions/",
+      "channel_type": "aggregator",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P2",
+      "discovery_method": "existing_adapter",
+      "has_auto_adapter": true,
+      "adapter_name": "drivendata",
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 0,
+      "notes": "Where the Wild Features Are (MIT, $50k, Jan 19), Speaking Fast and Slow (Mozilla, $10k, Jan 19).",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-031",
+      "name": "CTFtime",
+      "url": "https://ctftime.org/event/list/upcoming",
+      "channel_type": "aggregator",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P2",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 0,
+      "notes": "Live API returned 23 upcoming CTFs (2026-12-19 to 2027-04-01), incl. idktheCTF ($39.8k equiv, Dec 28), BackdoorCTF (Dec 20), QUESTCON (₹15k, Jan 24), UofTCTF (Jan 11), GaianSpace (Jan 3).",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-032",
+      "name": "Superteam Earn",
+      "url": "https://earn.superteam.fun/",
+      "channel_type": "aggregator",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "existing_adapter",
+      "has_auto_adapter": true,
+      "adapter_name": "superteam",
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "Live API returned 8 open USDC bounties ($1,000 USDC each: Build Station Winter Jan 19, TokenPocket Jan 4, etc.).",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-033",
+      "name": "Lablab.ai / Starfield Labs",
+      "url": "https://starfieldlabs.ai/events",
+      "channel_type": "aggregator",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P2",
+      "discovery_method": "existing_adapter",
+      "has_auto_adapter": true,
+      "adapter_name": "lablab",
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 0,
+      "notes": "Redirected to starfieldlabs.ai & lablab.build; Dark Factory ($3.5k, Dec 21), Ultimate AI Game Hackathon (Jan 31), rolling weekly agent sprints.",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-034",
+      "name": "Unstop",
+      "url": "https://unstop.com/hackathons",
+      "channel_type": "aggregator",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P2",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 0,
+      "notes": "BuildWithPrompts (₹30k, Jan 8), OrbitX (₹25k, Jan 15); India-heavy but online tracks open.",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-035",
+      "name": "MLH (Major League Hacking)",
+      "url": "https://mlh.io/seasons/2027/events",
+      "channel_type": "aggregator",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P2",
+      "discovery_method": "existing_adapter",
+      "has_auto_adapter": true,
+      "adapter_name": "mlh",
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 0,
+      "notes": "2027 Season mostly in-person NA/EU; online via Global Hack Weeks.",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-036",
+      "name": "Devfolio",
+      "url": "https://devfolio.co/hackathons",
+      "channel_type": "aggregator",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P2",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 0,
+      "notes": "HackSprint 3.0 (Dec 28), ETHChiangmai & Longevity, Hack Nexus 2027, Goa Buildathon 27.",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-037",
+      "name": "Taikai",
+      "url": "https://taikai.network/hackathons",
+      "channel_type": "aggregator",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P2",
+      "discovery_method": "existing_adapter",
+      "has_auto_adapter": true,
+      "adapter_name": "taikai",
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 0,
+      "notes": "Elysium Precompiles Hackathon ($100k+ prizes + $500k incentives, Hyperliquid ecosystem, due Feb 4, 2027).",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-038",
+      "name": "HackQuest",
+      "url": "https://www.hackquest.io/hackathons",
+      "channel_type": "aggregator",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "existing_adapter",
+      "has_auto_adapter": true,
+      "adapter_name": "hackquest",
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 2,
+      "notes": "BNB Chain Privacy Hackathon ($65k, Jan 15), 2026 Bittensor Global Hackathon ($17k, Jan 12), Arbitrum Open House São Paulo (Mar 9).",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-039",
+      "name": "HackerEarth",
+      "url": "https://www.hackerearth.com/challenges/hackathon/",
+      "channel_type": "aggregator",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "existing_adapter",
+      "has_auto_adapter": true,
+      "adapter_name": "hackerearth",
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "Live API 5 events: ContextCon Yugabyte ($10k cash, Jan 17), FORGE 2027 (Feb 14), Patram Innovision (Dec 28), Google Ops CodeQuest (Dec 31).",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-040",
+      "name": "itch.io Game Jams",
+      "url": "https://itch.io/jams/upcoming/sort-popular",
+      "channel_type": "aggregator",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P2",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 0,
+      "notes": "Live 30 jams: Tripothon S1.5 Game Jam ($28k-$54.2k cash + GDC 2027, Dec 31 - Jan 31), Slapjam #4 AI Game Jam, Brackeys 2027.1, GMTK 2027.",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-041",
+      "name": "AgentDeadlines",
+      "url": "https://agentdeadlines.com/",
+      "channel_type": "aggregator",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P2",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 0,
+      "notes": "HTTP 200; tracks global AI agent hackathons & deadlines.",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-042",
+      "name": "阿里云天池 Tianchi",
+      "url": "https://tianchi.aliyun.com/competition/gameList/activeList",
+      "channel_type": "aggregator",
+      "region": "domestic",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P2",
+      "discovery_method": "existing_adapter",
+      "has_auto_adapter": true,
+      "adapter_name": "tianchi",
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 0,
+      "notes": "2026 autumn majors closed; active rolling/new 2027 winter-spring contests tracked on activeList.",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-043",
+      "name": "DataFountain",
+      "url": "https://www.datafountain.cn/competitions",
+      "channel_type": "aggregator",
+      "region": "domestic",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P2",
+      "discovery_method": "existing_adapter",
+      "has_auto_adapter": true,
+      "adapter_name": "datafountain",
+      "status": "watch",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 0,
+      "notes": "Live API returned 30 items but all verified expired (<=2026-08-31); winter lull between BDCI seasons.",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-044",
+      "name": "魔搭 ModelScope",
+      "url": "https://modelscope.cn/competition",
+      "channel_type": "aggregator",
+      "region": "domestic",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P2",
+      "discovery_method": "existing_adapter",
+      "has_auto_adapter": true,
+      "adapter_name": "modelscope",
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 0,
+      "notes": "魔搭AI公开赛2027 (Jan 10), Build on SGLang 线上黑客松 (¥29k+ & W7900D, Jan 5), 第二届高德空间智能开发者大赛 (5×¥5k+iPhone DUO, Dec 27).",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-045",
+      "name": "百度飞桨 AI Studio",
+      "url": "https://aistudio.baidu.com/competition",
+      "channel_type": "aggregator",
+      "region": "domestic",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P2",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 0,
+      "notes": "Live API 30 items (mostly evergreen learning contests) + Fundable Projects rolling cash open-source bounties.",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-046",
+      "name": "赛氪 Saikr",
+      "url": "https://www.saikr.com/vs",
+      "channel_type": "aggregator",
+      "region": "domestic",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P2",
+      "discovery_method": "existing_adapter",
+      "has_auto_adapter": true,
+      "adapter_name": "saikr",
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 0,
+      "notes": "腾讯 WorkBuddy 创作挑战赛 (Dec 27), 第7届大学生AI科技知识竞赛 (Jan 28), 第5届大学生网安知识竞赛 (Jan 29), 全国大学生集创赛 (Mar 5), 第3届大学生高新技术算法赛 (Mar 5).",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-047",
+      "name": "和鲸 HeyWhale & DataCastle",
+      "url": "https://www.heywhale.com/home/competition",
+      "channel_type": "aggregator",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P2",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 0,
+      "notes": "第二届国际工程智能大赛 CAD2BIM / PNG2SVG (2026-11-30 ~ 2027-03-11).",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-048",
+      "name": "GTM Hackathons",
+      "url": "https://gtmhackathons.com/",
+      "channel_type": "aggregator",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "HTTP 200; tracks Cloud9, Twilio, Zyrelyx, Dark Factory, Open Agentic Web, ContextCon.",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-049",
+      "name": "AI Agents Prizes & SolveToEarn",
+      "url": "https://aiagentsprizes.com/",
+      "channel_type": "aggregator",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P2",
+      "discovery_method": "existing_adapter",
+      "has_auto_adapter": true,
+      "adapter_name": "devpost",
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 0,
+      "notes": "HTTP 200; indexes make.fun, Devpost, Starfield/Lablab AI agent cash contests.",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-050",
+      "name": "奖金猎人 BountyHunter (bhuntr)",
+      "url": "https://bhuntr.com/tw/competitions",
+      "channel_type": "aggregator",
+      "region": "overseas",
+      "focus_tracks": [
+        "AI视频/短剧"
+      ],
+      "priority": "P1",
+      "discovery_method": "existing_adapter",
+      "has_auto_adapter": true,
+      "adapter_name": "bhuntr",
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "Live API 40 contests: AI for Pets, 金鱼AI短剧大奖赛, 2027全国创意与智慧科技竞赛暨AI协作挑战赛, 2027巴哈姆特ACG创作大赛, FU音计划AI音乐.",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-051",
+      "name": "我爱竞赛网 52jingsai & 设计竞赛网",
+      "url": "https://www.52jingsai.com/",
+      "channel_type": "aggregator",
+      "region": "domestic",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P2",
+      "discovery_method": "existing_adapter",
+      "has_auto_adapter": true,
+      "adapter_name": "jingsai52",
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 0,
+      "notes": "中国好创意第21届 (May 2027), 2027第11届米兰设计周高校展 (Apr 2027), 2027 TikTok全球AI创作大赛 ($500k cash, Feb 28).",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-052",
+      "name": "HackerTrip 黑客松聚合",
+      "url": "https://hackertrip.space/",
+      "channel_type": "aggregator",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 4,
+      "notes": "雾客松2027 重庆跨年AI黑客松 (¥20万+, Jan 10), YAI Singapore 2026/27 (S$35,550, Jan 2), Speed Demon II ($2k cash, Jan 29). Verified 绿联 AI NAS initial submission already closed Dec 7.",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-053",
+      "name": "Hackster.io Contests",
+      "url": "https://www.hackster.io/contests",
+      "channel_type": "aggregator",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P2",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 0,
+      "notes": "Infineon Boss Battle AI Arena (Jan 3), Junk Drawer (Jan 10), Sustain the System Nordic (Apr 25), Emotion in Motion Arduino (Jun 27).",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-054",
+      "name": "Biendata",
+      "url": "https://www.biendata.xyz/competition/",
+      "channel_type": "aggregator",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P2",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 0,
+      "notes": "Live HTTP 200, 174 competitions incl. JCIIOT 2026 Industrial Embodied AI Challenge & HGB benchmarks.",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-055",
+      "name": "StudentCompetitions",
+      "url": "https://studentcompetitions.com/",
+      "channel_type": "aggregator",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P2",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 0,
+      "notes": "YAI Singapore 2026/27, Nurbly Build Challenge ($3k, Aug 2027), Cheotseon AI Maker (Jan 31).",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-056",
+      "name": "DEV.to Challenges & Algora",
+      "url": "https://dev.to/challenges",
+      "channel_type": "aggregator",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P2",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 0,
+      "notes": "Rolling partner coding/writing challenges & GitHub open-source cash bounties.",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-057",
+      "name": "VibeCodingList / DevGrantsDaily / HackList",
+      "url": "https://vibecodinglist.com/",
+      "channel_type": "aggregator",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 2,
+      "notes": "Surfaced Decentralize AI ($51.75k credits/tokens, Feb 27), CoinStats API ($2k USDC + API plans, Feb 15), FOSS Hack 2027 (₹5L, Feb 15), ClickHouse (China excluded trap).",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-058",
+      "name": "OpenBuild & SIGNATE (JP) & DACON (KR)",
+      "url": "https://openbuild.xyz/",
+      "channel_type": "aggregator",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P2",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 0,
+      "notes": "OpenBuild Chinese AI+Web3 hackathons; SIGNATE & DACON rolling APAC ML cash contests.",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-059",
+      "name": "蚂蚁集团 / 支付宝（智能体涌现奖 / ATEC 科技精英赛 / 蚂蚁安全专项）",
+      "url": "https://emerge.alipay.com/",
+      "channel_type": "platform_lab",
+      "region": "domestic",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 2,
+      "notes": "发现2项在报/滚动赛事：1）蚂蚁灵波联合开放原子与乐聚机器人在天池举办的OpenLET具身智能挑战赛（冬季仿真赛2026-12-31截止，春季真机赛延续至2027-03-31，总奖金50万元）；2）支付宝「智能体涌现奖」2026-2027年度赛事（首轮2026-12-06已截稿，按季度分轮持续投递至2027 Q4总评，年奖池1000万元）。已核实结束（未列入）：ATEC2026科技精英赛（2026-12-12至13日香港决赛已闭幕，AT",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-060",
+      "name": "腾讯云 / 腾讯混元 / 微信小程序 / 腾讯开悟 / 腾讯犀牛鸟 / 腾讯游戏学堂",
+      "url": "https://science.tencent.com/dayanAI4S/activity/4ifvqt/",
+      "channel_type": "wechat_official",
+      "region": "domestic",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 6,
+      "notes": "发现6项在报/临近截止赛事：腾讯云联合举办「从原子到星系」AI4S科学智能体后训练挑战赛（12-30截止）、腾讯设计Ardot「救救我的AI味儿」改造大赛（12-20截止）、腾讯云EdgeOne Makers Skills/MCP实践征文大赛（2027-01-05截止）、腾讯WorkBuddy全国大学生创作挑战赛第三场（12-27截止）、腾讯火龙漫剧挑战赛经典IP场次（12-20截止）、腾讯联合主办T-Spark青少年AI智能体黑客松（",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-061",
+      "name": "字节跳动 / 火山引擎 / 扣子 Coze / TRAE / 豆包 MarsCode / 字节青训营",
+      "url": "https://www.trae.cn/ai-creativity/",
+      "channel_type": "county_gov_media",
+      "region": "domestic",
+      "focus_tracks": [
+        "AI视频/短剧",
+        "县区/政务地方赛"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 8,
+      "notes": "发现8项字节/火山引擎生态在报赛事：TRAE AI全国大学生创造力大赛（12-25截止）、PICO Space Program 2026中国区开发者大赛（12-19今日截止）及全球线上赛（2027-02-01截止）、奇想AI×火山引擎「创意无界」AI影视创作大赛（12-24截止）、火山引擎Seedance精品AI剧激励计划（2027-01-31首期截止）、抖音集团联合主办2026-2027紫金奖AIGC创意大赛（2027-03-31截止",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-062",
+      "name": "华为云 / CodeArts 码道 / 昇腾 Ascend / 鸿蒙 HarmonyOS / 华为 ICT 大赛 / 华为软件精英挑战赛",
+      "url": "https://developer.huaweicloud.com/competition/information/1300000410/introduction",
+      "channel_type": "county_gov_media",
+      "region": "domestic",
+      "focus_tracks": [
+        "县区/政务地方赛"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 4,
+      "notes": "发现4项在报赛事/激励：华为算法挑战赛第40期大规模推理请求内核图在线调度难题（2027-01-03截止，15万元）、昇腾AI创新大赛-算子挑战赛S10赛季（2027-02-01截止，12万元）、华为openJiuwen团队主办WSDM Cup 2027 Agentic Search（12-27注册截止，$10,000）、华为「天工计划」鸿蒙智能体及应用开发者激励计划（阶段节点12-30）。已核实结束（未列入）：2026华为开发者大赛智",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-063",
+      "name": "百度 / 文心大模型 / 百度之星 / Apollo 自动驾驶 / 百度网盘 AI 大赛",
+      "url": "https://www.cdec.org.cn/articleDetail/2552",
+      "channel_type": "ai_video_tool",
+      "region": "domestic",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 2,
+      "notes": "发现2项在报赛事：百度百家号承办中国好创意第21届「百度 AI 未来创作联赛·S5」（2027-01-25截止，27.5万元现金）及百度智能云联合发起「领见未来 AI 应用创新大赛」（2027-02-14截止，5.66万固定奖+动态奖池）。已核实结束（未列入）：2026百度之星（2026夏季已结束）、2026百度商业AI技术创新大赛、iCAN AI无代码智能体挑战赛（2026-10-15截止）；Apollo与百度网盘截至2026-12-",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-064",
+      "name": "商汤科技 / 办公小浣熊 / 商汤日日新 / 商汤高校赛",
+      "url": "https://community.xiaohuanxiong.com/2026-winter/competition",
+      "channel_type": "forum_community",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "发现1项重磅官方主办赛事：商汤小浣熊与上咨集团联合主办「长三角 OPC 人工智能应用创新技能大赛（商汤小浣熊·百业千企AI实战季）」（2027-01-11截止，60.2万元现金奖池）。注：同期上海经信委等主办「OPC超级个体创新创业大赛」（2027-01-10截止）商汤联创杨帆作为嘉宾参与，非商汤独立主办故未重复归入；商汤小浣熊2026春夏OPC挑战赛已收官。",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-065",
+      "name": "智谱 AI（BigModel / GLM 开发者大赛）",
+      "url": "https://open.bigmodel.cn/",
+      "channel_type": "platform_lab",
+      "region": "domestic",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P2",
+      "discovery_method": "existing_adapter",
+      "has_auto_adapter": true,
+      "adapter_name": "atomgit",
+      "status": "watch",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 0,
+      "notes": "截至2026-12-19未发现智谱AI官方在报独立赛事或2027 Q1/Q2已官宣赛事。近期GLM生态相关竞赛AtomGit「GLM-5.3-Flash on vLLM Ascend 推理性能挑战赛」已于2026-12-18截止，2026年中举办的GLM法律/金融及智能体赛事均已结束。",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-066",
+      "name": "MiniMax（海螺 AI / MiniMax 开发者黑客松）",
+      "url": "https://www.minimaxi.com/",
+      "channel_type": "platform_lab",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P2",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "watch",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 0,
+      "notes": "截至2026-12-19未发现MiniMax或海螺AI独立主办的在报竞赛。近期技术专题赛「昇腾平台模型适配调优挑战赛·MiniMax-H3-Image文本生成图片专题」（14万元）已于2026-12-15截止；海螺AI此前参与的SIFF AI片场等活动亦已收官。",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-067",
+      "name": "月之暗面 Moonshot（Kimi 开发者赛事/创作活动）",
+      "url": "https://platform.moonshot.cn/",
+      "channel_type": "platform_lab",
+      "region": "domestic",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P2",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "watch",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 0,
+      "notes": "截至2026-12-19月之暗面/Kimi无官方独立在报竞赛。目前仅运行滚动招募的非竞赛类「Kimi 全球大使计划」（提供API额度与内测体验），并作为模型/权益赞助方参与第三方黑客松。",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-068",
+      "name": "科大讯飞（讯飞 1024 开发者大赛 / 星火大模型）",
+      "url": "https://challenge.xfyun.cn/",
+      "channel_type": "platform_lab",
+      "region": "domestic",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P2",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "watch",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 0,
+      "notes": "2026科大讯飞AI开发者大赛年度总决赛已于2026-10-24在合肥闭幕，后续单题赛「Spark-X2.5 端侧模型创新挑战赛」（10万元）已于2026-11-10截止，星火杯及FSCIC-Skill均已结束。2027届预计2027年5-6月启动，截至2026-12-19尚未官宣。",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-069",
+      "name": "京东 / 京东探索研究院 / JoyAgent / 京东算法大赛",
+      "url": "https://www.jdcloud.com/",
+      "channel_type": "platform_lab",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P2",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "watch",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 0,
+      "notes": "截至2026-12-19未发现京东、京东探索研究院或JoyAgent独立主办的在报竞赛。此前CCF BDCI京东多智能体挑战赛及上海广播电视台×京东「AI东方」影视创作大赛（2026-08-31截止）均已收官。",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-070",
+      "name": "美团 / 北斗计划 / 美团技术大赛",
+      "url": "https://zhaopin.meituan.com/",
+      "channel_type": "platform_lab",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P2",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "watch",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 0,
+      "notes": "截至2026-12-19未发现美团在报公开技术竞赛。美团「北斗计划」属全年滚动的顶尖校园科研人才招聘专项（非竞赛）；2026美团校园AI Hackathon（6-7月）及第四届低空经济与具身智能挑战赛（7-9月）均已闭幕，2027赛季预计春季释放。",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-071",
+      "name": "小红书（AI / 技术 / 创作大赛）",
+      "url": "https://www.xiaohongshu.com/",
+      "channel_type": "platform_lab",
+      "region": "domestic",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P2",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "watch",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 0,
+      "notes": "截至2026-12-19未发现小红书官方独立主办的在报AI/技术竞赛。2026年度小红书黑客松巅峰赛、华为开发者大赛·小红书Skill创新赛及RED新生代创作大赛均已于年内结束（目前仅作为外部赛事如千问Qwen4挑战赛的发帖传播阵地）。",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-072",
+      "name": "哔哩哔哩 B 站（游戏开发 / AIGC / 创作激励赛）",
+      "url": "https://www.bilibili.com/opus/1262431200618741810",
+      "channel_type": "forum_community",
+      "region": "domestic",
+      "focus_tracks": [
+        "AI视频/短剧"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "发现1项重磅在报赛事：「B站 AI 创造公开赛 S2（build in bilibili 第二赛季）」（2026-10-24启动，官方规则明确持续进行并将提前不少于30个自然日公告截止日，截至2026-12-19仍在开放投稿，税前现金总奖池220万元、一等奖100万元）。第一赛季已于2026-08-20截稿。",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-073",
+      "name": "网易 / 网易有道 / 网易雷火 / 网易伏羲 / 网易游戏高校 MINI-GAME 挑战赛",
+      "url": "https://game.163.com/",
+      "channel_type": "platform_lab",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P2",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "watch",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 0,
+      "notes": "截至2026-12-19未发现网易系官方公开在报固定截稿竞赛。网易游戏高校MINI-GAME挑战赛常规于每年4月开启（2027尚未官宣）；网易智企帝王蟹黑客松衢州站（2026-12-01截止）、2026知识产权×AI技能大赛（12-15截止）均已结束；网易星匣AI游戏平台以常规积分/分成激励为主，暂未见公开在报独立奖金赛。",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-074",
+      "name": "米哈游 / 鹰角网络 / TapTap 聚光灯 GameJam",
+      "url": "https://www.taptap.cn/",
+      "channel_type": "county_gov_media",
+      "region": "domestic",
+      "focus_tracks": [
+        "县区/政务地方赛"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "watch",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 0,
+      "notes": "截至2026-12-19未见官方正式开放报名的赛事。TapTap聚光灯GameJam 2026秋季场已结束；米哈游无公开黑客松/大赛。注：鹰角网络「开拓芯」2027大学生游戏制作大赛在indienova等独立游戏社区已有2026年12月提前组队帖（预计2027年2月开赛），但截至2026-12-19尚未发布官方2027正式报名公告，按严格实证标准暂未列入competitions。",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-075",
+      "name": "阶跃星辰 StepFun / 零一万物 / 面壁智能 / 百川智能 / DeepSeek 生态赛事",
+      "url": "https://openbmb.cn/docs/community/minicpm-spark-program-hardware",
+      "channel_type": "county_gov_media",
+      "region": "domestic",
+      "focus_tracks": [
+        "县区/政务地方赛"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "发现1项官方在报赛事：面壁智能（OpenBMB）主办「MiniCPM 火种计划 S2 · 智能硬件赛道」（2027-01-15截止，实物大奖含Mac mini M6及多款AI硬件）。阶跃星辰、零一万物、百川智能、DeepSeek截至2026-12-19均无独立主办的在报公开竞赛（阶跃星辰仅作为部分社区赛事的API算力赞助方）。",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-076",
+      "name": "SHEIN 希音（AI 创新挑战赛 / 供应链算法赛）",
+      "url": "https://careers.shein.cn/ai-challenge",
+      "channel_type": "platform_lab",
+      "region": "domestic",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P2",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "watch",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 0,
+      "notes": "2026 SHEIN AI创新挑战赛（全球智能运营赛道与全球智能履约/供应链算法赛道）报名与初赛作品提交已于2026-12-09 23:59截止（12-16已公布决赛名单，12-23至24日决赛）。截至2026-12-19无其他在报赛事，2027届尚未官宣。",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-077",
+      "name": "钉钉 AI 助理 / 飞书效率先锋与多维表格大赛 / 蚂蚁百宝箱",
+      "url": "https://www.feishu.cn/",
+      "channel_type": "platform_lab",
+      "region": "domestic",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P2",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "watch",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 0,
+      "notes": "截至2026-12-19未发现三方公开面向社会报名的独立在报赛事。飞书AI效率先锋全国赛2026及AI先锋未来人才大赛已收官（企业内部专场不对外公开报名）；蚂蚁百宝箱GPASS AI眼镜智能体大赛（2026年6-7月）及MCP插件大赛已结束；钉钉AI助理暂无独立公开截稿赛事。",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-078",
+      "name": "即梦 AI / 快手可灵 Kling / 生数 Vidu / 阿里万相（国内 AIGC 视频图像独立赛）",
+      "url": "https://hackathon.waytoagi.com/c/kling-aimv",
+      "channel_type": "ai_video_tool",
+      "region": "domestic",
+      "focus_tracks": [
+        "AI视频/短剧"
+      ],
+      "priority": "P1",
+      "discovery_method": "existing_adapter",
+      "has_auto_adapter": true,
+      "adapter_name": "waytoagi",
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 6,
+      "notes": "发现6项在报/启幕赛事：2027 TikTok×即梦/Dreamina全球AI创作大赛（2027-02-28截止，$50万现金+500万积分）、红果×即梦AI短剧创作计划（2027-01-06截止，300万保底合作+450万积分）、即梦短剧机构伙伴计划（12-31截止）、快手可灵×WaytoAGI周深《生如歌》AIMV创作大赛（12-25截止，11.62万现金）、Magnific×Kling Santa Auditions影片大赛（12",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-079",
+      "name": "浪潮 / 联想 / 小米 / OPPO / vivo / 荣耀（终端 AI / 智能体创新赛）",
+      "url": "https://www.asc-events.net/StudentChallenge/ASC27/Register.php",
+      "channel_type": "platform_lab",
+      "region": "domestic",
+      "focus_tracks": [
+        "AI视频/短剧"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 2,
+      "notes": "发现2项在报/已官宣2027赛事：1）浪潮主导发起的ASC27世界大学生超级计算机竞赛（2027-01-10报名截止，全球高校本科生）；2）联想于2026年12月第八届海南岛国际电影节正式官宣发起的「2027 联想 AI 影像超创盛典」（配套天禧AI苍穹计划千万级激励基金与1万亿Token）。已核实结束（未列入）：荣耀·英特尔AI智造创新赛（报名2026-11-22截止，12-20决赛）、小米浏览器Vibe Coding大赛（2026-",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-080",
+      "name": "开放原子开源基金会（开放原子大赛 OpenAtom Competition / 开源鸿蒙/openEuler/openGauss/AI 赛题）",
+      "url": "https://competition.openatom.tech/",
+      "channel_type": "platform_lab",
+      "region": "domestic",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "existing_adapter",
+      "has_auto_adapter": true,
+      "adapter_name": "atomgit",
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 5,
+      "notes": "competition.openatom.tech HTTP 200 (competition.atomgit.com root returned 404). 4th OpenAtom Competition regular tracks (操作系统专项赛 140万, 开源行业解决方案创新赛 100万) concluded late 2026. Found 5 verified LIVE contests open >= 2026-12",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-081",
+      "name": "中国计算机学会 CCF（CCF BDCI / CCF 开源创新大赛 / CCF 专项赛）",
+      "url": "https://www.ccf.org.cn/",
+      "channel_type": "platform_lab",
+      "region": "domestic",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 2,
+      "notes": "ccf.org.cn and cacc.ccf.org.cn HTTP 200. 2026 CCF BDCI (14th) and 2026 CCF 开源创新大赛 (8th) concluded in Fall 2026. Found LIVE verified CCF 算法能力大赛（CACC）创业赛道第二轮 (deadline 2026-12-31 09:00, 50万创业奖金包 + 落地激励/股权投资); 9th CCF 开源创新大",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-082",
+      "name": "中国人工智能学会 CAAI（全球人工智能技术创新大赛 / 高校智能机器人创意大赛）",
+      "url": "https://www.caai.cn/",
+      "channel_type": "platform_lab",
+      "region": "domestic",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 2,
+      "notes": "caai.cn HTTP 200. 2026 全球人工智能创新创业大赛 concluded Oct 2026; 9th 高校智能机器人创意大赛 concluded Aug 2026. No Dec 2026 active registration window; next annual Q1/Q2 2027 cycles (29th CRAIC 中国机器人及人工智能大赛 & 10th 中国高校智能机器人创意大赛) typically o",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-083",
+      "name": "中国国际大学生创新大赛（2026-2027）& 挑战杯（揭榜挂帅专项）",
+      "url": "https://cy.ncss.cn/",
+      "channel_type": "platform_lab",
+      "region": "domestic",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 2,
+      "notes": "cy.ncss.cn HTTP 200. 2027 is an odd year for the 20th '挑战杯'全国大学生课外学术科技作品竞赛 (大挑) + 揭榜挂帅专项赛 — multiple universities (东华大学、温州医科大学等) issued 2027 pre-notices and 2027 首都挑战杯揭榜挂帅 topic solicitation began Dec 2026. 中国国际大学生创新大赛 2",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-084",
+      "name": "全国大学生计算机设计大赛（4C 2027）",
+      "url": "http://jsjds.blcu.edu.cn/",
+      "channel_type": "platform_lab",
+      "region": "domestic",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "jsjds.blcu.edu.cn HTTP 200. Latest site news: 2026-11-08 顶层设计高峰论坛 & 2026-09-18 二十周年征文通知 (19th edition concluded Aug-Sep 2026). 2027 20th edition official charter expected Jan–Mar 2027, campus/provincial selection Mar–May",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-085",
+      "name": "“中国软件杯”大学生软件设计大赛（2027）",
+      "url": "https://www.cnsoftbei.com/",
+      "channel_type": "platform_lab",
+      "region": "domestic",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "cnsoftbei.com HTTP 200. Verified LIVE official announcement published 2026-12-09 (content-1-1369-1.html): '关于征集第十六届中国软件杯大学生软件设计大赛赛题原型的通知', soliciting enterprise problem prototypes through 2027-01-20 (AI+软件, Agent, 大模型, 机",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-086",
+      "name": "蓝桥杯全国软件和信息技术专业人才大赛（第 18 届 2026-2027）",
+      "url": "https://dasai.lanqiao.cn/",
+      "channel_type": "platform_lab",
+      "region": "domestic",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 2,
+      "notes": "dasai.lanqiao.cn HTTP 200. CRITICAL DATE FILTER: 18th edition 软件赛/电子赛/人工智能赛/专项赛 closed registration on 2026-12-18 14:00 (EXPIRED yesterday, excluded). ONLY 视觉艺术设计赛 & 数字科技创新赛 remain LIVE open until 2027-04-26 14:00.",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-087",
+      "name": "中国高校计算机大赛（团体程序设计天梯赛 / 移动应用创新赛 / 人工智能创意赛 / 微信应用开发赛 / 网络技术挑战赛）",
+      "url": "https://gplt.patest.cn/",
+      "channel_type": "wechat_official",
+      "region": "domestic",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 2,
+      "notes": "gplt.patest.cn HTTP 200. 12th 团体程序设计天梯赛 (GPLT 2027) is LIVE OPEN since 2026-11-20 (AI辅助编程赛/普及赛 deadline 2027-03-06, 独立编程赛 deadline 2027-03-21). Other C4 tracks (移动应用创新赛/AI创意赛/微信应用开发赛/网络技术挑战赛) open in Q1/Q2 2027 (Mar–Apr)",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-088",
+      "name": "数学建模竞赛群（全国大学生数模 CUMCM / 美赛 MCM-ICM 2027 / MathorCup / 华数杯 / 泰迪杯 / 亚太杯 / 认证杯）",
+      "url": "https://www.comap.com/contests/mcm-icm",
+      "channel_type": "platform_lab",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 2,
+      "notes": "comap.com/contests/mcm-icm HTTP 200. 2027 MCM/ICM is LIVE OPEN (official registration deadline 2027-01-29 04:00 CST / 2027-01-28 15:00 EST; contest 2027-01-29 to 2027-02-02). 15th 泰迪杯, 17th MathorCup, 20th 认证杯 upcoming Q",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-089",
+      "name": "开源之夏 OSPP / 开源实习（OpenKylin/openGauss/openEuler/openUBMC） / AtomGit / GitCode / Gitee 开源激励赛",
+      "url": "https://summer-ospp.ac.cn/",
+      "channel_type": "platform_lab",
+      "region": "domestic",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "existing_adapter",
+      "has_auto_adapter": true,
+      "adapter_name": "atomgit",
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 2,
+      "notes": "summer-ospp.ac.cn and openeuler.org/zh/internship/ HTTP 200. 开源实习 (openEuler/openGauss/openKylin/openUBMC/MindSpore) is LIVE rolling year-round with cash stipends for >=10 points and certificates for >=60 points. OSPP 20",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-090",
+      "name": "上海市 / WAIC 世界人工智能大会 / 模速空间 / 长三角 AI 创新大赛",
+      "url": "https://aieventnow.com/e/1e39e95c9e/",
+      "channel_type": "county_gov_media",
+      "region": "domestic",
+      "focus_tracks": [
+        "县区/政务地方赛"
+      ],
+      "priority": "P1",
+      "discovery_method": "existing_adapter",
+      "has_auto_adapter": true,
+      "adapter_name": "huodongxing",
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 2,
+      "notes": "Verified 2 LIVE high-cash Shanghai/YRD contests via huodongxing.com & aieventnow.com (HTTP 200): (1) OPC超级个体创新创业大赛 hosted by 上海市经信委/徐汇区政府/临港集团/上海国投 (deadline 2027-01-10, 36万 cash + 模速空间/OPC工位 + WAIC showcase); (2) 长三角 OP",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-091",
+      "name": "北京市 / 中关村 / 智源研究院 BAAI / 北京 AI 创新赛",
+      "url": "https://www.hicool.com/",
+      "channel_type": "county_gov_media",
+      "region": "domestic",
+      "focus_tracks": [
+        "县区/政务地方赛"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 3,
+      "notes": "hicool.com HTTP 200. Verified 3 LIVE Beijing contests: HICOOL 2027 全球创业大赛 (deadline 2027-03-31, 1.108亿 cash pool across 200 awards), YCMA 词元燃烧创作大赛 (首钢基金/铼三实验室, deadline 2027-01-31, 50万 cash), X·TIME 2026 北京海淀赛区 (deadline",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-092",
+      "name": "深圳市 / 鹏城实验室 / 河套 / 粤港澳大湾区 AI 与机器人创新赛",
+      "url": "https://aieventnow.com/e/addaf35046/",
+      "channel_type": "county_gov_media",
+      "region": "domestic",
+      "focus_tracks": [
+        "县区/政务地方赛"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 2,
+      "notes": "Verified 2 LIVE GBA contests: 粤港澳大湾区数据应用创新大赛主题赛 AI OPC创意挑战赛 (深圳国家高技术产业创新中心/粤港澳大湾区大数据中心/OpenI启智社区, deadline 2026-12-31, 1000亿 Token池) and 领见未来AI应用创新大赛/华灿奖前置赛 (珠海横琴×百度智能云, deadline 2027-02-14, 5.66万+动态奖池). Filtered out EXP",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-093",
+      "name": "杭州市 / 浙江省 / 浙商灵珠杯 / 之江实验室 / 浙江数字经济赛事",
+      "url": "https://www.huodongxing.com/event/7888976614900",
+      "channel_type": "county_gov_media",
+      "region": "domestic",
+      "focus_tracks": [
+        "县区/政务地方赛"
+      ],
+      "priority": "P1",
+      "discovery_method": "existing_adapter",
+      "has_auto_adapter": true,
+      "adapter_name": "huodongxing",
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "CRITICAL DATE FILTER: '浙商灵珠杯'高校AI应用创新挑战赛 closed 2026-12-11 23:59:59 (EXPIRED, excluded). Verified LIVE: 2026年杭州拱墅区'新禾计划'高层次人才创业大赛 (大运河数智未来城管委会, 2026-12-25 finals/roadshow, cash + up to multi-million landing grants). Note",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-094",
+      "name": "江苏（苏州/南京）/ 厦门（中国人工智能大赛）/ 成都 / 武汉 / 湖北（数字武当杯等地方文旅与产业赛）",
+      "url": "https://opencsg.com/",
+      "channel_type": "county_gov_media",
+      "region": "domestic",
+      "focus_tracks": [
+        "县区/政务地方赛"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 4,
+      "notes": "CRITICAL DATE FILTER: 2026'数字武当杯'AI应用创新大赛 closed 2026-12-10 (EXPIRED, excluded); 7th 厦门中国人工智能大赛 closed 2026-10-18 (EXPIRED, excluded); 昆明官鸥黑客松 closed 2026-12-18 23:59 (EXPIRED, excluded). Verified 4 LIVE regional contest",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-095",
+      "name": "中国光华科技基金会 / 腾讯公益 / AI 青年行 / 高校公益黑客松",
+      "url": "https://hackertrip.space/hackathon/ht-2026-ai-for-good-71daacf3",
+      "channel_type": "platform_lab",
+      "region": "domestic",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 2,
+      "notes": "Verified 2 LIVE AI-for-Good contests: (1) 第五届 SK 社会创新挑战赛（AI解法季，SK中国/SK海力士/BottleDream, deadline 2027-01-08, 18万 cash + grants); (2) 2026 AI For Good 公益黑客松·秋季赛 (NPI恩派公益, deadline 2027-02-28 08:00, 上海线下2027-05-20~22, 8 awa",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-096",
+      "name": "中国信通院 CAICT / 工信部（绽放杯 / 算力大赛 / 工业互联网大赛 / 数据要素×大赛）",
+      "url": "https://www.qingshan-innovation.com/",
+      "channel_type": "platform_lab",
+      "region": "domestic",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 3,
+      "notes": "qingshan-innovation.com, ac-innovation.com/home, and datawhat.cn all HTTP 200. Verified 3 LIVE contests: '青山杯'工业绿色低碳创新大赛 (CAICT, collection 2026-10 to 2027-01), 第四届全国先进计算技术创新大赛 (CAICT, prelims/semis 2026-12 to 2027-01, f",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-097",
+      "name": "国内技术社区自办赛（Datawhale / 稀土掘金 / CSDN / SegmentFault / OSChina / InfoQ / 机器之心）",
+      "url": "https://aieventnow.com/e/a25dcc4c37/",
+      "channel_type": "county_gov_media",
+      "region": "domestic",
+      "focus_tracks": [
+        "县区/政务地方赛"
+      ],
+      "priority": "P1",
+      "discovery_method": "existing_adapter",
+      "has_auto_adapter": true,
+      "adapter_name": "modelscope",
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 2,
+      "notes": "Verified 2 LIVE tech-community contests: (1) Build on SGLang 2027 线上黑客松 co-hosted by Datawhale & SGLang (AMD GPU sponsor, ModelScope support, deadline 2027-01-04, 2.9万 cash + 2x RX 9070 XT GPUs + W7900D compute); (2) WSD",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-098",
+      "name": "全国大学生嵌入式芯片与系统设计竞赛 / 智能汽车 / RoboMaster / RoboCon / 电子设计竞赛",
+      "url": "https://www.robocon.org.cn/",
+      "channel_type": "platform_lab",
+      "region": "domestic",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 4,
+      "notes": "robocon.org.cn, smartcarrace.com, and socchina.net HTTP 200. Verified LIVE/Officially Announced 2027: (1) 26th ROBOCON 2027 official notice published 2026-12-16 on robocon.org.cn; (2) 22nd 智能汽车竞赛 2027 campus selections l",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-099",
+      "name": "Google / Google DeepMind / Google AI Studio / Gemini API Official Competitions & Hackathons",
+      "url": "https://www.media.mit.edu/events/human-touch-mit-media-lab-hackathon-sponsored-by-google-deepmind/",
+      "channel_type": "platform_lab",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "existing_adapter",
+      "has_auto_adapter": true,
+      "adapter_name": "devpost",
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 2,
+      "notes": "Verified 2 live opportunities as of 2026-12-19: (1) HUMAN TOUCH MIT Media Lab Hackathon sponsored by Google DeepMind (HTTP 200; app deadline 2026-12-27, event 2027-01-14 in Cambridge, MA, $15k, students only); (2) $5M Ka",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-100",
+      "name": "Google Summer of Code (GSoC 2027) / Google Solution Challenge / Firebase Official Contests",
+      "url": "https://developers.google.com/open-source/gsoc/timeline",
+      "channel_type": "platform_lab",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "existing_adapter",
+      "has_auto_adapter": true,
+      "adapter_name": "devpost",
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "Verified GSoC 2027 official timeline live (HTTP 200 on developers.google.com/open-source/gsoc/timeline): Org apps 2027-01-18 to 2027-02-02, Contributor apps 2027-03-15 to 2027-03-30 18:00 UTC. Google Solution Challenge 2",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-101",
+      "name": "OpenAI (Developer Challenges / Evals / Grants / Official Hackathons)",
+      "url": "https://openaifoundation.org/news/introducing-frontier-for-all",
+      "channel_type": "platform_lab",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "existing_adapter",
+      "has_auto_adapter": true,
+      "adapter_name": "devpost",
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 2,
+      "notes": "Verified OpenAI Foundation Fellows ('Frontier for All', $100M initiative, HTTP 200 on openaifoundation.org) closing 2027-01-06. Note: 'Cities Deliver / AI Cities Initiative' ($50M with Rockefeller Foundation) closed its ",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-102",
+      "name": "Anthropic (Claude Developer Hackathons / Claude Code / Safety Challenges / Fellows)",
+      "url": "https://www.anthropic.com/claude-corps",
+      "channel_type": "platform_lab",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 2,
+      "notes": "Verified Claude Corps Fellowship Cohort 3 live (HTTP 200 at anthropic.com/claude-corps, deadline 2027-02-28, $85k salary, US work authorization without sponsorship required). Anthropic Fellows Program (alignment.anthropi",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-103",
+      "name": "Microsoft (Imagine Cup 2027 / Azure AI Hackathon / AI Skills Fest / GitHub Contests)",
+      "url": "https://imaginecup.microsoft.com/en-us",
+      "channel_type": "platform_lab",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "existing_adapter",
+      "has_auto_adapter": true,
+      "adapter_name": "devpost",
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "Verified Microsoft Imagine Cup 2027 live (HTTP 200 at imaginecup.microsoft.com/en-us; Award Force portal 2027.imaginecup.com returned HTTP 403 to raw urllib). Now an early-stage startup competition (inc. >= 2024-11-02) w",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-104",
+      "name": "AWS (AWS GameDay / Bedrock / PartyRock / Global Hackathons)",
+      "url": "https://awspartnerautomation.devpost.com/",
+      "channel_type": "platform_lab",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "existing_adapter",
+      "has_auto_adapter": true,
+      "adapter_name": "devpost",
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 2,
+      "notes": "Verified 2 live/upcoming AWS hackathons: (1) AWS Partnerships re:Imagined - Agents and Automations Hackathon via Devpost API (open, $40k cash, deadline 2027-01-20, APN Partner employees only; Devpost HTML returned 403, A",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-105",
+      "name": "Meta (Llama Impact Grants / Llama Hackathons / PyTorch / Meta Quest Contests)",
+      "url": "https://developers.meta.com/",
+      "channel_type": "platform_lab",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P2",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 0,
+      "notes": "No active or officially announced 2027 Q1/Q2 standalone Meta competition found as of 2026-12-19. Meta VR Start Developer Competition ($1M+ Quest/Horizon) concluded 2026-11-18 (winners announced 2026-12-11). Previous Llam",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-106",
+      "name": "NVIDIA (NVIDIA Developer Contests / GTC / Jetson / Isaac / Cosmos Challenges)",
+      "url": "https://www.robocup.org/",
+      "channel_type": "platform_lab",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "Verified Healthcare Challenge @ RoboCup 2027 (Siemens Healthineers, RoboCup Germany, RIG, with NVIDIA Physical AI hardware & mentorship; €170,000 pool; app deadline 2027-01-31). Note: ISPD 2027 Contest (with NVIDIA GPU a",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-107",
+      "name": "Hugging Face (HF Competitions / LeRobot / Spaces / OpenEnv / Community Challenges)",
+      "url": "https://huggingface.co/competitions",
+      "channel_type": "forum_community",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "existing_adapter",
+      "has_auto_adapter": true,
+      "adapter_name": "modelscope",
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 3,
+      "notes": "Checked huggingface.co/competitions (HTTP 200; static table shows legacy 2024-2025 listings) and live Spaces/partner initiatives. Verified 3 active competitions: (1) Open Superconductor Challenge Season 1 on HF Spaces (F",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-108",
+      "name": "Cloudflare (Cloudflare Developer Challenges / Workers AI Hackathons)",
+      "url": "https://blog.cloudflare.com/",
+      "channel_type": "platform_lab",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P2",
+      "discovery_method": "existing_adapter",
+      "has_auto_adapter": true,
+      "adapter_name": "devpost",
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 0,
+      "notes": "Checked Cloudflare Blog (HTTP 200), DEV.to active challenges (HTTP 200; no Cloudflare challenge active), and Devpost API. No standalone Cloudflare Workers AI or Developer Challenge open or announced for 2026-12 / 2027 Q1",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-109",
+      "name": "Vercel / Next.js / v0 (Vercel AI Accelerator / Ship / Hackathons)",
+      "url": "https://vercel.com/x",
+      "channel_type": "platform_lab",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P2",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 0,
+      "notes": "Verified live at vercel.com/x (HTTP 200): 'Applications for Vercel X 2027 in San Francisco are now closed' (Cohort 00 runs 2027-01-19 to 2027-03-02; strictly excluded from active competitions). Vercel x Factory 'Sleigh t",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-110",
+      "name": "Supabase (Launch Week Hackathons / Community Contests)",
+      "url": "https://supabase.com/blog",
+      "channel_type": "forum_community",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P2",
+      "discovery_method": "existing_adapter",
+      "has_auto_adapter": true,
+      "adapter_name": "devpost",
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 0,
+      "notes": "Checked supabase.com/blog (HTTP 200) and Devpost API. Supabase Launch Week 16 ran 2026-12-07 to 2026-12-11 with local meetup hackathons on 2026-12-10 (already concluded). No active Supabase global online hackathon or ann",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-111",
+      "name": "Stripe / Shopify / Twilio / Postman / Notion / Figma / Linear (SaaS API Hackathons)",
+      "url": "https://twilio.devpost.com/",
+      "channel_type": "ai_video_tool",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "existing_adapter",
+      "has_auto_adapter": true,
+      "adapter_name": "devpost",
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 2,
+      "notes": "Verified 2 live official SaaS API hackathons: (1) Twilio Voice AI Hackathon via Devpost API (open, $30k cash, 5,583 participants, deadline 2027-01-25; HTML 403, API 200); (2) Agents & APIs Hackathon - Postman x Claude (i",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-112",
+      "name": "Atlassian (Codegeist 2026/2027 / Forge Challenges)",
+      "url": "https://codegeist2026.devpost.com/",
+      "channel_type": "platform_lab",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "existing_adapter",
+      "has_auto_adapter": true,
+      "adapter_name": "devpost",
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "Verified Codegeist 2026 LIVE via Devpost API (open, $120,000+ USD cash prizes, 11,721 participants, deadline 2026-12-22 12:00 PM PST — 3 days left; Devpost HTML returned 403, JSON API returned 200). Codegeist 2027 not ye",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-113",
+      "name": "ElevenLabs (Worldwide Hackathon / Voice & Conversational AI Challenges)",
+      "url": "https://kithfold.ai/",
+      "channel_type": "platform_lab",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "Ignyte x ElevenLabs Future of Voice AI Challenge concluded Oct 2026; Disrupt the Ordinary London concluded 2026-12-10. Verified upcoming ElevenLabs-sponsored Safe by Design Hackathon in London (2027-02-05 to 2027-02-07, ",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-114",
+      "name": "Replit / Bolt.new (StackBlitz) / Lovable / Cursor / Windsurf / Cline (AI Coding Hackathons)",
+      "url": "https://bolt.new/",
+      "channel_type": "forum_community",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P2",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 0,
+      "notes": "Verified Bolt Builders Week (StackBlitz, $17.5k) concluded 2026-10-20 (some third-party aggregators mislisted an extended 2027 date; cross-verified closed). lovable.dev/events returned HTTP 404; community 'Ship It Weeken",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-115",
+      "name": "Modal / Together AI / Fireworks AI / Groq / Cerebras / Perplexity / Cohere / Mistral (Inference & Model Lab Hackathons)",
+      "url": "https://ultra-fast-buildathon.fireworks.ai/",
+      "channel_type": "platform_lab",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "existing_adapter",
+      "has_auto_adapter": true,
+      "adapter_name": "devpost",
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 3,
+      "notes": "Verified 3 live/upcoming contests: (1) Fireworks Ultra-fast Buildathon (HTTP 200 at ultra-fast-buildathon.fireworks.ai, LIVE now, up to $100k prizes, deadline 2026-12-21 04:59 UTC); (2) Nebius AI Builder Hackathon (Devpo",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-116",
+      "name": "Weights & Biases (W&B) / Arize / E2B / Browserbase / Firecrawl / Daytona / Composio (AI Infra Hackathons)",
+      "url": "https://cerebralvalley.ai/events",
+      "channel_type": "platform_lab",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P2",
+      "discovery_method": "existing_adapter",
+      "has_auto_adapter": true,
+      "adapter_name": "devpost",
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 0,
+      "notes": "Checked web, Cerebral Valley (HTTP 200), Starfield Labs (HTTP 200), and Devpost API across all 7 AI infra platforms (W&B, Arize, E2B, Browserbase, Firecrawl, Daytona, Composio). None currently host a standalone official ",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-117",
+      "name": "Apple Swift Student Challenge 2027 / JetBrains / MongoDB / Redis / Elastic / Databricks / Snowflake",
+      "url": "https://developer.apple.com/swift-student-challenge/",
+      "channel_type": "platform_lab",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "existing_adapter",
+      "has_auto_adapter": true,
+      "adapter_name": "devpost",
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 3,
+      "notes": "Verified 3 live/upcoming opportunities: (1) Apple Swift Student Challenge 2027 (HTTP 200 on developer.apple.com/swift-student-challenge/ & /eligibility/, window 2027-02-08 to 2027-02-28, explicitly open to China mainland",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-118",
+      "name": "全国大学生信息安全竞赛（CISCN 2027 作品赛 & 创新实践能力赛）",
+      "url": "http://www.ciscn.cn/",
+      "channel_type": "platform_lab",
+      "region": "domestic",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P2",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 0,
+      "notes": "HTTP 200 live. Homepage marks '第二十届全国大学生信息安全竞赛（创新实践能力赛）暨第四届“长城杯”网数智安全大赛（防护赛）' as 进行中 (tech doc & rules posted 2026-12-18), with online prelim scheduled for 2026-12-27, BUT registration closed 2026-12-13 24:00 (not open f",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-119",
+      "name": "国内顶级网安综合赛（强网杯 / 强网拟态 / 羊城杯 / 网鼎杯 / 祥云杯 / 巅峰极客 / 数字中国创新大赛·数字安全）",
+      "url": "https://www.dcic-china.com/",
+      "channel_type": "county_gov_media",
+      "region": "domestic",
+      "focus_tracks": [
+        "县区/政务地方赛"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 0,
+      "notes": "szzg.gov.cn & dcic-china.com HTTP 200 live. 2027 数字中国创新大赛 launched partner/track solicitation in late 2026; 数字安全赛道 (sub-tracks: 长城杯、网络数据安全、公共数据安全) opens registration in Q1 2027 (exact cutoff date TBA). All other 2026 fla",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-120",
+      "name": "奇安信（补天 / 蓝帽杯 / 盘古石杯电子数据取证大赛 / QAX 专项赛）",
+      "url": "https://www.butian.net/Reward/pub",
+      "channel_type": "platform_lab",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "butian.net & butian.net/Reward/pub HTTP 200 live. 补天漏洞响应平台 (QAX) operates rolling year-round cash bounties (公益SRC事件漏洞 up to ¥2,000, 通用漏洞 ¥200-¥10,000, 专属SRC/众测 up to ¥10,000-¥50,000+ RMB). 蓝帽杯 & 盘古石杯 2027 editions tradit",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-121",
+      "name": "360（ISC / 数字安全大赛 / 360 漏洞奖励计划专项）",
+      "url": "https://security.360.cn/",
+      "channel_type": "platform_lab",
+      "region": "domestic",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "security.360.cn HTTP 200 live. 360SRC runs rolling year-round cash bounties with monthly top-contributor bonuses, team monthly & personal quarterly rewards, and IoT Security Guardian bounties (historically up to ¥360,000",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-122",
+      "name": "永信至诚（春秋杯冬季赛/春季赛 / ISCC / 数字风洞）",
+      "url": "https://www.integritytech.com.cn/",
+      "channel_type": "platform_lab",
+      "region": "domestic",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P2",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "watch",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 0,
+      "notes": "ichunqiu.com returned HTTP 521 (origin/WAF unreachable); match.ichunqiu.com & integritytech.com.cn returned HTTP 200. No verified Dec 2026 open registration for 春秋杯 2026/2027 冬季赛 yet (historically runs Jan-Feb and focuse",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-123",
+      "name": "安恒信息（西湖论剑）/ 绿盟科技 / 长亭科技（Real World CTF 2027）/ 天融信 / 启明星辰",
+      "url": "https://realworldctf.com/",
+      "channel_type": "platform_lab",
+      "region": "domestic",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P2",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "watch",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 0,
+      "notes": "gcsis.cn (2026全球数贸会·西湖论剑大会, featured AI Agent CTF format) & realworldctf.com (Jeopardy Platform) both HTTP 200 live. Neither Real World CTF 2027 nor West Lake 2027 / NSFOCUS / Topsec / Venustech have published open Dec 2",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-124",
+      "name": "EduSRC 教育漏洞报告平台 / CNVD / 国内大厂 SRC 近期专项赏金活动（腾讯 TSRC / 阿里 ASRC / 字节 ByteSRC / 蚂蚁 / 华为 / 美团 / 京东）",
+      "url": "https://src.sjtu.edu.cn/",
+      "channel_type": "platform_lab",
+      "region": "domestic",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 6,
+      "notes": "EduSRC (src.sjtu.edu.cn) HTTP 200 live with verified 2026-12-19 vulnerability submissions & 常态化演习 (points/gifts/certificates). CNVD (cnvd.org.cn) returned HTTP 521 JS clearance challenge (not bypassed; national cert/cred",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-125",
+      "name": "DEF CON / AI Village / Gray Swan Arena（AI Red Teaming 现金对抗赛）",
+      "url": "https://www.grayswan.ai/",
+      "channel_type": "platform_lab",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "grayswan.ai & aivillage.org HTTP 200 live; app.grayswan.ai/arena returned HTTP 429 Vercel Security Checkpoint (not bypassed). Gray Swan Arena ($1.28M+ distributed historically) concluded its late-2026 marquee challenges ",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-126",
+      "name": "Adversa AI / OWASP GenAI / Lakera Gandalf / Dreadnode Crucible（AI & Agent 安全专项挑战赛）",
+      "url": "https://play.lakera.ai/agent-breaker",
+      "channel_type": "platform_lab",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P2",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 0,
+      "notes": "gandalf.lakera.ai redirects to play.lakera.ai/agent-breaker (HTTP 200, Lakera acquired by Check Point late 2025; non-cash AI hacking training game). crucible.dreadnode.io redirects to app.dreadnode.io (HTTP 200, Dreadnod",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-127",
+      "name": "Google VRP / Google AI VRP / Zero Day Quest / Google CTF",
+      "url": "https://bughunters.google.com/",
+      "channel_type": "platform_lab",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 2,
+      "notes": "bughunters.google.com & AI VRP rules URL HTTP 200 live. Google AI VRP pays up to $20,000 base / $30,000 max with novelty bonuses (Gemini/Search/Workspace S1 Rogue Actions $20k, S2 Exfil $15k). Broader Google VRP (Chrome/",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-128",
+      "name": "Zero Day Initiative (Pwn2Own 2027) / GeekCon / MatrixCup",
+      "url": "https://www.zerodayinitiative.com/",
+      "channel_type": "platform_lab",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "zerodayinitiative.com & /blog & /rss/upcoming/ HTTP 200 live (latest blog post 2026-12-16). ZDI's rolling 0-day vulnerability purchasing program is active year-round. Pwn2Own Ireland 2026 ended 2026-10-08; NO 2027 Pwn2Ow",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-129",
+      "name": "Huntr（AI/ML 开源漏洞赏金平台）",
+      "url": "https://huntr.com/challenges",
+      "channel_type": "platform_lab",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "huntr.com & huntr.com/challenges HTTP 200 live (now operated under Palo Alto Networks / Prisma AIRS; legacy /bounties returns HTTP 404 as Huntr pivoted into an AI Agent Red-Teaming Challenge Arena 'Hack the AI. Secure th",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-130",
+      "name": "HackerOne / Bugcrowd / Intigriti / YesWeHack（近期公开安全挑战/AI 专项赏金赛）",
+      "url": "https://hackerone.com/opportunities/all",
+      "channel_type": "platform_lab",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 4,
+      "notes": "All 4 portals returned HTTP 200 live (hackerone.com, bugcrowd.com, app.intigriti.com, yeswehack.com). Active rolling cash bug bounties & AI security programs across all 4 (OpenAI on Bugcrowd up to $100k; H1 AI Red Teamin",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-131",
+      "name": "Immunefi / Code4rena / Sherlock / Cantina / Hats Finance（近期审计竞赛 Audit Contests）",
+      "url": "https://immunefi.com/audit-competitions/",
+      "channel_type": "platform_lab",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 10,
+      "notes": "Code4rena officially WOUND DOWN on 2026-05-13 (verified live on code4rena.com/audits: only completed audits up to May 2026). Hats Finance app.hats.finance failed TLS EOF (inactive). Active verified time-boxed audit compe",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-132",
+      "name": "OpenAI / Anthropic / Meta / Apple / Microsoft AI Bug Bounty & Red Team 专项",
+      "url": "https://security.apple.com/bounty/",
+      "channel_type": "platform_lab",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 4,
+      "notes": "Verified live: OpenAI Security ($100k max) & OpenAI Safety Bug Bounty (launched Mar 2026) on Bugcrowd (HTTP 200); Apple Security Bounty incl. Private Cloud Compute AI (HTTP 200, up to $2M base / $5M+ with bonuses); Micro",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-133",
+      "name": "国际知名 CTF 独立主页（picoCTF 2027 / CSAW / DiceCTF 2027 / PlaidCTF / HITCON / SECCON / Hack The Box CTF / TryHackMe / BackdoorCTF / KalmarCTF）",
+      "url": "https://ctftime.org/api/v1/events/",
+      "channel_type": "platform_lab",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 11,
+      "notes": "CTFtime API HTTP 200 returned 24 upcoming events (2026-12-19 to 2027-06-30). Verified live/upcoming highlights: BackdoorCTF 2026 (Dec 19-20, weight 77.38, $3,000 cash + IDA Pro); TryHackMe Advent of Cyber 2026 (Dec 1-31,",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-134",
+      "name": "全国大学生软件系统安全赛 / 美亚杯全国电子数据取证大赛 / 长安杯",
+      "url": "https://myai.sdic.com.cn/gtznn/index.htm",
+      "channel_type": "platform_lab",
+      "region": "domestic",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P2",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "watch",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 0,
+      "notes": "全国大学生软件系统安全赛 was integrated into 中国高校智能机器人创意大赛·产教融合赛道「软件系统安全赛」(攻防赛 only); 2027 (10th) cycle typically opens Dec-Jan with Mar regional prelims & May-Jun finals, but no public 2027 registration cutoff is published yet as o",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-135",
+      "name": "DARPA AIxCC / UK AISI / US AISI / Apart Research AI Security & Safety Hackathons",
+      "url": "https://apartresearch.com/grand-challenges/ai-verification",
+      "channel_type": "platform_lab",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "Apart Research 'AI Verification Grand Challenge' HTTP 200 LIVE and 'Sign-up is open' right now (4 technical red-team/verification tracks, online L1-L4 + funded in-person Finals in Singapore; dates TBC 2027). Apart Resear",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-136",
+      "name": "ARC Prize (ARC-AGI 2026 / 2027)",
+      "url": "https://arcprize.org",
+      "channel_type": "platform_lab",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "Verified live on arcprize.org and Dec 4, 2026 official recap blog (arcprize.org/blog/arc-prize-2026-results-analysis): ARC Prize 2026 ($850k total pool; $700k grand prize unclaimed) concluded Nov 2, 2026 with winners ann",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-137",
+      "name": "XPRIZE (Active Global XPRIZE Competitions)",
+      "url": "https://www.xprize.org/competitions",
+      "channel_type": "platform_lab",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 3,
+      "notes": "Verified live on xprize.org/competitions and futurevisionxprize.com: 3 major XPRIZE competitions have open or Q1 2027 registration windows — Interspecies Communication ($10M, reg closes 2027-03-31), Accelerate Learning (",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-138",
+      "name": "AIMO (AI Mathematical Olympiad Prize)",
+      "url": "https://aimoprize.com",
+      "channel_type": "platform_lab",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P2",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 0,
+      "notes": "PERMANENTLY CLOSED on 2026-09-16 per official XTX Markets statement verified live at aimoprize.com/updates/2026-09-16-update-on-xtx-markets-ai-philanthropy: XTX Markets closed the AIMO Prize and cancelled the $5M Grand P",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-139",
+      "name": "Jane Street / Citadel / Two Sigma / Optiver / HRT (Quant Competitions)",
+      "url": "https://tradingcompetition.uchicago.edu/",
+      "channel_type": "forum_community",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 3,
+      "notes": "Checked major quant firms and firm-sponsored trading competitions. Active/open: 15th Annual UChicago Trading Competition (UTC 2027, sponsored by Jane Street/Citadel/Optiver/HRT, deadline 2027-01-15, HTTP 200 verified), J",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-140",
+      "name": "WorldQuant BRAIN (IQC 2027) / Numerai / CrunchDAO / QuantConnect",
+      "url": "https://hub.crunchdao.com/",
+      "channel_type": "platform_lab",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 6,
+      "notes": "Verified live via CrunchDAO public API (api.hub.crunchdao.com/v1/competitions: 2 continuous open quant tournaments + 1 ADIA Lab real-time late-submission challenge + 1 Broad Institute bio ML challenge), Numerai live page",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-141",
+      "name": "IMC Prosperity 2027 (Global Algorithmic Trading Challenge)",
+      "url": "https://prosperity.imc.com",
+      "channel_type": "platform_lab",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P2",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 0,
+      "notes": "Verified live on prosperity.imc.com: 'Prosperity 4 finished' (ran Apr 14–30, 2026 with 18,803 teams). IMC Prosperity 5 / 2027 dates and registration have not yet been officially announced (historically launches mid-March",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-142",
+      "name": "Topcoder / Codeforces / AtCoder / ICPC / IEEEXtreme / HackerRank / LeetCode",
+      "url": "https://codeforces.com/api/contest.list?gym=false",
+      "channel_type": "platform_lab",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 4,
+      "notes": "Verified live via Codeforces API (9 upcoming contests Dec 2026–Jan 2027 incl. Good Bye 2026 & Hello 2027), AtCoder live schedule (AHC 076, AGC 081–083, and The 4th Masters Championship 2027 with cash prizes TBA), and ICP",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-143",
+      "name": "Top AI Conferences 2026–2027 Official Competitions (NeurIPS / ICML / ICLR / CVPR / ACL / KDD / AAAI / IJCAI)",
+      "url": "https://semeval.github.io/",
+      "channel_type": "platform_lab",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 5,
+      "notes": "Checked NeurIPS, ICML 2027, ICLR 2027 (Apr 26–28 SF), CVPR 2027 (Jun 20–25 Seattle; workshop proposals decided Dec 2026, challenges launch Q1 2027), AAAI 2027 (Feb 16–23 Montreal), ACL 2027 (Kyoto; SemEval-2027 active th",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-144",
+      "name": "NASA Space Apps / NASA Tournament Lab / HeroX / Challenge.gov",
+      "url": "https://www.herox.com/crowdsourcing-projects",
+      "channel_type": "platform_lab",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "existing_adapter",
+      "has_auto_adapter": true,
+      "adapter_name": "drivendata",
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 8,
+      "notes": "CRITICAL LIVE FINDING: Challenge.gov was officially sunset and shut down on March 30, 2026 (verified live at challenge.gov; federal challenge directory moved to USA.gov Innovation / GSA.gov & agency portals). HeroX, NASA",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-145",
+      "name": "Wazoku Crowd (InnoCentive) / Ennomotive / Agorize",
+      "url": "https://www.agorize.com/web/en/challenges",
+      "channel_type": "platform_lab",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 6,
+      "notes": "Direct HTTP: agorize.com returned HTTP 200 (cookie/JS SPA), wazoku.com returned RemoteDisconnected, ennomotive.com/challenges/ redirected to 404. Search verified 5 open Wazoku Crowd/InnoCentive cash challenges closing Ja",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-146",
+      "name": "Forecasting & AI Prediction Tournaments (Metaculus / Good Judgment Open / Manifold / Kalshi)",
+      "url": "https://www.gjopen.com/challenges",
+      "channel_type": "platform_lab",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 3,
+      "notes": "Direct HTTP: gjopen.com/challenges and manifold.markets returned HTTP 200 live; metaculus.com/aib/ returned HTTP 403 Forbidden (bot protection). Verified Metaculus FutureEval AI Benchmarking Bot Tournaments ($50k per 4-m",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-147",
+      "name": "Open-Source Cash Bounty Platforms (Algora.io / Polar.sh / Opire / IssueHunt / OnlyDust / Gitcoin / Boss.dev)",
+      "url": "https://app.opire.dev/home",
+      "channel_type": "platform_lab",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 3,
+      "notes": "MAJOR LIVE ECOSYSTEM AUDIT (2026-12-19): (1) OnlyDust (app.onlydust.com) is officially DISCONTINUED/CLOSED; (2) Algora (algora.io/bounties 404) pivoted to AI/robotics recruiting; (3) Polar (polar.sh) pivoted to developer",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-148",
+      "name": "Bio & Scientific AI Challenges (CASP / DREAM Challenges / Virtual Cell Challenge / Polaris / OpenProblems)",
+      "url": "https://scrollprize.org/prizes",
+      "channel_type": "platform_lab",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 4,
+      "notes": "Virtual Cell Challenge 2026 (ended Nov 5, 2026) and CASP17 (Dec 1–5, 2026) concluded. Verified 4 active high-value Bio & Scientific AI challenges: Broad Institute Metabolic Liver Disease ML Competition Part 1 on CrunchDA",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-149",
+      "name": "Climate & Energy AI Challenges (Climate Change AI / EPRI / Energy Algorithm Challenges)",
+      "url": "https://epri.brightidea.com/community/iel",
+      "channel_type": "forum_community",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "existing_adapter",
+      "has_auto_adapter": true,
+      "adapter_name": "drivendata",
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 4,
+      "notes": "Verified EPRI Incubatenergy Labs Challenge 2027 (HTTP 200 live at epri.brightidea.com/community/iel, deadline 2027-01-08, equity-free paid utility pilots), Cleantech Challenge 2027 (£40k, deadline 2027-01-15; direct SSL ",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-150",
+      "name": "Make.fun (Live Open Dec 2026 – Jan 2027 High-ROI Agent Bounties)",
+      "url": "https://make.fun/api/competitions?status=open&limit=100",
+      "channel_type": "platform_lab",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 5,
+      "notes": "Live paginated query of Make.fun public API (2 pages) on 2026-12-19: 197 total open bounties, 151 strictly open past 2026-12-19T08:30Z (deadlines through Dec 27, 2026 on rolling daily/weekly cadence). Exactly 10 open bou",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-151",
+      "name": "Independent Competitive Coding / Speed Hackathons (Hackathon Raptors / Speed Demon II / Code Olympics / Global AI Hackathon)",
+      "url": "https://speeddemon.dev/2027",
+      "channel_type": "platform_lab",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 2,
+      "notes": "Verified LIVE both major Q1 2027 independent events: Speed Demon II: Golden Gate Grand Prix by Hackathon Raptors (speeddemon.dev/2027, Jan 29–Feb 1, 2027, $2,000 fixed cash + $619,695+ growing partner credits/perks = $62",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-152",
+      "name": "Youth / Builder Micro-Grants & Fellowships (Emergent Ventures / 1517 Fund / O'Shaughnessy / Manifund / NLnet / Thiel Fellowship)",
+      "url": "https://nlnet.nl/propose/",
+      "channel_type": "platform_lab",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 5,
+      "notes": "Verified ALL 6 websites live via HTTP GET on 2026-12-19: 5 active/rolling (NLnet next deadline 2027-01-03 12:00 CET €5k–€50k; Thiel Fellowship rolling $250k; Emergent Ventures rolling age>=13; 1517 Fund Medici rolling $1",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-153",
+      "name": "Global Game Jam (GGJ 2027)",
+      "url": "https://globalgamejam.org",
+      "channel_type": "platform_lab",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "Direct HTTP GET to globalgamejam.org returned HTTP 403 (bot protection; not bypassed). Verified live via search_web citing official globalgamejam.org pages: Site Registration opened 2026-11-01, Jammer Registration opened",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-154",
+      "name": "Ludum Dare / GMTK Game Jam / Brackeys Game Jam / Mini Jam / Pirate Software Game Jam",
+      "url": "https://itch.io/jams",
+      "channel_type": "platform_lab",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 5,
+      "notes": "HTTP 200 verified on itch.io/jams, itch.io/jam/brackeys-17 (Brackeys 2027.1: Feb 14–21, 2027, 1,078 joined), itch.io/jam/gmtk-2027 (GMTK 2027: Aug 11–15, 2027, 2,393 joined), itch.io/jam/micro-jam-072 (Dec 26–28, 2026, $",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-155",
+      "name": "Js13kGames / Gamedev.js Jam / Three.js / WebGPU / PlayCanvas Creative Challenges",
+      "url": "https://js13kgames.com",
+      "channel_type": "platform_lab",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 2,
+      "notes": "js13kgames.com returned HTTP 200 (2026 edition concluded; 2027 expected Aug 2027, not yet open). gamedevjs.com/jam/ returned HTTP 403 (2027 edition expected Apr 2027). Active verified competitions in this channel: PlayCa",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-156",
+      "name": "国内独立游戏赛（CiGA Game Jam / CUSGA 中国大学生游戏开发创作大赛 / 机核 BOOOM 暴造 / 腾讯 GWB / TapTap 聚光灯）",
+      "url": "https://www.ciga.me",
+      "channel_type": "platform_lab",
+      "region": "domestic",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "ciga.me returned HTTP 200 (currently showcasing WePlay 2026 / indiePlay 2026). As of 2026-12-19, all major 2026 domestic cycles have concluded: CUSGA 2026 (finals Aug 2026; 2027 opens ~Mar 2027), CiGA Game Jam 2026 (Jul ",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-157",
+      "name": "国际 AI 电影与短片大赛（Runway Gen:48 / Pika / Luma Dream Machine / Kling Global / Curious Refuge / AI Film Awards）",
+      "url": "https://aif.runwayml.com/",
+      "channel_type": "ai_video_tool",
+      "region": "overseas",
+      "focus_tracks": [
+        "AI视频/短剧"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 8,
+      "notes": "HTTP 200 verified on aif.runwayml.com (Runway AI Festival 2027, deadline Apr 5, 2027, $135k+ pool), curiousrefuge.com, bionicawards.com/awards (deadline Feb 28, 2027), ciaiff.com (deadline Mar 21, 2027 — live site correc",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-158",
+      "name": "AI 音乐与声音创作大赛（Suno / Udio / AI Song Contest）",
+      "url": "https://www.aisongcontest.com",
+      "channel_type": "forum_community",
+      "region": "overseas",
+      "focus_tracks": [
+        "AI视频/短剧"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 4,
+      "notes": "aisongcontest.com returned HTTP 200 confirming Bangkok 2026 concluded Nov 29, 2026 (winner team rAIna); 2027 dates not yet published. Active verified 2027 AI music competitions found via search_web: World AI Music Festiv",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-159",
+      "name": "设计与数字体验奖项/赛事（Awwwards / FWA / Red Dot / iF Design / 站酷 ZCOOL / 站酷奖 / UI 中国）",
+      "url": "https://ifdesign.com/en/if-design-student-award",
+      "channel_type": "platform_lab",
+      "region": "domestic",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "existing_adapter",
+      "has_auto_adapter": true,
+      "adapter_name": "zcool",
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 4,
+      "notes": "HTTP 200 verified on red-dot.org/pd/dates-fees (Product Design 2027 Latecomer open Dec 12, 2026 – Jan 15, 2027), ifdesign.com/en/if-design-student-award (Student Award 2027 open through Feb 3, 2027, EUR 50,000 prize fund",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-160",
+      "name": "Solana Foundation / Colosseum Hackathon",
+      "url": "https://colosseum.com/eternal",
+      "channel_type": "platform_lab",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "HTTP 200 verified on colosseum.com and colosseum.com/eternal. Colosseum Eternal (4-week virtual crypto startup sprints) is live right now with 344 builders in the arena ('Start your sprint by Sat, Mar 20, 2027', $25,000 ",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-161",
+      "name": "ETHGlobal（2026–2027 Online & Global Hackathons）",
+      "url": "https://ethglobal.com/events",
+      "channel_type": "ai_video_tool",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 2,
+      "notes": "HTTP 200 verified on ethglobal.com/events showing 8 upcoming 2027 events: ETHGlobal Cannes 2027 (Apr 14–16), ETHGlobal New York 2027 (Jun 14–16, alongside ETHConf), ETHGlobal Tokyo 2027 (Aug 23–25), and ETHGlobal Lisbon ",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-162",
+      "name": "Base / Coinbase Onchain / Optimism / Arbitrum / Starknet / Polygon（L2 生态黑客松与 Grants）",
+      "url": "https://www.base.org",
+      "channel_type": "platform_lab",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 5,
+      "notes": "base.org returned HTTP 200; arbitrum.io returned HTTP 403 (verified via search_web/dapp.ing). Active verified buildathon: Arbitrum Open House São Paulo Online Buildathon (deadline Feb 28, 2027, 100,000 USDG pool). Rollin",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-163",
+      "name": "Sui / Aptos / TON / Near / Polkadot / Stellar / Chainlink（公链官方黑客松）",
+      "url": "https://communityfund.stellar.org",
+      "channel_type": "forum_community",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "communityfund.stellar.org returned HTTP 200 confirming Stellar Community Fund (SCF) rolling intake for Build Awards up to $150,000 in XLM ('2027 updates coming soon'). NEAR Foundation Online Hackathon closed Nov 14, 2026",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-164",
+      "name": "海外顶校黑客松（MIT Reality Hack 2027 / TreeHacks 2027 / Cal Hacks / HackMIT / PennApps / Hack the North / IC Hack / ETHZurich）",
+      "url": "https://www.realityhackatmit.com/",
+      "channel_type": "platform_lab",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 4,
+      "notes": "HTTP 200 verified on realityhackatmit.com (MIT Reality Hack Jan 28–Feb 1, 2027, apply by Dec 24, 2026; Reality Hack at AWE May/Jun 2027), pennapps.com (PennApps XXVII Feb 5–7, 2027, regular deadline Jan 6, 2027, $25k pri",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-165",
+      "name": "创业与商业计划大赛（Hult Prize 2027 / Rice Business Plan / 阿里巴巴诸神之战 / 创客中国 / 奇绩创坛）",
+      "url": "https://rbpc.rice.edu/compete/important-dates",
+      "channel_type": "platform_lab",
+      "region": "domestic",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "existing_adapter",
+      "has_auto_adapter": true,
+      "adapter_name": "tianchi",
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 3,
+      "notes": "HTTP 200 verified on rbpc.rice.edu/compete/important-dates & /prizes (27th Rice Business Plan Competition, deadline Jan 29, 2027, $1M+ prizes), hultprize.org/how-it-works (EF Hult Prize 2027, $1M seed prize, qualifier wi",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-166",
+      "name": "科普、写作与可视化赛事（3Blue1Brown SoME / Astral Codex Ten / Works in Progress / 全国科普创作赛）",
+      "url": "https://some.3b1b.co",
+      "channel_type": "platform_lab",
+      "region": "domestic",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 4,
+      "notes": "HTTP 200 verified on some.3b1b.co (SoME5 completed; next SoME typically opens summer / closes mid-Aug 2027), worksinprogress.co (rolling essay & book review commissions, e.g., ~$2,000 flat stipend), astralcodexten.com (2",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-167",
+      "name": "联合国 / ITU AI for Good / UNICEF / Gates Foundation",
+      "url": "https://www.itu.int/",
+      "channel_type": "platform_lab",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "UNICEF Venture Fund ($100k equity-free for open-source frontier tech startups, Jan 31, 2027); ITU Robotics for Good 2026-27 (ages 10-18).",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-168",
+      "name": "AMD / Qualcomm / Intel / Huawei TechArena",
+      "url": "https://zindi.africa/competitions/amd-global-physical-ai-safety-challenge",
+      "channel_type": "platform_lab",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "AMD Global Physical AI Behavioral Safety ($10k, Feb 14) + AMD AI DevDay Tour (through Mar 30, 2027); Huawei TechArena 2026 ended Nov, 2027 opens mid-year.",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-169",
+      "name": "金融科技独立赛（平安/招商银行/工行/建行/香蜜湖）",
+      "url": "https://www.szfta.org.cn/",
+      "channel_type": "platform_lab",
+      "region": "domestic",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P2",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 0,
+      "notes": "2026 autumn season wrapped; 2027 spring FinTech campus/geek challenges open Mar-Jun 2027.",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-170",
+      "name": "国显中心 / 生命科学 / OLED 与新材料专项赛",
+      "url": "https://www.nctid.com/",
+      "channel_type": "platform_lab",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "2027 AI辅助OLED分子结构设计挑战赛 (国显中心+清华+华工, ¥100万总奖金, 报名截止 2027-02-28).",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-171",
+      "name": "低空经济 / 无人机 / 自动驾驶与智能网联专项赛",
+      "url": "https://www.cnmaker.org.cn/",
+      "channel_type": "county_gov_media",
+      "region": "domestic",
+      "focus_tracks": [
+        "县区/政务地方赛"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 0,
+      "notes": "鹏城杯自动驾驶网安攻防演练暨粤港澳大湾区无人车大赛 (12/20-22深圳); WAIC相关智驾AI赛至2027-01-10.",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-172",
+      "name": "香港数码港 Cyberport & 香港科学园 HKSTP",
+      "url": "https://www.cyberport.hk/",
+      "channel_type": "platform_lab",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 2,
+      "notes": "Hong Kong AI Agent Challenge 2026/27 (HK$500k+ cash, 明确对内地高校学生开放+独立学生组, Jan 3, 2027); HK Techathon+ 11th (HK$100k-500k seed/grants, Jan 11, 2027).",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-173",
+      "name": "Linux Foundation / CNCF / Mozilla",
+      "url": "https://lfx.linuxfoundation.org/",
+      "channel_type": "platform_lab",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 2,
+      "notes": "Mozilla Otari Open Agentic Web ($10k cash, Jan 11); LFX Mentorship 2027 Spring terms ($3k-$6.6k stipends).",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-174",
+      "name": "中东与欧洲政府级 AI 赛（迪拜数字经济商会 / 德国 SPRIND）",
+      "url": "https://www.dubaichamberdigital.com/en/create-ai-agents",
+      "channel_type": "platform_lab",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "Create AI Agents Championship Dubai (AED 2.5M+ / 4×$150k grants, 含21岁以下Youth赛道, 初赛线上至2027-01, 决赛5月迪拜).",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-175",
+      "name": "中国大学生服务外包创新创业大赛（第18届 2027）",
+      "url": "http://www.fwwb.org.cn/",
+      "channel_type": "platform_lab",
+      "region": "domestic",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "A类国赛；第18届赛题征集与校内选拔已于2026年底启动，2027年2-3月正式网报。",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-176",
+      "name": "全国大学生统计建模大赛 & 泰迪杯数据挖掘挑战赛（2027第15届）",
+      "url": "https://www.tipdm.org/",
+      "channel_type": "platform_lab",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P2",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 0,
+      "notes": "均在2027年3-4月开报，国赛高含金量。",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-177",
+      "name": "未来设计师 NCDA 2027 & 米兰设计周中国高校设计展第11届",
+      "url": "https://www.milan-aap.org.cn/",
+      "channel_type": "platform_lab",
+      "region": "domestic",
+      "focus_tracks": [
+        "AI视频/短剧"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "教育部白名单赛事！米兰设计周第11届2026-10至2027-04报名中（含AIGC赛道）；NCDA 2027激活报名中（至2027-06）。",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-178",
+      "name": "大广赛 & 学院奖（2027春季）",
+      "url": "http://www.sun-ada.net/",
+      "channel_type": "platform_lab",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P2",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 0,
+      "notes": "第18届刚收官，2027春季命题预计3月发布。",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-179",
+      "name": "中兴捧月 / 腾讯广告算法大赛 / 全国密码技术竞赛 / ISCC 2027",
+      "url": "https://www.iscc.org.cn/",
+      "channel_type": "platform_lab",
+      "region": "domestic",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "国内大厂/网安春季王牌赛，预计2027年3-5月密集开报（腾讯广告百万级+Offer直通）。",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-180",
+      "name": "Hyperliquid / Monad / NEAR AI / Bittensor 独立生态赛",
+      "url": "https://taikai.network/",
+      "channel_type": "platform_lab",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "existing_adapter",
+      "has_auto_adapter": true,
+      "adapter_name": "taikai",
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "Elysium Precompiles on Hyperliquid ($100k+ prizes, Feb 4, 2027); Bittensor Global ($17k, Jan 12). Monad/NEAR 2026主赛已于10-11月结。",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-181",
+      "name": "Hult Prize 2027 / Red Bull Basement 2027 / James Dyson Award 2027",
+      "url": "https://www.hultprize.org/",
+      "channel_type": "platform_lab",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P2",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 0,
+      "notes": "Hult Prize 2027 ($1M种子投资, 报名至2027-02-28); Red Bull Basement ($100k) & Dyson (£30k) 2027春开。",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-182",
+      "name": "高德千舆空间智能开放平台（独立赛）",
+      "url": "https://modelscope.cn/",
+      "channel_type": "platform_lab",
+      "region": "domestic",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P2",
+      "discovery_method": "existing_adapter",
+      "has_auto_adapter": true,
+      "adapter_name": "modelscope",
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 0,
+      "notes": "第二届高德空间智能开发者大赛 (5×¥5k现金+iPhone DUO, 支持高德MCP/Skill/CLI, 2026-12-27截止).",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-183",
+      "name": "Tripo AI (VAST) 独立 3D 游戏赛",
+      "url": "https://itch.io/jam/tripo-game-jam-chapter-zero",
+      "channel_type": "platform_lab",
+      "region": "overseas",
+      "focus_tracks": [
+        "综合AI/开发"
+      ],
+      "priority": "P1",
+      "discovery_method": "http_scrape",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "Tripothon S1.5 Game Jam: Chapter Zero ($28k-$54.2k现金+$10k冠军+GDC 2027, 2026-12-31 ~ 2027-01-31 UTC+8).",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-184",
+      "name": "TikTok & Dreamina 全球 AI 创作大赛 / 紫金奖 AIGC",
+      "url": "https://www.zjjsjds.com/",
+      "channel_type": "ai_video_tool",
+      "region": "overseas",
+      "focus_tracks": [
+        "AI视频/短剧"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 0,
+      "notes": "2027 TikTok全球AI创作大赛 ($50万现金+500万即梦积分, 2027-02-28截止); 2026-2027紫金奖AIGC (¥100万特等奖, 2027-03-31截止).",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-185",
+      "name": "江苏·南通崇川区 · 区级政务与地方新闻网",
+      "url": "https://n.cmread.com/",
+      "channel_type": "county_gov_media",
+      "region": "domestic",
+      "focus_tracks": [
+        "县区AI视频",
+        "地方文旅",
+        "政务条线"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "曾首发：2026咪咕·南通崇川“AIGC”创作大赛（中共南通市崇川区委、南通市崇川区人民政府主办，咪咕数媒承办）",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-186",
+      "name": "广东·广州南沙 · 广州南沙发布微信公众号",
+      "url": "https://huacheng.gz-cmc.com/",
+      "channel_type": "county_gov_media",
+      "region": "domestic",
+      "focus_tracks": [
+        "县区AI视频",
+        "地方文旅",
+        "政务条线"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "曾首发：“灯耀湾区·声动未来”2027年粤港澳大湾区灯会（庙会）原创歌曲征集大赛（广州南沙区文明办 / 南沙区融媒体中心（“广州南沙发布”“文）",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-187",
+      "name": "上海·全市（杨浦/金山上海湾区等协办） · 地方公益基金会",
+      "url": "https://mp.weixin.qq.com/",
+      "channel_type": "county_gov_media",
+      "region": "domestic",
+      "focus_tracks": [
+        "县区AI视频",
+        "地方文旅",
+        "政务条线"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "曾首发：上海市青年OPC创新创业大赛（上海市青年创业就业基金会主办，上海湾区青年OPC产业创新中心）",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-188",
+      "name": "黑龙江·全省 · 比赛网 bisai.cn",
+      "url": "https://bisai.cn/",
+      "channel_type": "county_gov_media",
+      "region": "domestic",
+      "focus_tracks": [
+        "县区AI视频",
+        "地方文旅",
+        "政务条线"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "曾首发：2026 黑龙江首届“传知育行·健康龙江”健康科普视频大赛（黑龙江省卫健/健康科普主办方）",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-189",
+      "name": "江苏·苏州相城区 · 区级政务公众号",
+      "url": "https://feng.ifeng.com/",
+      "channel_type": "county_gov_media",
+      "region": "domestic",
+      "focus_tracks": [
+        "县区AI视频",
+        "地方文旅",
+        "政务条线"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "曾首发：2027年（第十八届）阳澄湖创客大赛人工智能行业赛（中共苏州市相城区委、苏州市相城区人民政府主办，相城区委人才办）",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-190",
+      "name": "全国 / 开源社区 · 开源社区公众号",
+      "url": "https://openanolis.cn/",
+      "channel_type": "county_gov_media",
+      "region": "domestic",
+      "focus_tracks": [
+        "县区AI视频",
+        "地方文旅",
+        "政务条线"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "曾首发：龙蜥社区 SkillHub 第二期「Skill 创造营」征集活动（龙蜥社区 OpenAnolis）",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-191",
+      "name": "浙江·温州龙湾 · 浙南AI内容创作与传播基地微信公众号",
+      "url": "https://tech.china.com/",
+      "channel_type": "county_gov_media",
+      "region": "domestic",
+      "focus_tracks": [
+        "县区AI视频",
+        "地方文旅",
+        "政务条线"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "曾首发：“潮龙湾 向未来”AIGC创作大赛（中共温州市龙湾区委宣传部主办；浙南AI内容创作与传播基地、阜）",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-192",
+      "name": "山东·潍坊（全国开放） · 潍坊市融媒体中心“新派网”官方门户、新派客户端及",
+      "url": "https://www.wfcmw.cn/",
+      "channel_type": "county_gov_media",
+      "region": "domestic",
+      "focus_tracks": [
+        "县区AI视频",
+        "地方文旅",
+        "政务条线"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "曾首发：“用AI讲好潍坊故事”潍坊AIGC创意视频大赛（潍坊市融媒体中心、潍坊银行（指导：中共潍坊市委宣传部、市委社）",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-193",
+      "name": "安徽·芜湖（社会组全国开放） · “安徽网络举报”“网信芜湖”微信公众号、中国互联",
+      "url": "https://www.piyao.org.cn/",
+      "channel_type": "county_gov_media",
+      "region": "domestic",
+      "focus_tracks": [
+        "县区AI视频",
+        "地方文旅",
+        "政务条线"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "曾首发：2026年第二届“E往芜前·守护少年”AI动画网络辟谣宣传视频有奖征集活动（中共芜湖市委网信办、芜湖市教育局、芜湖传媒中心、芜湖市公安局）",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-194",
+      "name": "广东·广州（增城/从化高校限定） · 广州共青团官网（54cn.net）、“穗团宣”微",
+      "url": "https://www.54cn.net/",
+      "channel_type": "county_gov_media",
+      "region": "domestic",
+      "focus_tracks": [
+        "县区AI视频",
+        "地方文旅",
+        "政务条线"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "曾首发：“智创青春·AI绘两山”|“白水寨杯”广州青年AI短视频大赛（共青团广东省委指导；共青团广州市委、广州市总工会、广州市妇联）",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-195",
+      "name": "广西·崇左扶绥县 · 县级文旅局政务号",
+      "url": "https://www.ishejishi.com/",
+      "channel_type": "county_gov_media",
+      "region": "domestic",
+      "focus_tracks": [
+        "县区AI视频",
+        "地方文旅",
+        "政务条线"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "曾首发：扶绥文旅宣传口号、LOGO 及短视频征集（广西崇左扶绥县）（扶绥县文化旅游和体育广电局）",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-196",
+      "name": "山东·青岛 · 市级广电教育频道",
+      "url": "https://www.thepaper.cn/",
+      "channel_type": "county_gov_media",
+      "region": "domestic",
+      "focus_tracks": [
+        "县区AI视频",
+        "地方文旅",
+        "政务条线"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "曾首发：“智启青春·光影新生”青岛市第二届“金影杯”AI影视创意大赛（青岛海尔学校、青岛市广播电视台教育频道、青岛市青年摄影家协会）",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-197",
+      "name": "上海·奉贤区 · 区委宣传部指导",
+      "url": "https://www.jfdaily.com/",
+      "channel_type": "county_gov_media",
+      "region": "domestic",
+      "focus_tracks": [
+        "县区AI视频",
+        "地方文旅",
+        "政务条线"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "曾首发：“智创青春·剧映时代”——“启影”2026全国大学生AIGC短剧大赛（中共奉贤区委宣传部、上海教育电视台、全国网络视听行业产教融合）",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-198",
+      "name": "全国（教育部系统） · 教育部政务新媒体“微言教育”微信公众号、“中国教",
+      "url": "https://www.shedunews.sh.cn/",
+      "channel_type": "county_gov_media",
+      "region": "domestic",
+      "focus_tracks": [
+        "县区AI视频",
+        "地方文旅",
+        "政务条线"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "曾首发：第二届“青春筑梦·强国有我——讲好身边的教育故事”AIGC创意短视频征集活动（教育部宣传教育中心（协办：北京/上海/四川/山东/湖南/贵州）",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-199",
+      "name": "广西·全区（全国社会开放） · 广西壮族自治区科学技术协会网、“广西科协”“科普",
+      "url": "https://www.sohu.com/",
+      "channel_type": "county_gov_media",
+      "region": "domestic",
+      "focus_tracks": [
+        "县区AI视频",
+        "地方文旅",
+        "政务条线"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "曾首发：第四届广西网络科普作品创作大赛（广西壮族自治区科协、教育厅、科技厅、文旅厅、卫生健康委、地震）",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-200",
+      "name": "上海·徐汇区/临港新片区 · 市区两级政务媒体",
+      "url": "https://www.jiemian.com/",
+      "channel_type": "county_gov_media",
+      "region": "domestic",
+      "focus_tracks": [
+        "县区AI视频",
+        "地方文旅",
+        "政务条线"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "曾首发：OPC超级个体创新创业大赛（2026—2027·SHANGHAI）（上海市经济和信息化委员会、上海市徐汇区人民政府、上海临港经济）",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-201",
+      "name": "湖南·益阳安化 · 中国日报网地方频道",
+      "url": "https://cn.chinadaily.com.cn/",
+      "channel_type": "county_gov_media",
+      "region": "domestic",
+      "focus_tracks": [
+        "县区AI视频",
+        "地方文旅",
+        "政务条线"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "曾首发：“放个小假泡在安化·秋冬烟火气”第四届“中远海运杯”文旅短视频大赛（AI创意创作赛道）（安化县文旅相关主办单位（中远海运定点帮扶冠名））",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-202",
+      "name": "北京·全市（在京人士与机构） · 北京市人民政府外事办公室官网（wb.beijin",
+      "url": "https://wb.beijing.gov.cn/",
+      "channel_type": "county_gov_media",
+      "region": "domestic",
+      "focus_tracks": [
+        "县区AI视频",
+        "地方文旅",
+        "政务条线"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "曾首发：第六届“北京·国际范儿”短视频大赛（鼓励AIGC创作）（中共北京市委外事工作委员会办公室、北京市人民政府外事办公室（）",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-203",
+      "name": "浙江·温州龙湾区 · 地方新闻网（温州网 66wz.com）",
+      "url": "https://news.66wz.com/",
+      "channel_type": "county_gov_media",
+      "region": "domestic",
+      "focus_tracks": [
+        "县区AI视频",
+        "地方文旅",
+        "政务条线"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "曾首发：「温故知鲜（Wenzhou Past & Fresh）」温州美食AI短剧全球大赛（龙湾篇）（温州市新闻传媒中心广播中心、中共温州市龙湾区委宣传部、温州市）",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-204",
+      "name": "贵州·黔东南镇远县（全国高校与社会开放） · 天眼新闻、中国日报网及镇远县融媒体平台",
+      "url": "https://ex.chinadaily.com.cn/",
+      "channel_type": "county_gov_media",
+      "region": "domestic",
+      "focus_tracks": [
+        "县区AI视频",
+        "地方文旅",
+        "政务条线"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "曾首发：2026年首届镇远AI短视频征集大赛暨电商技能大赛（镇远县电子商务协会、贵州黔晨传媒有限公司主办（政府搭台乡村振）",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-205",
+      "name": "湖南·永州零陵区 · 区政府官网(yongzhou.gov.cn)",
+      "url": "https://www.yongzhou.gov.cn/",
+      "channel_type": "county_gov_media",
+      "region": "domestic",
+      "focus_tracks": [
+        "县区AI视频",
+        "地方文旅",
+        "政务条线"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "曾首发：“我为零陵代言”短视频大赛（永州市零陵区融媒体中心）（永州市零陵区政府 / 零陵区融媒体中心）",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-206",
+      "name": "北京·石景山 / 全国 · 中国科幻大会官方平台",
+      "url": "https://www.sfpaward.com/",
+      "channel_type": "county_gov_media",
+      "region": "domestic",
+      "focus_tracks": [
+        "县区AI视频",
+        "地方文旅",
+        "政务条线"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "曾首发：第五届科幻星球大赛 · 科幻影视主题创作（AIGC 科幻短片专项）（2027 中国科幻大会组委会 / 石景山区联合支持）",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-207",
+      "name": "北京·石景山首钢园（全国开放） · 北京日报客户端、“永不落幕的科幻大会”及首钢基金",
+      "url": "https://news.bjd.com.cn/",
+      "channel_type": "county_gov_media",
+      "region": "domestic",
+      "focus_tracks": [
+        "县区AI视频",
+        "地方文旅",
+        "政务条线"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "曾首发：首届YCMA词元燃烧创作大赛（2026—2027）（北京首钢基金有限公司（北京市属国企基金）、铼三实验室）",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-208",
+      "name": "浙江·杭州萧山区 · 区级融媒体中心",
+      "url": "https://zj.ifeng.com/",
+      "channel_type": "county_gov_media",
+      "region": "domestic",
+      "focus_tracks": [
+        "县区AI视频",
+        "地方文旅",
+        "政务条线"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "曾首发：“钱潮杯”AI廉洁文化作品征集展（杭州市纪委市监委、中共杭州市萧山区委主办，萧山区纪委区监委、）",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-209",
+      "name": "山东·临沂 · 省级党报客户端（大众新闻）",
+      "url": "https://m.dzplus.dzng.com/",
+      "channel_type": "county_gov_media",
+      "region": "domestic",
+      "focus_tracks": [
+        "县区AI视频",
+        "地方文旅",
+        "政务条线"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "曾首发：“人人都说沂蒙山好”2026年短视频创作大赛（AI创意赛道）（山东省文化和旅游厅指导，大众报业集团（大众日报社）、临沂市文）",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-210",
+      "name": "上海 / 全国（全球开放） · 阿里云天池平台及华建集团官方渠道",
+      "url": "https://tianchi.aliyun.com/",
+      "channel_type": "county_gov_media",
+      "region": "domestic",
+      "focus_tracks": [
+        "县区AI视频",
+        "地方文旅",
+        "政务条线"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "曾首发：第二届国际工程智能大赛（工程智能图模CAD+赛道）（华建集团（上海地方大型国企）牵头发布，依托“基于图模融合的泛）",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-211",
+      "name": "贵州·贵阳（全国开放） · 贵阳大数据交易所赛事官网（gasdc.gzdex",
+      "url": "https://gasdc.gzdex.com.cn/",
+      "channel_type": "county_gov_media",
+      "region": "domestic",
+      "focus_tracks": [
+        "县区AI视频",
+        "地方文旅",
+        "政务条线"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "曾首发：“数生光影”数智AI短剧大赛（贵州大数据产业集团有限公司、贵州广电网络传媒集团有限责任公司）",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-212",
+      "name": "浙江·温州（全国社会开放） · 温州新闻网“温度新闻”客户端、温州晚报及“浙里食",
+      "url": "https://www.66wz.com/",
+      "channel_type": "county_gov_media",
+      "region": "domestic",
+      "focus_tracks": [
+        "县区AI视频",
+        "地方文旅",
+        "政务条线"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "曾首发：“浙里食安科普宇宙”公益作品创作大赛（温州市食品药品安全委员会办公室（市食药安办/市场监管条线）、）",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-213",
+      "name": "江苏·南京江北新区 · 省级广电官网专题页（hd3.jstv.com",
+      "url": "https://hd3.jstv.com/",
+      "channel_type": "county_gov_media",
+      "region": "domestic",
+      "focus_tracks": [
+        "县区AI视频",
+        "地方文旅",
+        "政务条线"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "曾首发：2026—2027紫金奖·AIGC创意大赛（中央广播电视总台特别指导，江苏省广播电视总台、南京江北新区管）",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-214",
+      "name": "西藏·全区（全球开放） · 新华网西藏频道专题页（tibet.news.cn",
+      "url": "http://tibet.news.cn/",
+      "channel_type": "county_gov_media",
+      "region": "domestic",
+      "focus_tracks": [
+        "县区AI视频",
+        "地方文旅",
+        "政务条线"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "曾首发：“扎西德勒”第七届西藏网络影像节（AI创意作品单元）（西藏自治区党委网络安全和信息化委员会办公室（专题制作与传播：）",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-215",
+      "name": "新疆·全区 · 自治区网信办",
+      "url": "https://www.ismx.cn/",
+      "channel_type": "county_gov_media",
+      "region": "domestic",
+      "focus_tracks": [
+        "县区AI视频",
+        "地方文旅",
+        "政务条线"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "曾首发：第六届“万人说新疆”短视频大赛（新疆维吾尔自治区党委网信办）",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-216",
+      "name": "云南·全省（全球开放） · 丽江市融媒体中心（lijiang.cn）、云南网",
+      "url": "https://www.lijiang.cn/",
+      "channel_type": "county_gov_media",
+      "region": "domestic",
+      "focus_tracks": [
+        "县区AI视频",
+        "地方文旅",
+        "政务条线"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "曾首发：“新时代‘七彩云南’·AI创计划”AIGC作品征集活动（中共云南省委网络安全和信息化委员会办公室指导；云南网与百度A）",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-217",
+      "name": "中国电影家协会 (tech.cnr.cn)",
+      "url": "https://tech.cnr.cn/",
+      "channel_type": "wechat_official",
+      "region": "domestic",
+      "focus_tracks": [
+        "AI短剧",
+        "纯评委无投票"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "暗渠来源：“画梦成帧”原创动画电影人才计划",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-218",
+      "name": "微信公众号「甬派」 (www.hunantoday.cn)",
+      "url": "https://www.hunantoday.cn/",
+      "channel_type": "wechat_official",
+      "region": "domestic",
+      "focus_tracks": [
+        "AI短剧",
+        "纯评委无投票"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "暗渠来源：2027宁波银行·天e网络文学大赛（网文原创 + AI短剧可视化赛道）",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-219",
+      "name": "国际品牌命题×流媒体平台商业赛 (www.sph.com.sg)",
+      "url": "https://www.sph.com.sg/",
+      "channel_type": "forum_community",
+      "region": "overseas",
+      "focus_tracks": [
+        "AI短剧",
+        "纯评委无投票"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "暗渠来源：「Genesis.exe」国际品牌命题 AI 动画短片大赛",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-220",
+      "name": "Overseas Anime Festival (Kadokaw (www.jciaff.net)",
+      "url": "https://www.jciaff.net/",
+      "channel_type": "film_festival",
+      "region": "overseas",
+      "focus_tracks": [
+        "AI短剧",
+        "纯评委无投票"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "暗渠来源：2nd Japan-China International Animation AI Fi",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-221",
+      "name": "AI平台联合高校国际赛 (zopia.ai)",
+      "url": "https://zopia.ai/",
+      "channel_type": "forum_community",
+      "region": "overseas",
+      "focus_tracks": [
+        "AI短剧",
+        "纯评委无投票"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "暗渠来源：2027全球高校AIGC创作大赛（Zopia × AIGC ASIA）",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-222",
+      "name": "Overseas AI Creator Community (J (jacio.or.jp)",
+      "url": "https://jacio.or.jp/",
+      "channel_type": "forum_community",
+      "region": "overseas",
+      "focus_tracks": [
+        "AI短剧",
+        "纯评委无投票"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "暗渠来源：AI WINTER MAGIC 2026 (JACIO x Newtake)",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-223",
+      "name": "Overseas Production Studio Conte (bloom-aicontest.com)",
+      "url": "https://bloom-aicontest.com/",
+      "channel_type": "forum_community",
+      "region": "overseas",
+      "focus_tracks": [
+        "AI短剧",
+        "纯评委无投票"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "暗渠来源：BLOOM Generative AI Film Contest",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-224",
+      "name": "Overseas Cultural AI Video Conte (www.jindo.go.kr)",
+      "url": "https://www.jindo.go.kr/",
+      "channel_type": "film_festival",
+      "region": "overseas",
+      "focus_tracks": [
+        "AI短剧",
+        "纯评委无投票"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "暗渠来源：Jindo Miracle Sea Road Festival AI Song Video",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-225",
+      "name": "Overseas Indie Film Festival (Fi (aiffnz.com)",
+      "url": "https://aiffnz.com/",
+      "channel_type": "film_festival",
+      "region": "overseas",
+      "focus_tracks": [
+        "AI短剧",
+        "纯评委无投票"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "暗渠来源：AI Film Festival New Zealand (AIFFNZ 2027 — 1",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-226",
+      "name": "AI Video Tool Community (Pollo A (pollo.ai)",
+      "url": "https://pollo.ai/",
+      "channel_type": "forum_community",
+      "region": "overseas",
+      "focus_tracks": [
+        "AI短剧",
+        "纯评委无投票"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "暗渠来源：Pollo AI Christmas Video Challenge 2026",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-227",
+      "name": "Overseas Indie Film Festival (Fi (www.metamorph-award.com)",
+      "url": "https://www.metamorph-award.com/",
+      "channel_type": "film_festival",
+      "region": "overseas",
+      "focus_tracks": [
+        "AI短剧",
+        "纯评委无投票"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "暗渠来源：MetaMorph x TapNow AI Film Festival (2026–202",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-228",
+      "name": "微信公众号「北京国际电影节」 (www.bjiff.com)",
+      "url": "https://www.bjiff.com/",
+      "channel_type": "wechat_official",
+      "region": "domestic",
+      "focus_tracks": [
+        "AI短剧",
+        "纯评委无投票"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "暗渠来源：第十七届北京国际电影节（短片单元 / AIGC科技影像板块）",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-229",
+      "name": "头部游戏大厂×航司×文旅局联名赛 (www.inewsweek.cn)",
+      "url": "https://www.inewsweek.cn/",
+      "channel_type": "forum_community",
+      "region": "domestic",
+      "focus_tracks": [
+        "AI短剧",
+        "纯评委无投票"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "暗渠来源：2026–2027“故宫以东”完美世界文创校园设计大赛（24小时漫剧黑客松赛道）",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-230",
+      "name": "微信公众号「中国青年报」 (news.youth.cn)",
+      "url": "https://news.youth.cn/",
+      "channel_type": "wechat_official",
+      "region": "domestic",
+      "focus_tracks": [
+        "AI短剧",
+        "纯评委无投票"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "暗渠来源：第十届“青春影像”青少年微电影短视频征集展示活动（AIGC单元 & 微短剧单元）",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-231",
+      "name": "Overseas Web3 (www.bifu.co)",
+      "url": "https://www.bifu.co/",
+      "channel_type": "forum_community",
+      "region": "overseas",
+      "focus_tracks": [
+        "AI短剧",
+        "纯评委无投票"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "暗渠来源：BiFu AI Video Contest Season 2 (BB Boy: The L",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-232",
+      "name": "Overseas AI Short Drama Platform (studio.dobogo.app)",
+      "url": "https://studio.dobogo.app/",
+      "channel_type": "forum_community",
+      "region": "overseas",
+      "focus_tracks": [
+        "AI短剧",
+        "纯评委无投票"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "暗渠来源：Dobogó AI Series Awards 2027",
+      "recommend_adapter": false
+    },
+    {
+      "id": "ch-233",
+      "name": "上市老字号企业品牌冠名赛 (caifuhao.eastmoney.com)",
+      "url": "https://caifuhao.eastmoney.com/",
+      "channel_type": "forum_community",
+      "region": "domestic",
+      "focus_tracks": [
+        "AI短剧",
+        "纯评委无投票"
+      ],
+      "priority": "P1",
+      "discovery_method": "web_search",
+      "has_auto_adapter": false,
+      "adapter_name": null,
+      "status": "active",
+      "added_at": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "contests_found_total": 1,
+      "notes": "暗渠来源：「看见广誉远·“智”敬五百年」广誉远AI短视频创意大赛",
+      "recommend_adapter": false
+    }
+  ],
+  "unexplored_frontiers": [
+    {
+      "id": "fr-01",
+      "status": "pending",
+      "area": "川渝县区融媒体与文旅局",
+      "channel_kind": "county_gov_media",
+      "search_angles": [
+        "(四川 OR 重庆) \"融媒体中心\" \"AI短视频\" OR \"AIGC\" 大赛 奖金 2027",
+        "(成都 OR 绵阳 OR 乐山 OR 宜宾 OR 万州 OR 涪陵) \"AI\" 短视频 征集 奖金"
+      ]
+    },
+    {
+      "id": "fr-02",
+      "status": "pending",
+      "area": "云南/广西/海南县域文旅与景区官微",
+      "channel_kind": "county_gov_media",
+      "search_angles": [
+        "(云南 OR 广西 OR 海南) \"文旅\" \"AI\" 短视频 OR 短片 大赛 奖金 2027",
+        "(大理 OR 丽江 OR 桂林 OR 北海 OR 三亚) \"AIGC\" 创作大赛 征集"
+      ]
+    },
+    {
+      "id": "fr-03",
+      "status": "pending",
+      "area": "河南/山西/陕西市县融媒与非遗博物馆",
+      "channel_kind": "county_gov_media",
+      "search_angles": [
+        "(河南 OR 山西 OR 陕西) \"AIGC\" OR \"AI视频\" 大赛 奖金 截止 2027",
+        "(洛阳 OR 开封 OR 太原 OR 大同 OR 延安) \"AI\" 短片 OR 短剧 征集"
+      ]
+    },
+    {
+      "id": "fr-04",
+      "status": "pending",
+      "area": "东北三省与内蒙古市县融媒/冰雪文旅",
+      "channel_kind": "county_gov_media",
+      "search_angles": [
+        "(黑龙江 OR 吉林 OR 辽宁 OR 内蒙古) \"AI短视频\" OR \"AIGC\" 大赛 奖金 2027",
+        "(哈尔滨 OR 长春 OR 大连 OR 呼和浩特) \"AI\" 短片 征集 奖金"
+      ]
+    },
+    {
+      "id": "fr-05",
+      "status": "pending",
+      "area": "江西/湖南/湖北未覆盖地市与县级融媒APP",
+      "channel_kind": "county_gov_media",
+      "search_angles": [
+        "(江西 OR 湖南 OR 湖北) \"县融媒体\" OR \"区融媒体\" \"AI\" 短视频 奖金 2027",
+        "(景德镇 OR 赣州 OR 岳阳 OR 常德 OR 襄阳 OR 荆州) \"AIGC\" 创作大赛"
+      ]
+    },
+    {
+      "id": "fr-06",
+      "status": "pending",
+      "area": "浙江/江苏/安徽/福建街道办与区级产投",
+      "channel_kind": "county_gov_media",
+      "search_angles": [
+        "(浙江 OR 江苏 OR 安徽 OR 福建) \"街道\" OR \"高新区\" OR \"经开区\" \"AIGC\" 视频 大赛 奖金",
+        "(宁波 OR 绍兴 OR 嘉兴 OR 无锡 OR 南通 OR 合肥 OR 厦门) \"AI短视频\" 奖金"
+      ]
+    },
+    {
+      "id": "fr-07",
+      "status": "pending",
+      "area": "广东/山东地市网信办与区级政务号",
+      "channel_kind": "county_gov_media",
+      "search_angles": [
+        "(广东 OR 山东) \"网信办\" OR \"融媒体\" \"AI\" 短视频 OR 动画 征集 奖金 2027",
+        "(佛山 OR 东莞 OR 珠海 OR 烟台 OR 临沂 OR 淄博) \"AIGC\" 视频大赛"
+      ]
+    },
+    {
+      "id": "fr-08",
+      "status": "pending",
+      "area": "甘肃/宁夏/青海/新疆地州文旅与广电",
+      "channel_kind": "county_gov_media",
+      "search_angles": [
+        "(甘肃 OR 宁夏 OR 青海 OR 新疆) \"AIGC\" OR \"AI视频\" 大赛 奖金 2027",
+        "(敦煌 OR 兰州 OR 银川 OR 西宁) \"AI\" 短片 OR 短剧 征集"
+      ]
+    },
+    {
+      "id": "fr-09",
+      "status": "pending",
+      "area": "政务垂直条线：反诈/交警/司法普法/应急",
+      "channel_kind": "county_gov_media",
+      "search_angles": [
+        "(反诈 OR 普法 OR 交警 OR 应急管理 OR 司法厅) \"AI\" 短视频 OR 动画 大赛 奖金 2027",
+        "\"全民反诈\" OR \"法治\" \"AIGC\" 短视频 征集 奖金"
+      ]
+    },
+    {
+      "id": "fr-10",
+      "status": "pending",
+      "area": "政务垂直条线：生态环境/水利/林草/农业乡村振兴",
+      "channel_kind": "county_gov_media",
+      "search_angles": [
+        "(生态环境 OR 水利 OR 林业 OR 农业农村 OR 乡村振兴) \"AI\" 短视频 大赛 奖金 2027",
+        "\"美丽中国\" OR \"河湖长\" \"AIGC\" 短片 征集"
+      ]
+    },
+    {
+      "id": "fr-11",
+      "status": "pending",
+      "area": "政务垂直条线：工会/妇联/卫健科普/体育局",
+      "channel_kind": "county_gov_media",
+      "search_angles": [
+        "(总工会 OR 妇联 OR 卫健委 OR 疾控 OR 体育局) \"AI\" 短视频 OR 科普 大赛 奖金 2027",
+        "\"健康科普\" \"AIGC\" 视频 征集 奖金"
+      ]
+    },
+    {
+      "id": "fr-12",
+      "status": "pending",
+      "area": "全国博物馆/非遗中心/5A景区独立征集",
+      "channel_kind": "county_gov_media",
+      "search_angles": [
+        "(博物馆 OR 博物院 OR 非遗 OR 景区) \"AIGC\" OR \"AI短片\" 大赛 奖金 2027",
+        "\"数字文博\" \"AI视频\" 创作大赛 征集"
+      ]
+    },
+    {
+      "id": "fr-13",
+      "status": "pending",
+      "area": "全国微短剧产业基地与广电局扶植计划",
+      "channel_kind": "wechat_official",
+      "search_angles": [
+        "(竖店 OR 横店 OR 郑州 OR 西安 OR 临平 OR 象山 OR 青岛) \"AI短剧\" OR \"漫剧\" 大赛 奖金 2027",
+        "\"广播电视局\" \"微短剧\" \"AI\" 征集 扶持 2027"
+      ]
+    },
+    {
+      "id": "fr-14",
+      "status": "pending",
+      "area": "行业协会/影视家协会/动画学会微信公众号",
+      "channel_kind": "wechat_official",
+      "search_angles": [
+        "(电影家协会 OR 电视艺术家协会 OR 动画学会 OR 网络视听协会) \"AI\" 短片 OR 短剧 征集 2027",
+        "site:mp.weixin.qq.com \"AIGC\" 短片 OR 短剧 奖金 截止 2027"
+      ]
+    },
+    {
+      "id": "fr-15",
+      "status": "pending",
+      "area": "国内传媒/艺术/电影高校学院官微与教务处",
+      "channel_kind": "wechat_official",
+      "search_angles": [
+        "(中国传媒大学 OR 北京电影学院 OR 中央戏剧学院 OR 上海戏剧学院 OR 浙传 OR 南艺) \"AI\" 短片 OR 短剧 大赛 2027",
+        "\"大学生\" \"AI短剧\" OR \"AIGC视频\" 大赛 奖金 2027"
+      ]
+    },
+    {
+      "id": "fr-16",
+      "status": "pending",
+      "area": "B站/抖音/快手/小红书/视频号最新AI视频激励与品牌赛",
+      "channel_kind": "forum_community",
+      "search_angles": [
+        "(B站 OR 小红书 OR 视频号 OR 抖音) \"AI短剧\" OR \"AI漫剧\" 创作大赛 奖金 2027",
+        "\"AI视频创作大赛\" \"纯评委\" OR \"专家评审\" 奖金 2027"
+      ]
+    },
+    {
+      "id": "fr-17",
+      "status": "pending",
+      "area": "知乎/豆瓣/贴吧/即刻/腾讯文档小众征片帖",
+      "channel_kind": "forum_community",
+      "search_angles": [
+        "(site:zhihu.com OR site:douban.com) \"AI短片\" OR \"AI短剧\" 征集 奖金 2027",
+        "site:docs.qq.com \"AI短视频\" OR \"AI短剧\" 报名 OR 征集"
+      ]
+    },
+    {
+      "id": "fr-18",
+      "status": "pending",
+      "area": "国内老字号/消费品/游戏/音乐公司品牌命题AI视频赛",
+      "channel_kind": "wechat_official",
+      "search_angles": [
+        "(\"AIMV\" OR \"AI广告\" OR \"AI品牌短片\") 创作大赛 现金 奖金 2027",
+        "(网易 OR 腾讯游戏 OR 米哈游 OR 完美世界 OR 字节 OR 美团 OR 阿里) \"AI视频\" OR \"AI短片\" 大赛 2027"
+      ]
+    },
+    {
+      "id": "fr-19",
+      "status": "pending",
+      "area": "海外新锐AI视频工具官方赛事板（除已收录外）",
+      "channel_kind": "ai_video_tool",
+      "search_angles": [
+        "(Runway OR Luma OR Pika OR PixVerse OR Hedra OR Higgsfield OR Hailuo OR Seedance OR Wan OR Sora OR HeyGen) video contest cash prize 2027",
+        "(Civitai OR OpenArt OR Leonardo OR ComfyUI OR Freepik OR CapCut) AI video challenge prize 2027"
+      ]
+    },
+    {
+      "id": "fr-20",
+      "status": "pending",
+      "area": "日本/韩国AI电影节与地方自治团体AI视频赛",
+      "channel_kind": "film_festival",
+      "search_angles": [
+        "\"AI動画コンテスト\" OR \"生成AI\" 映像 コンテスト 賞金 2027",
+        "\"AI 영상 공모전\" OR \"생성형 AI\" 공모전 상금 2027"
+      ]
+    },
+    {
+      "id": "fr-21",
+      "status": "pending",
+      "area": "港澳台/新加坡/马来西亚华语圈AI短片与品牌赛",
+      "channel_kind": "film_festival",
+      "search_angles": [
+        "(香港 OR 澳门 OR 台湾 OR 新加坡 OR 马来西亚) \"AI短片\" OR \"AIGC\" 比赛 奖金 2027",
+        "(Hong Kong OR Singapore OR Taiwan) \"AI film\" OR \"AI video\" contest prize 2027"
+      ]
+    },
+    {
+      "id": "fr-22",
+      "status": "pending",
+      "area": "欧美/澳洲独立电影节新增AI短片竞赛单元",
+      "channel_kind": "film_festival",
+      "search_angles": [
+        "site:filmfreeway.com \"AI film\" OR \"generative AI\" cash prize 2027",
+        "\"AI Film Festival\" 2027 submissions open cash prize free entry"
+      ]
+    },
+    {
+      "id": "fr-23",
+      "status": "pending",
+      "area": "Reddit/Discord/X 海外AI创作者社区小众悬赏",
+      "channel_kind": "forum_community",
+      "search_angles": [
+        "site:reddit.com (r/aivideo OR r/RunwayML OR r/KlingAI OR r/StableDiffusion) contest prize 2027",
+        "\"AI short film contest\" OR \"AI animation contest\" jury prize 2027"
+      ]
+    },
+    {
+      "id": "fr-24",
+      "status": "pending",
+      "area": "国内新兴垂直比赛聚合站与小程序/独立博客雷达",
+      "channel_kind": "aggregator",
+      "search_angles": [
+        "(\"AI比赛汇总\" OR \"AIGC赛事日历\" OR \"AI短剧大赛汇总\") 2027",
+        "\"征集网\" OR \"竞赛网\" \"AIGC\" 短视频 奖金 2027"
+      ]
+    }
+  ]
+}
