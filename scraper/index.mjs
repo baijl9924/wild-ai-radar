@@ -33,6 +33,10 @@ import { scrapeYe4wzp, SOURCE_META as YE4WZP_META } from './adapters/ye4wzp.mjs'
 import { scrapeHowfun, SOURCE_META as HOWFUN_META } from './adapters/howfun.mjs';
 import { scrapeAivsLive, SOURCE_META as AIVS_LIVE_META } from './adapters/aivs_live.mjs';
 import { scrapeAtomGit, SOURCE_META as ATOMGIT_META } from './adapters/atomgit.mjs';
+import { scrapeAgentDeadlines, SOURCE_META as AGENTDEADLINES_META } from './adapters/agentdeadlines.mjs';
+import { scrapeGtmHackathons, SOURCE_META as GTMHACKATHONS_META } from './adapters/gtmhackathons.mjs';
+import { scrapeStarfieldLabs, SOURCE_META as STARFIELDLABS_META } from './adapters/starfieldlabs.mjs';
+import { scrapeSaikr, SOURCE_META as SAIKR_META } from './adapters/saikr.mjs';
 import {
   cleanText,
   computeNicheScore,
@@ -83,7 +87,23 @@ export const ADAPTERS = [
   { meta: HOWFUN_META, run: scrapeHowfun },
   { meta: AIVS_LIVE_META, run: scrapeAivsLive },
   { meta: ATOMGIT_META, run: scrapeAtomGit },
+  { meta: AGENTDEADLINES_META, run: scrapeAgentDeadlines },
+  { meta: GTMHACKATHONS_META, run: scrapeGtmHackathons },
+  { meta: STARFIELDLABS_META, run: scrapeStarfieldLabs },
+  { meta: SAIKR_META, run: scrapeSaikr },
 ];
+
+const GENERIC_URL_PATH_RE = /^\/?(competitions|events|aigc_events|hackathons|activity|vs)?$/i;
+
+function isGenericIndexUrl(rawUrl) {
+  try {
+    const u = new URL(rawUrl);
+    if (u.search) return false;
+    return GENERIC_URL_PATH_RE.test(u.pathname);
+  } catch {
+    return false;
+  }
+}
 
 function mergeItem(existing, incoming) {
   const mergedSources = [...existing.sources];
@@ -260,8 +280,11 @@ export async function runAllScrapers({ previousEvents = [], manualSubmissions = 
   for (const item of allCandidates) {
     if (!item?.title || !item?.url) continue;
     const normUrl = normalizeUrl(item.url);
+    const genericUrl = isGenericIndexUrl(normUrl);
 
-    let matchIdx = merged.findIndex((m) => normalizeUrl(m.url) === normUrl);
+    let matchIdx = genericUrl
+      ? -1
+      : merged.findIndex((m) => !isGenericIndexUrl(normalizeUrl(m.url)) && normalizeUrl(m.url) === normUrl);
     if (matchIdx === -1) {
       matchIdx = merged.findIndex((m) => titleSimilarity(m.title, item.title) >= 0.72);
     }
@@ -286,7 +309,7 @@ export async function runAllScrapers({ previousEvents = [], manualSubmissions = 
         (!ev.deadline || Date.parse(ev.deadline) >= Date.now()),
     )
     .sort((a, b) => (a.ev.participantsCount ?? 500) - (b.ev.participantsCount ?? 500))
-    .slice(0, 20);
+    .slice(0, 30);
 
   if (devpostAuditTargets.length > 0) {
     const audited = await Promise.all(devpostAuditTargets.map(({ ev }) => auditDevpostPrizePage(ev)));

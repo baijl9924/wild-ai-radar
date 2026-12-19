@@ -21,14 +21,30 @@ const DOMESTIC_PLATFORMS = new Set(['天池', '魔搭', '华为云', '开放原�
 const RESTRICTED_AUDIENCE_RE = /(AWS\s*合作伙伴|仅限.*员工|限.*公民|限印度|限美国|限津巴布韦|限高中生|限\s*13~19)/i;
 
 function parseDeadlineIso(it) {
-  if (it.deadline_at && /^\d{4}-\d{2}-\d{2}/.test(String(it.deadline_at))) {
-    const d = String(it.deadline_at);
-    return d.includes('T') ? d : `${d}T23:59:59+08:00`;
+  if (it.deadline_at) {
+    const d = String(it.deadline_at).trim();
+    if (/^\d{4}-\d{2}-\d{2}\s+\d{2}:\d{2}(:\d{2})?$/.test(d)) {
+      const normalized = d.replace(/\s+/, 'T');
+      return normalized.length === 16 ? `${normalized}:00Z` : `${normalized}Z`;
+    }
+    if (/^\d{4}-\d{2}-\d{2}T/.test(d)) {
+      return /(Z|[+-]\d{2}:\d{2})$/.test(d) ? d : `${d}Z`;
+    }
+    if (/^\d{4}-\d{2}-\d{2}$/.test(d)) {
+      return `${d}T23:59:59+08:00`;
+    }
   }
-  if (it.deadline_date && /^\d{4}-\d{2}-\d{2}/.test(String(it.deadline_date))) {
-    return `${it.deadline_date}T23:59:59+08:00`;
+  if (it.deadline_date && /^\d{4}-\d{2}-\d{2}$/.test(String(it.deadline_date).trim())) {
+    return `${String(it.deadline_date).trim()}T23:59:59+08:00`;
   }
   return null;
+}
+
+function extractOrgName(org) {
+  if (!org) return '';
+  if (typeof org === 'string') return cleanText(org);
+  if (typeof org === 'object') return cleanText(org.name || org.title || '');
+  return '';
 }
 
 export async function scrapeAiContest() {
@@ -58,11 +74,12 @@ export async function scrapeAiContest() {
 
   const now = Date.now();
   const active = allItems.filter((it) => {
-    if (it.status === 'ended' || it.status === 'closed') return false;
+    const statusKey = typeof it.status === 'object' ? String(it.status?.key || '') : String(it.status || '');
+    if (statusKey === 'ended' || statusKey === 'closed' || statusKey === 'expired') return false;
     // Drop competitions explicitly ineligible for Mainland China
     if (it.china_ok === 'no' || it.china_ok === false) return false;
     const ddl = parseDeadlineIso(it);
-    if (ddl && Date.parse(ddl) < now) return false;
+    if (ddl && !Number.isNaN(Date.parse(ddl)) && Date.parse(ddl) < now) return false;
     return true;
   });
 
@@ -107,10 +124,11 @@ export async function scrapeAiContest() {
 
     const platform = cleanText(it.platform || '');
     const audience = cleanText(it.audience || '');
+    const orgName = extractOrgName(it.org) || extractOrgName(det.org);
     const isRestricted = RESTRICTED_AUDIENCE_RE.test(audience);
     const isDomestic =
       DOMESTIC_PLATFORMS.has(platform) ||
-      /中国大陆|字节|华为|阿里|腾讯|百度|高德|知乎/.test(`${it.org || ''} ${audience} ${title}`) ||
+      /中国大陆|字节|华为|阿里|腾讯|百度|高德|知乎|商汤|智谱|火山/.test(`${orgName} ${audience} ${title}`) ||
       /\.(cn|com\.cn)(\/|$)/i.test(url);
 
     const prizeUsd = typeof it.prize_usd === 'number' ? it.prize_usd : 0;
@@ -167,7 +185,7 @@ export async function scrapeAiContest() {
       id: stableId('aic', `aic-${it.no || it.id}`),
       title,
       url,
-      organizer: cleanText(it.org || platform || '全球AI大赛'),
+      organizer: orgName || platform || '全球AI大赛',
       region: isDomestic ? 'domestic' : 'overseas',
       format: detectFormat(`${it.format_name || ''} ${audience} 线上`),
       location: isDomestic ? `线上（${platform || '国内'}）` : `Global Online (${platform || 'International'})`,

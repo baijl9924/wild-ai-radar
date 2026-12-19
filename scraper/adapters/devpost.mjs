@@ -25,7 +25,8 @@ function stripHtml(s = '') {
 const FAKE_CASH_PAGE_RE =
   /(this is not a cash prize|this is a no[- ]cash prize|no[- ]cash prize|momen (?:ai )?(?:\(platform )?credits|pcbway gift card|interview cake license|codecrafters.*vip membership|in platform credits|non[- ]cash prizes? only)/i;
 const RESTRICTED_PAGE_RE =
-  /(aws partner(?:ship| central)?.*(?:only|employees|organizations|network)|high school students? only|teenage builders|ages 13[-–]18|produced by the csai research team|zimbabwe|citizens of india only)/i;
+  /(aws partner(?:ship| central)?.*(?:only|employees|organizations|network)|high school students? only|teenage builders|ages 13[-–]18|produced by the csai research team|zimbabwe|citizens of india only|only specific countries\/territories included|students from local universities|singapore residents? only|north american? participants only|us residents? only)/i;
+const TEAM_REQUIRED_RE = /team required:\s*[2-9]|team size:\s*[2-9]/i;
 
 export async function auditDevpostPrizePage(item) {
   const controller = new AbortController();
@@ -44,6 +45,7 @@ export async function auditDevpostPrizePage(item) {
     const isRestricted =
       RESTRICTED_PAGE_RE.test(text) ||
       /aws partnership|csai research/i.test(item.title || '');
+    const isTeamRequired = TEAM_REQUIRED_RE.test(text);
 
     const regsMatch = text.match(/Participants\s*\((\d+)\)/i);
     const liveParticipants = regsMatch ? Number(regsMatch[1]) : item.participantsCount;
@@ -67,6 +69,9 @@ export async function auditDevpostPrizePage(item) {
     }
     if (isRestricted) {
       if (!nextTags.includes('资格受限')) nextTags.push('资格受限');
+    }
+    if (isTeamRequired && !nextTags.includes('需组队')) {
+      nextTags.push('需组队');
     }
 
     return {
