@@ -2,6 +2,8 @@
 
 自动聚合国内外小众 AI 黑客松、Vibe Coding、Agent / MCP / Skill 创意赛与海外线上美元赛的免费公网雷达站。
 
+在线使用：https://baijl9924.github.io/wild-ai-radar/
+
 ## 核心能力
 
 - **39 大公开数据源实时抓取 + 手动收录库（共 40 通道）**：
